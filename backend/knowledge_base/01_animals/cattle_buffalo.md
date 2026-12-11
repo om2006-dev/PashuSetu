@@ -41,7 +41,3 @@ Cattle and buffalo share one schedule. Tag buffalo chunks as animal_type=cattle.
 - Covered/open space: cow 3.5 / 7 m2; buffalo 4 / 8 m2; bull 12 / 120 m2; down-calver 12 / 12 m2; calf 1.5-2 m2.
 - Shed height 175 cm sides in heavy-rain areas, 220 cm in dry areas; about 800 cubic feet air space per adult cow; at most 80-100 cows per building.
 - Heat stress: shade, east-west orientation, ventilation, fans with sprinklers. Evaporative cooling raised milk yield about 7.5 kg in one study.
-
-## Karnataka vaccination months (2025 schedule)
-- FMD: every 6 months, in May-June and November-December.
-- HS: yearly before monsoon (May-June). BQ: yearly before monsoon in endemic districts. Anthrax: yearly in designated endemic areas.

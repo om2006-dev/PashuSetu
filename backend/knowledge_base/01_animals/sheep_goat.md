@@ -30,8 +30,3 @@ Tag both species as animal_type=goat and keep the species in the text.
 - Let lambs suckle within 2-3 hours and stay with the dam for 3-5 days. Creep feed from day 10; wean at about 90 days (60 if re-breeding early).
 - Mutton production reached about 1.185 million tonnes in 2024-25.
 - Mastitis: penicillin-streptomycin 3-5 days; oxytetracycline, amoxicillin also used, under a vet.
-
-## Karnataka vaccination months (2025 schedule)
-- PPR: 3 months of age and above; one dose protects for 3 years.
-- Enterotoxaemia: first dose at 3-4 months, before monsoon (May), then yearly.
-- Goat pox: yearly in December-January.

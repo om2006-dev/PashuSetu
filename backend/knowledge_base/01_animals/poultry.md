@@ -33,7 +33,3 @@ region: India
 - 14 Apr 2026: H5N1 confirmed at Hesaraghatta (Bengaluru); 7,444 chickens culled; 10-day surveillance, no human cases.
 - Dec 2026: outbreaks in Kerala, Tamil Nadu, Chhattisgarh (Surguja culled 18,525 chickens).
 - National plan: 1 km infected zone, 10 km surveillance zone; ICAR-NIHSAD Bhopal confirms; shops within 10 km closed; restock 90 days after sanitisation certificate. Zoonotic.
-
-## Karnataka vaccination days (2025 schedule)
-- Newcastle/Ranikhet (RDVK or F1): day 7 by eye or nose drop; LaSota booster on day 28.
-- Gumboro (IBD): day 14 in drinking water; booster on day 21 (the broiler table above gives day 24-28; follow vet advice).
