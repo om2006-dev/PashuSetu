@@ -1,8 +1,9 @@
 {% extends "base.html" %}
 {% block title %}Home - PashuSetu{% endblock %}
 {% block content %}
-<section class="hero">
-    <div class="container">
+<section class="hero hero-home">
+    <div class="container hero-layout">
+      <div class="hero-copy">
         <span class="hero-pin"><span class="leaf-dot" aria-hidden="true"><i class="fas fa-location-dot"></i></span>Karnataka</span>
         <h1>One report can bring <span class="accent">the right people together.</span></h1>
         <p class="lead">PashuSetu helps farmers report animal health concerns, veterinarians review and respond, and district and state teams follow cases across Karnataka.</p>
@@ -11,21 +12,32 @@
             <a href="{{ url_for('auth.login') }}" class="btn btn-primary btn-lg">Login</a>
             <a href="{{ url_for('auth.about') }}" class="btn btn-outline-secondary btn-lg">See how it works</a>
         </div>
-    </div>
-</section>
-
-<section class="device-stage" aria-label="Report form preview">
-    <div class="device">
-        <span class="device-chip device-chip-a"><i class="fas fa-camera" aria-hidden="true"></i>A photo is optional</span>
-        <span class="device-chip device-chip-b"><i class="fas fa-user-doctor" aria-hidden="true"></i>A vet reviews every case</span>
-        <div class="device-screen">
-            <div class="device-bar"><span>Report Animal Health Emergency</span></div>
-            <div class="device-field"><span>Upload Image (Optional)</span><div><i class="fas fa-camera me-2" aria-hidden="true"></i>Choose Files</div></div>
-            <div class="device-field"><span>Issue Title *</span><div>e.g., Sudden mortality in poultry flock</div></div>
-            <div class="device-field"><span>Animal Type *</span><div>Poultry</div></div>
-            <div class="device-field"><span>Symptoms Observed *</span><div>&nbsp;</div></div>
-            <div class="device-note"><i class="fas fa-robot me-2" aria-hidden="true"></i>You do not need to choose how serious this is. Our AI rates the urgency when you submit, and a vet will confirm it.</div>
-            <div class="device-button">Submit Emergency Report</div>
+      </div>
+      <div class="hero-visual" aria-label="PashuSetu report and response preview">
+        <div class="response-illustration" aria-hidden="true">
+            <div class="response-map-lines"></div>
+            <span class="map-point map-point-one"><i class="fas fa-tractor"></i></span>
+            <span class="map-point map-point-two"><i class="fas fa-user-doctor"></i></span>
+            <span class="map-point map-point-three"><i class="fas fa-map-location-dot"></i></span>
+            <span class="map-label map-label-one">Farmer</span>
+            <span class="map-label map-label-two">Veterinarian</span>
+            <span class="map-label map-label-three">District</span>
+            <span class="map-orbit orbit-one"></span><span class="map-orbit orbit-two"></span>
+        </div>
+        <div class="device-stage" aria-label="Report form preview">
+            <div class="device">
+                <span class="device-chip device-chip-a"><i class="fas fa-camera" aria-hidden="true"></i>A photo is optional</span>
+                <span class="device-chip device-chip-b"><i class="fas fa-user-doctor" aria-hidden="true"></i>A vet reviews every case</span>
+                <div class="device-screen">
+                    <div class="device-bar"><span>Report Animal Health Emergency</span></div>
+                    <div class="device-field"><span>Upload Image (Optional)</span><div><i class="fas fa-camera me-2" aria-hidden="true"></i>Choose Files</div></div>
+                    <div class="device-field"><span>Issue Title *</span><div>e.g., Sudden mortality in poultry flock</div></div>
+                    <div class="device-field"><span>Animal Type *</span><div>Poultry</div></div>
+                    <div class="device-field"><span>Symptoms Observed *</span><div>&nbsp;</div></div>
+                    <div class="device-note"><i class="fas fa-robot me-2" aria-hidden="true"></i>You do not need to choose how serious this is. Our AI rates the urgency when you submit, and a vet will confirm it.</div>
+                    <div class="device-button">Submit Emergency Report</div>
+                </div>
+            </div>
         </div>
     </div>
 </section>

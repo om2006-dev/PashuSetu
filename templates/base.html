@@ -67,7 +67,7 @@
         {% if messages %}
             <div class="container mt-3" role="status">
                 {% for category, message in messages %}
-                    <div class="alert alert-{{ 'danger' if category == 'error' else category }} alert-dismissible fade show">
+                    <div class="alert alert-{{ 'danger' if category == 'error' else category }} alert-dismissible fade show" data-auto-dismiss="5000">
                         {{ message }}
                         <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
                     </div>
@@ -88,7 +88,7 @@
                     <p class="brand-note small mb-0">Department of Animal Husbandry &amp; Veterinary Services, Government of Karnataka</p>
                 </div>
                 <div class="col-md-6 text-md-end">
-                    <p class="brand-note small mb-0">Emergency Helpline: 1800-425-0012 | 24/7 Disease Surveillance Desk</p>
+                    <p class="brand-note small mb-0"><a class="support-phone" href="tel:+918047287913">Call support: +91 80 4728 7913</a></p>
                 </div>
             </div>
         </div>
@@ -132,6 +132,16 @@
             return nativeFetch.call(this, input, init);
         };
     })();
+    </script>
+    <script>
+    // Flash messages report one-time actions (such as login/logout). Keep
+    // them readable, then dismiss them without changing persistent alerts.
+    document.querySelectorAll('[data-auto-dismiss="5000"]').forEach(function (alert) {
+        window.setTimeout(function () {
+            if (!alert.isConnected) return;
+            window.bootstrap.Alert.getOrCreateInstance(alert).close();
+        }, 5000);
+    });
     </script>
     {% block extra_js %}{% endblock %}
 </body>
