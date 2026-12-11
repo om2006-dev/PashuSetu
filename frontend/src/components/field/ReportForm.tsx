@@ -54,8 +54,8 @@ export function ReportForm({ onSent }: { onSent: (row: CaseRow, message: string)
       setSymptoms('')
       setPhotos([])
       setOpen(false)
-    } catch {
-      setError('The report was not sent. Check your connection and try again.')
+    } catch (error) {
+      setError(error instanceof Error ? error.message : 'The report was not sent. Check your connection and try again.')
     } finally {
       setBusy(false)
     }

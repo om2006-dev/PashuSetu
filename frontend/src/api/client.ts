@@ -70,7 +70,14 @@ const encode = (fields: Fields) => {
 async function form(path: string, body: URLSearchParams | FormData): Promise<string> {
   const res = await send(path, { method: 'POST', body })
   if (wasSentToLogin(res) && path !== '/signup') throw new UnauthenticatedError()
-  if (!res.ok) throw new ApiError(res.status, `The server rejected the form (${res.status}).`)
+  if (!res.ok) {
+    let message = `The server rejected the form (${res.status}).`
+    if (res.headers.get('content-type')?.includes('application/json')) {
+      const body = await res.json().catch(() => null)
+      if (typeof body?.error === 'string') message = body.error
+    }
+    throw new ApiError(res.status, message)
+  }
   return finalPath(res)
 }
 

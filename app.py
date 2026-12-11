@@ -43,6 +43,10 @@ login_manager = LoginManager()
 login_manager.init_app(app)
 login_manager.login_view = 'auth.login'
 
+# Prevent a single account from occupying too many server request workers at once.
+from backend.request_limits import install_concurrent_request_limit
+install_concurrent_request_limit(app, limit=3)
+
 # Ensure Notification table is created by importing the model
 from backend.models.notification import Notification
 
