@@ -2,6 +2,8 @@ import os
 from dotenv import load_dotenv
 from flask import Flask, send_from_directory
 from flask_login import LoginManager
+from sqlalchemy.engine import make_url
+from sqlalchemy.pool import NullPool
 from models import db, User, get_ist
 from data import seed_database, apply_admin_passwords, KARNATAKA_DISTRICTS
 
@@ -22,14 +24,37 @@ if len(secret_key) < 32 or secret_key == 'karnataka-biosecurity-2025-default-dev
     )
 app.config['SECRET_KEY'] = secret_key
 
-# Use /tmp for SQLite on Vercel (only writable directory in serverless)
-if IS_VERCEL:
+# Use an external PostgreSQL database when DATABASE_URL is configured.
+# Flask-SQLAlchemy still owns the session and models, so route/model logic stays unchanged.
+database_url = os.environ.get('DATABASE_URL', '').strip()
+if database_url:
+    # Supabase examples may use postgres:// or postgresql://; explicitly select psycopg 3.
+    if database_url.startswith('postgres://'):
+        database_url = database_url.replace('postgres://', 'postgresql+psycopg://', 1)
+    elif database_url.startswith('postgresql://'):
+        database_url = database_url.replace('postgresql://', 'postgresql+psycopg://', 1)
+
+    app.config['SQLALCHEMY_DATABASE_URI'] = database_url
+    parsed_database_url = make_url(database_url)
+    if parsed_database_url.drivername.startswith('postgresql'):
+        engine_options = {'pool_pre_ping': True}
+        # Vercel is serverless; Supabase's transaction pooler also uses port 6543.
+        # Avoid stale app-side connections and psycopg prepared statements there.
+        if IS_VERCEL or parsed_database_url.port == 6543:
+            engine_options.update({
+                'poolclass': NullPool,
+                'connect_args': {'prepare_threshold': None}
+            })
+        app.config['SQLALCHEMY_ENGINE_OPTIONS'] = engine_options
+
+# Fall back to the existing SQLite behavior when DATABASE_URL is unset.
+elif IS_VERCEL:
     db_path = '/tmp/biosecurity_karnataka.db'
     app.config['SQLALCHEMY_DATABASE_URI'] = f'sqlite:///{db_path}'
-    app.config['UPLOAD_FOLDER'] = '/tmp/uploads'
 else:
     app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///biosecurity_karnataka.db'
-    app.config['UPLOAD_FOLDER'] = 'static/uploads'
+
+app.config['UPLOAD_FOLDER'] = '/tmp/uploads' if IS_VERCEL else 'static/uploads'
 
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 app.config['MAX_CONTENT_LENGTH'] = 16 * 1024 * 1024  # 16MB max file size

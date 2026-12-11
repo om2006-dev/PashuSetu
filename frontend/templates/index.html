@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}Home - PashuSetu{% endblock %}
+{% block content %}
+<section class="hero">
+    <div class="container">
+        <span class="hero-pin mb-4"><span class="leaf-dot" aria-hidden="true"><i class="fas fa-location-dot"></i></span>Karnataka</span>
+        <div class="page-kicker mb-2">Field response network</div>
+        <h1 class="mb-3">Protecting Karnataka's Livestock</h1>
+        <p class="lead mb-0">Community-driven biosecurity network connecting farmers, veterinarians, and officials for rapid disease response</p>
+        <div class="hero-cta">
+            <a href="{{ url_for('auth.signup') }}" class="btn btn-primary btn-lg btn-leaf"><span class="leaf-dot" aria-hidden="true"><i class="fas fa-seedling"></i></span>Get Started</a>
+            <a href="{{ url_for('auth.about') }}" class="btn btn-outline-light btn-lg">Learn More</a>
+        </div>
+        <div class="hero-stats" role="list">
+            <div class="hero-stat" role="listitem"><span class="stat-number">{{ stats.total_farms }}</span><span class="stat-label">Registered Farms</span></div>
+            <div class="hero-stat" role="listitem"><span class="stat-number">{{ stats.active_cases }}</span><span class="stat-label">Active Cases</span></div>
+            <div class="hero-stat" role="listitem"><span class="stat-number">{{ stats.resolved_cases }}</span><span class="stat-label">Cases Resolved</span></div>
+            <div class="hero-stat" role="listitem"><span class="stat-number">{{ stats.total_vets }}</span><span class="stat-label">Veterinarians</span></div>
+            <div class="hero-stat" role="listitem"><span class="stat-number">{{ stats.districts_covered }}</span><span class="stat-label">Districts Covered</span></div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 mt-4">
+    <div class="container">
+        <div class="mb-5">
+            <div class="page-kicker">Workflow</div>
+            <h2 class="mb-0">How It Works</h2>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4"><div class="card step-card"><div class="step-icon"><i class="fas fa-mobile-screen" aria-hidden="true"></i></div><h4>Farmer Reports Issue</h4><p class="text-muted mb-0">Farmers report emergencies via simple dashboard with images and symptoms in Kannada or English.</p></div></div>
+            <div class="col-md-6 col-lg-4"><div class="card step-card"><div class="step-icon"><i class="fas fa-robot" aria-hidden="true"></i></div><h4>AI Temporary Solution</h4><p class="text-muted mb-0">Gemini AI provides immediate temporary measures while the veterinarian travels to the farm.</p></div></div>
+            <div class="col-md-6 col-lg-4"><div class="card step-card"><div class="step-icon"><i class="fas fa-user-doctor" aria-hidden="true"></i></div><h4>Vet Responds Quickly</h4><p class="text-muted mb-0">Nearby veterinarians receive alerts, schedule visits, and resolve cases efficiently.</p></div></div>
+            <div class="col-md-6 col-lg-4"><div class="card step-card"><div class="step-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></div><h4>District Monitoring</h4><p class="text-muted mb-0">District heads track active cases, vaccination coverage, and send targeted alerts.</p></div></div>
+            <div class="col-md-6 col-lg-4"><div class="card step-card"><div class="step-icon"><i class="fas fa-map-location-dot" aria-hidden="true"></i></div><h4>State Risk Mapping</h4><p class="text-muted mb-0">Real-time risk zone mapping with red/yellow/green indicators across all districts.</p></div></div>
+            <div class="col-md-6 col-lg-4"><div class="card step-card"><div class="step-icon"><i class="fas fa-comments" aria-hidden="true"></i></div><h4>Community Network</h4><p class="text-muted mb-0">Direct messaging between all stakeholders ensures no information gap.</p></div></div>
+        </div>
+    </div>
+</section>
+
+<section class="py-4 alert-banner">
+    <div class="container text-center">
+        <h4>Current Alerts</h4>
+        <p class="mb-0">High alert for Avian Influenza in Belagavi and Kalaburagi districts. Strict biosecurity measures advised.</p>
+    </div>
+</section>
+
+<section class="py-5 soft-section mt-5">
+    <div class="container text-center">
+        <h2 class="mb-3">Ready to Secure Your Farm?</h2>
+        <p class="lead text-muted mb-4">Join thousands of Karnataka farmers in building a disease-resilient livestock sector</p>
+        <a href="{{ url_for('auth.signup') }}" class="btn btn-primary btn-lg">Register Now</a>
+    </div>
+</section>
+{% endblock %}

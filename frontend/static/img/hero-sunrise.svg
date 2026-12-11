@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16382c"/>
+      <stop offset="0.45" stop-color="#8a5a3a"/>
+      <stop offset="0.72" stop-color="#f2a541"/>
+      <stop offset="1" stop-color="#f7d78a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff2c9"/>
+      <stop offset="0.45" stop-color="#ffd27a" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#f2a541" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c7a3a"/><stop offset="1" stop-color="#2d5a35"/></linearGradient>
+    <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6a3b"/><stop offset="1" stop-color="#1b4a30"/></linearGradient>
+    <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f5a33"/><stop offset="1" stop-color="#0c2a1f"/></linearGradient>
+    <pattern id="rows" width="40" height="14" patternUnits="userSpaceOnUse" patternTransform="skewX(-28)">
+      <rect width="40" height="14" fill="none"/><rect y="0" width="40" height="3" fill="#ffffff" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="800" cy="520" r="260" fill="url(#sun)"/>
+  <circle cx="800" cy="520" r="78" fill="#fff0c2"/>
+  <path d="M0 560 C220 500 380 540 560 520 C760 498 900 540 1100 520 C1300 500 1450 540 1600 510 L1600 900 L0 900Z" fill="url(#h1)"/>
+  <path d="M0 640 C200 590 420 640 640 612 C880 582 1080 650 1300 616 C1440 596 1520 620 1600 606 L1600 900 L0 900Z" fill="url(#h2)"/>
+  <path d="M0 740 C260 690 520 750 800 720 C1060 692 1320 756 1600 716 L1600 900 L0 900Z" fill="url(#h3)"/>
+  <path d="M0 740 C260 690 520 750 800 720 C1060 692 1320 756 1600 716 L1600 900 L0 900Z" fill="url(#rows)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3" stroke-dasharray="3 12" stroke-linecap="round">
+    <path d="M60 820 C320 760 560 800 820 770 C1080 740 1320 790 1560 750"/>
+  </g>
+</svg>

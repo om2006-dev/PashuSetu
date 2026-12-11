@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf8ea"/>
+      <stop offset="0.55" stop-color="#fbe6c2"/>
+      <stop offset="1" stop-color="#f8d79a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff6d8"/>
+      <stop offset="0.5" stop-color="#ffd98a" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#f2a541" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe39a"/><stop offset="1" stop-color="#b6d17e"/></linearGradient>
+    <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3d17c"/><stop offset="1" stop-color="#9cc468"/></linearGradient>
+    <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9bc366"/><stop offset="1" stop-color="#86b257"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1180" cy="430" r="250" fill="url(#sun)"/>
+  <circle cx="1180" cy="430" r="70" fill="#fff3c9"/>
+  <path d="M0 520 C220 470 380 505 560 488 C760 468 900 505 1100 488 C1300 470 1450 505 1600 480 L1600 900 L0 900Z" fill="url(#h1)"/>
+  <path d="M0 610 C200 565 420 612 640 588 C880 560 1080 622 1300 590 C1440 570 1520 592 1600 580 L1600 900 L0 900Z" fill="url(#h2)"/>
+  <path d="M0 720 C260 672 520 728 800 700 C1060 674 1320 734 1600 696 L1600 900 L0 900Z" fill="url(#h3)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="3" stroke-dasharray="3 12" stroke-linecap="round">
+    <path d="M60 820 C320 764 560 800 820 772 C1080 744 1320 792 1560 754"/>
+  </g>
+</svg>

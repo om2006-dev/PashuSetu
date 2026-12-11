@@ -1,12 +1,12 @@
 {% extends "base.html" %}
-{% block title %}Farmer Dashboard - Karnataka Biosecurity Network{% endblock %}
+{% block title %}Farmer Dashboard - PashuSetu{% endblock %}
 {% block content %}
 <div class="container-fluid">
     <div class="row">
         <!-- Sidebar -->
         <div class="col-md-3 col-lg-2 dashboard-sidebar p-0">
             <div class="p-3">
-                <h5 class="fw-bold text-success"><i class="fas fa-tractor me-2"></i>Farmer Panel</h5>
+                <h5 class="fw-bold text-success">Farmer Panel</h5>
                 <hr>
                 <nav class="nav flex-column">
                     <a class="nav-link active" href="{{ url_for('farmer.farmer_dashboard') }}"><i class="fas fa-home me-2"></i>Dashboard</a>
@@ -84,7 +84,7 @@
                 <div class="col-lg-8 mb-4">
                     <div class="card">
                         <div class="card-header bg-white d-flex justify-content-between align-items-center">
-                            <h5 class="fw-bold mb-0"><i class="fas fa-history me-2"></i>Recent Incidents</h5>
+                            <h5 class="fw-bold mb-0">Recent Incidents</h5>
                             <a href="{{ url_for('farmer.report_emergency') }}" class="btn btn-sm btn-success">+ New</a>
                         </div>
                         <div class="card-body">
@@ -106,7 +106,7 @@
                             {% else %}
                                 <div class="text-center py-4 text-muted">
                                     <i class="fas fa-check-circle fa-3x mb-2 text-success"></i>
-                                    <p>No incidents reported. Great job maintaining biosecurity!</p>
+                                    <p>No incidents have been reported from your account yet.</p>
                                 </div>
                             {% endif %}
                         </div>
@@ -116,8 +116,8 @@
                 <!-- Messages & Alerts -->
                 <div class="col-lg-4 mb-4">
                     <div class="card">
-                        <div class="card-header bg-white">
-                            <h5 class="fw-bold mb-0"><i class="fas fa-bell me-2"></i>Alerts & Messages</h5>
+                        <div class="card-header bg-white" id="messages">
+                            <h5 class="fw-bold mb-0">Alerts & Messages</h5>
                         </div>
                         <div class="card-body" style="max-height: 300px; overflow-y: auto;">
                             {% for msg in messages %}
@@ -137,7 +137,7 @@
             <!-- Biosecurity Tips -->
             <div class="card mb-4" id="biosecurity">
                 <div class="card-header bg-success text-white">
-                    <h5 class="fw-bold mb-0"><i class="fas fa-shield-alt me-2"></i>Biosecurity Awareness</h5>
+                    <h5 class="fw-bold mb-0">Biosecurity Awareness</h5>
                 </div>
                 <div class="card-body">
                     <div class="row g-3">
@@ -145,10 +145,10 @@
                         <div class="col-md-6">
                             <div class="card h-100 border-success">
                                 <div class="card-body">
-                                    <h6 class="fw-bold text-success">{{ tip.title_en }}</h6>
-                                    <p class="kannada-text text-muted small mb-1">{{ tip.title_kn }}</p>
-                                    <p class="small mb-0">{{ tip.desc_en }}</p>
-                                    <p class="kannada-text text-muted small mb-0">{{ tip.desc_kn }}</p>
+                                    <h6 class="fw-bold text-success tip-en" data-no-i18n>{{ tip.title_en }}</h6>
+                                    <h6 class="fw-bold text-success tip-kn" lang="kn" data-no-i18n>{{ tip.title_kn }}</h6>
+                                    <p class="small mb-0 tip-en" data-no-i18n>{{ tip.desc_en }}</p>
+                                    <p class="small mb-0 tip-kn" lang="kn" data-no-i18n>{{ tip.desc_kn }}</p>
                                 </div>
                             </div>
                         </div>
@@ -160,7 +160,7 @@
             <!-- Vaccination Records -->
             <div class="card" id="vaccinations">
                 <div class="card-header bg-white">
-                    <h5 class="fw-bold mb-0"><i class="fas fa-syringe me-2"></i>Vaccination Records</h5>
+                    <h5 class="fw-bold mb-0">Vaccination Records</h5>
                 </div>
                 <div class="card-body">
                     {% if vaccinations %}

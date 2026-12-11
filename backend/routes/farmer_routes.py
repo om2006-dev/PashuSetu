@@ -1,12 +1,13 @@
 import os
 import json
 from datetime import datetime
-from flask import Blueprint, render_template, request, redirect, url_for, flash, send_from_directory, current_app
+from flask import Blueprint, render_template, request, redirect, url_for, flash, send_from_directory, current_app, jsonify
 from flask_login import login_required, current_user
 from werkzeug.utils import secure_filename
 from models import db, User, FarmerProfile, VetProfile, Incident, VaccinationRecord, Message, get_ist
 from data import BIOSAFETY_TIPS, DISEASES
 from backend.services.ai_service import AIService
+from backend.rag.animal_filter import normalize_animal
 
 farmer_bp = Blueprint('farmer', __name__)
 
@@ -57,15 +58,59 @@ def report_emergency():
         affected_count = int(request.form.get('affected_count', 1))
         severity = request.form.get('severity', 'medium')
 
+        # A photo is optional. If one is supplied, verify every accepted image
+        # before saving anything so rejected images never become case evidence.
+        files = [
+            file for file in request.files.getlist('images')
+            if file and file.filename and allowed_file(file.filename)
+        ]
+        if files:
+            image_service = AIService()
+            for file in files:
+                prediction = image_service.analyze_image_with_gemma(
+                    file.read(), file.mimetype or 'image/jpeg'
+                )
+                file.seek(0)
+
+                analysis_available = prediction.pop('_analysis_available', True)
+                animal = prediction.get('animal_type') or prediction.get('animal')
+                model_says_no_animal = prediction.get('is_animal') is False or str(
+                    prediction.get('is_animal', '')
+                ).strip().lower() in {'false', 'no', '0'}
+
+                if not analysis_available:
+                    error_code = 'image_analysis_unavailable'
+                    error_message = (
+                        'We could not check this photo right now. Please try another photo, '
+                        'or remove it and submit the report without a photo.'
+                    )
+                    status_code = 503
+                elif model_says_no_animal or not normalize_animal(animal):
+                    error_code = 'animal_not_detected'
+                    error_message = (
+                        'We could not identify a livestock animal in this photo. Please upload '
+                        'a clear photo of an actual animal, or remove it and submit the report without a photo.'
+                    )
+                    status_code = 422
+                else:
+                    continue
+
+                if 'application/json' in request.headers.get('Accept', ''):
+                    return jsonify({
+                        'success': False,
+                        'error_code': error_code,
+                        'error': error_message,
+                    }), status_code
+
+                flash(error_message, 'warning')
+                return redirect(url_for('farmer.report_emergency'))
+
         # Handle image uploads
         images = []
-        if 'images' in request.files:
-            files = request.files.getlist('images')
-            for file in files:
-                if file and allowed_file(file.filename):
-                    filename = secure_filename(f"incident_{datetime.now().strftime('%Y%m%d_%H%M%S')}_{file.filename}")
-                    file.save(os.path.join(current_app.config['UPLOAD_FOLDER'], filename))
-                    images.append(filename)
+        for file in files:
+            filename = secure_filename(f"incident_{datetime.now().strftime('%Y%m%d_%H%M%S')}_{file.filename}")
+            file.save(os.path.join(current_app.config['UPLOAD_FOLDER'], filename))
+            images.append(filename)
 
         incident = Incident(
             farmer_id=profile.id,

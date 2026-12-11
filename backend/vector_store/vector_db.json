@@ -74,15 +74,6 @@
     },
     {
       "chunk_id": "chunk_9",
-      "source": "01_animals/cattle_buffalo.md",
-      "title": "Cattle and Buffalo",
-      "animal_type": "cattle",
-      "content": "Cattle and Buffalo\nKarnataka vaccination months (2025 schedule)\n- FMD: every 6 months, in May-June and November-December.\n- HS: yearly before monsoon (May-June). BQ: yearly before monsoon in endemic districts. Anthrax: yearly in designated endemic areas.",
-      "section": "Cattle and Buffalo\n## Karnataka vaccination months (2025 schedule)\n- FMD: every 6 months, in May-June and November-December.\n- HS: yearly before monsoon (May-June). BQ: yearly before monsoon in endemic districts. Anthrax: yearly in designated endemic areas.",
-      "word_count": 36
-    },
-    {
-      "chunk_id": "chunk_10",
       "source": "01_animals/pig.md",
       "title": "Pigs",
       "animal_type": "pig",
@@ -91,7 +82,7 @@
       "word_count": 60
     },
     {
-      "chunk_id": "chunk_11",
+      "chunk_id": "chunk_10",
       "source": "01_animals/pig.md",
       "title": "Pigs",
       "animal_type": "pig",
@@ -100,7 +91,7 @@
       "word_count": 44
     },
     {
-      "chunk_id": "chunk_12",
+      "chunk_id": "chunk_11",
       "source": "01_animals/pig.md",
       "title": "Pigs",
       "animal_type": "pig",
@@ -109,7 +100,7 @@
       "word_count": 73
     },
     {
-      "chunk_id": "chunk_13",
+      "chunk_id": "chunk_12",
       "source": "01_animals/pig.md",
       "title": "Pigs",
       "animal_type": "pig",
@@ -118,7 +109,7 @@
       "word_count": 114
     },
     {
-      "chunk_id": "chunk_14",
+      "chunk_id": "chunk_13",
       "source": "01_animals/pig.md",
       "title": "Pigs",
       "animal_type": "pig",
@@ -127,7 +118,7 @@
       "word_count": 51
     },
     {
-      "chunk_id": "chunk_15",
+      "chunk_id": "chunk_14",
       "source": "01_animals/poultry.md",
       "title": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)",
       "animal_type": "poultry",
@@ -136,7 +127,7 @@
       "word_count": 96
     },
     {
-      "chunk_id": "chunk_16",
+      "chunk_id": "chunk_15",
       "source": "01_animals/poultry.md",
       "title": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)",
       "animal_type": "poultry",
@@ -145,7 +136,7 @@
       "word_count": 35
     },
     {
-      "chunk_id": "chunk_17",
+      "chunk_id": "chunk_16",
       "source": "01_animals/poultry.md",
       "title": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)",
       "animal_type": "poultry",
@@ -154,7 +145,7 @@
       "word_count": 95
     },
     {
-      "chunk_id": "chunk_18",
+      "chunk_id": "chunk_17",
       "source": "01_animals/poultry.md",
       "title": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)",
       "animal_type": "poultry",
@@ -163,7 +154,7 @@
       "word_count": 61
     },
     {
-      "chunk_id": "chunk_19",
+      "chunk_id": "chunk_18",
       "source": "01_animals/poultry.md",
       "title": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)",
       "animal_type": "poultry",
@@ -172,16 +163,7 @@
       "word_count": 67
     },
     {
-      "chunk_id": "chunk_20",
-      "source": "01_animals/poultry.md",
-      "title": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)",
-      "animal_type": "poultry",
-      "content": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)\nKarnataka vaccination days (2025 schedule)\n- Newcastle/Ranikhet (RDVK or F1): day 7 by eye or nose drop; LaSota booster on day 28.\n- Gumboro (IBD): day 14 in drinking water; booster on day 21 (the broiler table above gives day 24-28; follow vet advice).",
-      "section": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)\n## Karnataka vaccination days (2025 schedule)\n- Newcastle/Ranikhet (RDVK or F1): day 7 by eye or nose drop; LaSota booster on day 28.\n- Gumboro (IBD): day 14 in drinking water; booster on day 21 (the broiler table above gives day 24-28; follow vet advice).",
-      "word_count": 52
-    },
-    {
-      "chunk_id": "chunk_21",
+      "chunk_id": "chunk_19",
       "source": "01_animals/sheep_goat.md",
       "title": "Sheep and Goats",
       "animal_type": "goat",
@@ -190,7 +172,7 @@
       "word_count": 15
     },
     {
-      "chunk_id": "chunk_22",
+      "chunk_id": "chunk_20",
       "source": "01_animals/sheep_goat.md",
       "title": "Sheep and Goats",
       "animal_type": "goat",
@@ -199,7 +181,7 @@
       "word_count": 95
     },
     {
-      "chunk_id": "chunk_23",
+      "chunk_id": "chunk_21",
       "source": "01_animals/sheep_goat.md",
       "title": "Sheep and Goats",
       "animal_type": "goat",
@@ -208,7 +190,7 @@
       "word_count": 96
     },
     {
-      "chunk_id": "chunk_24",
+      "chunk_id": "chunk_22",
       "source": "01_animals/sheep_goat.md",
       "title": "Sheep and Goats",
       "animal_type": "goat",
@@ -217,7 +199,7 @@
       "word_count": 102
     },
     {
-      "chunk_id": "chunk_25",
+      "chunk_id": "chunk_23",
       "source": "01_animals/sheep_goat.md",
       "title": "Sheep and Goats",
       "animal_type": "goat",
@@ -226,16 +208,7 @@
       "word_count": 28
     },
     {
-      "chunk_id": "chunk_26",
-      "source": "01_animals/sheep_goat.md",
-      "title": "Sheep and Goats",
-      "animal_type": "goat",
-      "content": "Sheep and Goats\nKarnataka vaccination months (2025 schedule)\n- PPR: 3 months of age and above; one dose protects for 3 years.\n- Enterotoxaemia: first dose at 3-4 months, before monsoon (May), then yearly.\n- Goat pox: yearly in December-January.",
-      "section": "Sheep and Goats\n## Karnataka vaccination months (2025 schedule)\n- PPR: 3 months of age and above; one dose protects for 3 years.\n- Enterotoxaemia: first dose at 3-4 months, before monsoon (May), then yearly.\n- Goat pox: yearly in December-January.",
-      "word_count": 40
-    },
-    {
-      "chunk_id": "chunk_27",
+      "chunk_id": "chunk_24",
       "source": "02_diseases/african_swine_fever.md",
       "title": "African Swine Fever",
       "animal_type": "pig",
@@ -244,7 +217,7 @@
       "word_count": 60
     },
     {
-      "chunk_id": "chunk_28",
+      "chunk_id": "chunk_25",
       "source": "02_diseases/avian_influenza.md",
       "title": "Avian Influenza",
       "animal_type": "poultry",
@@ -253,7 +226,7 @@
       "word_count": 64
     },
     {
-      "chunk_id": "chunk_29",
+      "chunk_id": "chunk_26",
       "source": "02_diseases/black_quarter.md",
       "title": "Black Quarter",
       "animal_type": "cattle",
@@ -262,7 +235,7 @@
       "word_count": 44
     },
     {
-      "chunk_id": "chunk_30",
+      "chunk_id": "chunk_27",
       "source": "02_diseases/bloat.md",
       "title": "Bloat (afara)",
       "animal_type": "cattle|goat",
@@ -271,7 +244,7 @@
       "word_count": 93
     },
     {
-      "chunk_id": "chunk_31",
+      "chunk_id": "chunk_28",
       "source": "02_diseases/bloat.md",
       "title": "Bloat (afara)",
       "animal_type": "cattle|goat",
@@ -280,7 +253,7 @@
       "word_count": 21
     },
     {
-      "chunk_id": "chunk_32",
+      "chunk_id": "chunk_29",
       "source": "02_diseases/brucellosis.md",
       "title": "Brucellosis",
       "animal_type": "cattle",
@@ -289,7 +262,7 @@
       "word_count": 48
     },
     {
-      "chunk_id": "chunk_33",
+      "chunk_id": "chunk_30",
       "source": "02_diseases/classical_swine_fever.md",
       "title": "Classical Swine Fever",
       "animal_type": "pig",
@@ -298,7 +271,7 @@
       "word_count": 63
     },
     {
-      "chunk_id": "chunk_34",
+      "chunk_id": "chunk_31",
       "source": "02_diseases/enterotoxaemia.md",
       "title": "Enterotoxaemia (overeating disease)",
       "animal_type": "goat",
@@ -307,7 +280,7 @@
       "word_count": 57
     },
     {
-      "chunk_id": "chunk_35",
+      "chunk_id": "chunk_32",
       "source": "02_diseases/fmd.md",
       "title": "Foot and Mouth Disease",
       "animal_type": "cattle|goat|pig",
@@ -316,7 +289,7 @@
       "word_count": 91
     },
     {
-      "chunk_id": "chunk_36",
+      "chunk_id": "chunk_33",
       "source": "02_diseases/haemorrhagic_septicaemia.md",
       "title": "Haemorrhagic Septicaemia (galghotu)",
       "animal_type": "cattle",
@@ -325,7 +298,7 @@
       "word_count": 61
     },
     {
-      "chunk_id": "chunk_37",
+      "chunk_id": "chunk_34",
       "source": "02_diseases/lumpy_skin_disease.md",
       "title": "Lumpy Skin Disease",
       "animal_type": "cattle",
@@ -334,7 +307,7 @@
       "word_count": 72
     },
     {
-      "chunk_id": "chunk_38",
+      "chunk_id": "chunk_35",
       "source": "02_diseases/mastitis.md",
       "title": "Mastitis",
       "animal_type": "cattle|goat",
@@ -343,7 +316,7 @@
       "word_count": 75
     },
     {
-      "chunk_id": "chunk_39",
+      "chunk_id": "chunk_36",
       "source": "02_diseases/metabolic_disorders.md",
       "title": "Metabolic Disorders of Dairy Cattle and Buffalo",
       "animal_type": "cattle",
@@ -352,7 +325,7 @@
       "word_count": 73
     },
     {
-      "chunk_id": "chunk_40",
+      "chunk_id": "chunk_37",
       "source": "02_diseases/metabolic_disorders.md",
       "title": "Metabolic Disorders of Dairy Cattle and Buffalo",
       "animal_type": "cattle",
@@ -361,7 +334,7 @@
       "word_count": 45
     },
     {
-      "chunk_id": "chunk_41",
+      "chunk_id": "chunk_38",
       "source": "02_diseases/metabolic_disorders.md",
       "title": "Metabolic Disorders of Dairy Cattle and Buffalo",
       "animal_type": "cattle",
@@ -370,7 +343,7 @@
       "word_count": 50
     },
     {
-      "chunk_id": "chunk_42",
+      "chunk_id": "chunk_39",
       "source": "02_diseases/newcastle_ranikhet.md",
       "title": "Newcastle Disease (Ranikhet)",
       "animal_type": "poultry",
@@ -379,7 +352,7 @@
       "word_count": 64
     },
     {
-      "chunk_id": "chunk_43",
+      "chunk_id": "chunk_40",
       "source": "02_diseases/poisoning_and_toxins.md",
       "title": "Poisoning and Feed Toxins",
       "animal_type": "cattle|goat|poultry",
@@ -388,7 +361,7 @@
       "word_count": 38
     },
     {
-      "chunk_id": "chunk_44",
+      "chunk_id": "chunk_41",
       "source": "02_diseases/poisoning_and_toxins.md",
       "title": "Poisoning and Feed Toxins",
       "animal_type": "cattle|goat|poultry",
@@ -397,7 +370,7 @@
       "word_count": 65
     },
     {
-      "chunk_id": "chunk_45",
+      "chunk_id": "chunk_42",
       "source": "02_diseases/poisoning_and_toxins.md",
       "title": "Poisoning and Feed Toxins",
       "animal_type": "cattle|goat|poultry",
@@ -406,7 +379,7 @@
       "word_count": 40
     },
     {
-      "chunk_id": "chunk_46",
+      "chunk_id": "chunk_43",
       "source": "02_diseases/ppr.md",
       "title": "PPR (goat plague)",
       "animal_type": "goat",
@@ -415,7 +388,7 @@
       "word_count": 81
     },
     {
-      "chunk_id": "chunk_47",
+      "chunk_id": "chunk_44",
       "source": "02_diseases/reproductive_disorders.md",
       "title": "Reproductive Disorders",
       "animal_type": "cattle|goat|pig",
@@ -424,7 +397,7 @@
       "word_count": 68
     },
     {
-      "chunk_id": "chunk_48",
+      "chunk_id": "chunk_45",
       "source": "02_diseases/reproductive_disorders.md",
       "title": "Reproductive Disorders",
       "animal_type": "cattle|goat|pig",
@@ -433,7 +406,7 @@
       "word_count": 87
     },
     {
-      "chunk_id": "chunk_49",
+      "chunk_id": "chunk_46",
       "source": "02_diseases/reproductive_disorders.md",
       "title": "Reproductive Disorders",
       "animal_type": "cattle|goat|pig",
@@ -442,7 +415,7 @@
       "word_count": 25
     },
     {
-      "chunk_id": "chunk_50",
+      "chunk_id": "chunk_47",
       "source": "02_diseases/reproductive_disorders.md",
       "title": "Reproductive Disorders",
       "animal_type": "cattle|goat|pig",
@@ -451,7 +424,7 @@
       "word_count": 52
     },
     {
-      "chunk_id": "chunk_51",
+      "chunk_id": "chunk_48",
       "source": "02_diseases/reproductive_disorders.md",
       "title": "Reproductive Disorders",
       "animal_type": "cattle|goat|pig",
@@ -460,7 +433,7 @@
       "word_count": 37
     },
     {
-      "chunk_id": "chunk_52",
+      "chunk_id": "chunk_49",
       "source": "02_diseases/reproductive_disorders.md",
       "title": "Reproductive Disorders",
       "animal_type": "cattle|goat|pig",
@@ -469,7 +442,7 @@
       "word_count": 40
     },
     {
-      "chunk_id": "chunk_53",
+      "chunk_id": "chunk_50",
       "source": "02_diseases/reproductive_disorders.md",
       "title": "Reproductive Disorders",
       "animal_type": "cattle|goat|pig",
@@ -478,7 +451,7 @@
       "word_count": 49
     },
     {
-      "chunk_id": "chunk_54",
+      "chunk_id": "chunk_51",
       "source": "02_diseases/sheep_goat_pox.md",
       "title": "Sheep and Goat Pox",
       "animal_type": "goat",
@@ -487,7 +460,7 @@
       "word_count": 51
     },
     {
-      "chunk_id": "chunk_55",
+      "chunk_id": "chunk_52",
       "source": "02_diseases/snakebite.md",
       "title": "Snakebite in Livestock",
       "animal_type": "cattle|goat",
@@ -496,7 +469,7 @@
       "word_count": 96
     },
     {
-      "chunk_id": "chunk_56",
+      "chunk_id": "chunk_53",
       "source": "03_management/clean_milk_and_residues.md",
       "title": "Clean Milk Production and Residues",
       "animal_type": "cattle|goat",
@@ -505,7 +478,7 @@
       "word_count": 82
     },
     {
-      "chunk_id": "chunk_57",
+      "chunk_id": "chunk_54",
       "source": "03_management/clean_milk_and_residues.md",
       "title": "Clean Milk Production and Residues",
       "animal_type": "cattle|goat",
@@ -514,7 +487,7 @@
       "word_count": 55
     },
     {
-      "chunk_id": "chunk_58",
+      "chunk_id": "chunk_55",
       "source": "03_management/clean_milk_and_residues.md",
       "title": "Clean Milk Production and Residues",
       "animal_type": "cattle|goat",
@@ -523,7 +496,7 @@
       "word_count": 86
     },
     {
-      "chunk_id": "chunk_59",
+      "chunk_id": "chunk_56",
       "source": "03_management/clean_milk_and_residues.md",
       "title": "Clean Milk Production and Residues",
       "animal_type": "cattle|goat",
@@ -532,7 +505,7 @@
       "word_count": 31
     },
     {
-      "chunk_id": "chunk_60",
+      "chunk_id": "chunk_57",
       "source": "03_management/deworming.md",
       "title": "Deworming",
       "animal_type": "cattle|goat|pig",
@@ -541,7 +514,7 @@
       "word_count": 86
     },
     {
-      "chunk_id": "chunk_61",
+      "chunk_id": "chunk_58",
       "source": "03_management/deworming.md",
       "title": "Deworming",
       "animal_type": "cattle|goat|pig",
@@ -550,7 +523,7 @@
       "word_count": 91
     },
     {
-      "chunk_id": "chunk_62",
+      "chunk_id": "chunk_59",
       "source": "03_management/fodder_and_silage.md",
       "title": "Fodder Crops, Silage and Azolla",
       "animal_type": "cattle|goat",
@@ -559,7 +532,7 @@
       "word_count": 104
     },
     {
-      "chunk_id": "chunk_63",
+      "chunk_id": "chunk_60",
       "source": "03_management/fodder_and_silage.md",
       "title": "Fodder Crops, Silage and Azolla",
       "animal_type": "cattle|goat",
@@ -568,7 +541,7 @@
       "word_count": 87
     },
     {
-      "chunk_id": "chunk_64",
+      "chunk_id": "chunk_61",
       "source": "03_management/neonatal_care.md",
       "title": "Neonatal Care",
       "animal_type": "cattle|goat|pig|poultry",
@@ -577,7 +550,7 @@
       "word_count": 75
     },
     {
-      "chunk_id": "chunk_65",
+      "chunk_id": "chunk_62",
       "source": "03_management/neonatal_care.md",
       "title": "Neonatal Care",
       "animal_type": "cattle|goat|pig|poultry",
@@ -586,7 +559,7 @@
       "word_count": 59
     },
     {
-      "chunk_id": "chunk_66",
+      "chunk_id": "chunk_63",
       "source": "03_management/neonatal_care.md",
       "title": "Neonatal Care",
       "animal_type": "cattle|goat|pig|poultry",
@@ -595,7 +568,7 @@
       "word_count": 57
     },
     {
-      "chunk_id": "chunk_67",
+      "chunk_id": "chunk_64",
       "source": "03_management/neonatal_care.md",
       "title": "Neonatal Care",
       "animal_type": "cattle|goat|pig|poultry",
@@ -604,7 +577,7 @@
       "word_count": 21
     },
     {
-      "chunk_id": "chunk_68",
+      "chunk_id": "chunk_65",
       "source": "03_management/neonatal_care.md",
       "title": "Neonatal Care",
       "animal_type": "cattle|goat|pig|poultry",
@@ -613,7 +586,7 @@
       "word_count": 24
     },
     {
-      "chunk_id": "chunk_69",
+      "chunk_id": "chunk_66",
       "source": "04_regulatory/fssai_milk_residue.md",
       "title": "FSSAI Milk Residue Rules",
       "animal_type": "cattle|goat",
@@ -622,7 +595,7 @@
       "word_count": 67
     },
     {
-      "chunk_id": "chunk_70",
+      "chunk_id": "chunk_67",
       "source": "04_regulatory/karnataka_biosecurity.md",
       "title": "Karnataka Livestock Biosecurity Protocol",
       "animal_type": "all",
@@ -631,7 +604,7 @@
       "word_count": 70
     },
     {
-      "chunk_id": "chunk_71",
+      "chunk_id": "chunk_68",
       "source": "04_regulatory/karnataka_biosecurity.md",
       "title": "Karnataka Livestock Biosecurity Protocol",
       "animal_type": "all",
@@ -640,7 +613,7 @@
       "word_count": 33
     },
     {
-      "chunk_id": "chunk_72",
+      "chunk_id": "chunk_69",
       "source": "05_breeds/cattle_buffalo_breeds.md",
       "title": "Cattle and Buffalo Breeds",
       "animal_type": "cattle",
@@ -649,7 +622,7 @@
       "word_count": 111
     },
     {
-      "chunk_id": "chunk_73",
+      "chunk_id": "chunk_70",
       "source": "05_breeds/cattle_buffalo_breeds.md",
       "title": "Cattle and Buffalo Breeds",
       "animal_type": "cattle",
@@ -658,7 +631,7 @@
       "word_count": 64
     },
     {
-      "chunk_id": "chunk_74",
+      "chunk_id": "chunk_71",
       "source": "05_breeds/small_ruminant_pig_poultry_breeds.md",
       "title": "Goat, Sheep, Pig and Poultry Breeds",
       "animal_type": "goat|pig|poultry",
@@ -667,7 +640,7 @@
       "word_count": 47
     },
     {
-      "chunk_id": "chunk_75",
+      "chunk_id": "chunk_72",
       "source": "05_breeds/small_ruminant_pig_poultry_breeds.md",
       "title": "Goat, Sheep, Pig and Poultry Breeds",
       "animal_type": "goat|pig|poultry",
@@ -676,7 +649,7 @@
       "word_count": 45
     },
     {
-      "chunk_id": "chunk_76",
+      "chunk_id": "chunk_73",
       "source": "05_breeds/small_ruminant_pig_poultry_breeds.md",
       "title": "Goat, Sheep, Pig and Poultry Breeds",
       "animal_type": "goat|pig|poultry",
@@ -685,7 +658,7 @@
       "word_count": 18
     },
     {
-      "chunk_id": "chunk_77",
+      "chunk_id": "chunk_74",
       "source": "05_breeds/small_ruminant_pig_poultry_breeds.md",
       "title": "Goat, Sheep, Pig and Poultry Breeds",
       "animal_type": "goat|pig|poultry",
@@ -694,7 +667,7 @@
       "word_count": 42
     },
     {
-      "chunk_id": "chunk_78",
+      "chunk_id": "chunk_75",
       "source": "06_costs/feed_costs.md",
       "title": "Feed Costs (India, December 2026)",
       "animal_type": "all",
@@ -703,7 +676,7 @@
       "word_count": 53
     },
     {
-      "chunk_id": "chunk_79",
+      "chunk_id": "chunk_76",
       "source": "06_costs/feed_costs.md",
       "title": "Feed Costs (India, December 2026)",
       "animal_type": "all",
@@ -712,7 +685,7 @@
       "word_count": 93
     },
     {
-      "chunk_id": "chunk_80",
+      "chunk_id": "chunk_77",
       "source": "06_costs/feed_costs.md",
       "title": "Feed Costs (India, December 2026)",
       "animal_type": "all",
@@ -721,7 +694,7 @@
       "word_count": 70
     },
     {
-      "chunk_id": "chunk_81",
+      "chunk_id": "chunk_78",
       "source": "06_costs/feed_costs.md",
       "title": "Feed Costs (India, December 2026)",
       "animal_type": "all",
@@ -730,7 +703,7 @@
       "word_count": 43
     },
     {
-      "chunk_id": "chunk_82",
+      "chunk_id": "chunk_79",
       "source": "06_costs/feed_costs.md",
       "title": "Feed Costs (India, December 2026)",
       "animal_type": "all",
@@ -739,7 +712,7 @@
       "word_count": 27
     },
     {
-      "chunk_id": "chunk_83",
+      "chunk_id": "chunk_80",
       "source": "06_costs/feed_costs.md",
       "title": "Feed Costs (India, December 2026)",
       "animal_type": "all",
@@ -748,7 +721,7 @@
       "word_count": 20
     },
     {
-      "chunk_id": "chunk_84",
+      "chunk_id": "chunk_81",
       "source": "06_costs/karnataka_market_prices.md",
       "title": "Karnataka Market Prices (December 2026)",
       "animal_type": "all",
@@ -757,7 +730,7 @@
       "word_count": 106
     },
     {
-      "chunk_id": "chunk_85",
+      "chunk_id": "chunk_82",
       "source": "06_costs/karnataka_market_prices.md",
       "title": "Karnataka Market Prices (December 2026)",
       "animal_type": "all",
@@ -766,7 +739,7 @@
       "word_count": 77
     },
     {
-      "chunk_id": "chunk_86",
+      "chunk_id": "chunk_83",
       "source": "06_costs/vet_treatment_costs.md",
       "title": "Veterinary Treatment Costs",
       "animal_type": "all",
@@ -775,7 +748,7 @@
       "word_count": 13
     },
     {
-      "chunk_id": "chunk_87",
+      "chunk_id": "chunk_84",
       "source": "06_costs/vet_treatment_costs.md",
       "title": "Veterinary Treatment Costs",
       "animal_type": "all",
@@ -784,7 +757,7 @@
       "word_count": 69
     },
     {
-      "chunk_id": "chunk_88",
+      "chunk_id": "chunk_85",
       "source": "06_costs/vet_treatment_costs.md",
       "title": "Veterinary Treatment Costs",
       "animal_type": "all",
@@ -793,7 +766,7 @@
       "word_count": 100
     },
     {
-      "chunk_id": "chunk_89",
+      "chunk_id": "chunk_86",
       "source": "06_costs/vet_treatment_costs.md",
       "title": "Veterinary Treatment Costs",
       "animal_type": "all",
@@ -802,7 +775,7 @@
       "word_count": 99
     },
     {
-      "chunk_id": "chunk_90",
+      "chunk_id": "chunk_87",
       "source": "06_costs/vet_treatment_costs.md",
       "title": "Veterinary Treatment Costs",
       "animal_type": "all",
@@ -811,7 +784,7 @@
       "word_count": 34
     },
     {
-      "chunk_id": "chunk_91",
+      "chunk_id": "chunk_88",
       "source": "07_services_schemes/karnataka_vet_services.md",
       "title": "Karnataka Veterinary Services",
       "animal_type": "all",
@@ -820,7 +793,7 @@
       "word_count": 31
     },
     {
-      "chunk_id": "chunk_92",
+      "chunk_id": "chunk_89",
       "source": "07_services_schemes/karnataka_vet_services.md",
       "title": "Karnataka Veterinary Services",
       "animal_type": "all",
@@ -829,7 +802,7 @@
       "word_count": 55
     },
     {
-      "chunk_id": "chunk_93",
+      "chunk_id": "chunk_90",
       "source": "07_services_schemes/karnataka_vet_services.md",
       "title": "Karnataka Veterinary Services",
       "animal_type": "all",
@@ -838,7 +811,7 @@
       "word_count": 45
     },
     {
-      "chunk_id": "chunk_94",
+      "chunk_id": "chunk_91",
       "source": "07_services_schemes/livestock_schemes_2026.md",
       "title": "Livestock Schemes and Subsidies",
       "animal_type": "all",
@@ -847,7 +820,7 @@
       "word_count": 96
     },
     {
-      "chunk_id": "chunk_95",
+      "chunk_id": "chunk_92",
       "source": "07_services_schemes/livestock_schemes_2026.md",
       "title": "Livestock Schemes and Subsidies",
       "animal_type": "all",
@@ -857,5 +830,5 @@
     }
   ],
   "backend": "chromadb",
-  "chunk_count": 95
+  "chunk_count": 92
 }

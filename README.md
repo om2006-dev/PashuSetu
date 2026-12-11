@@ -23,7 +23,7 @@ By compressing the time between "a cow gets sick" and "a vet is on the way," thi
 
 ## 🛠️ Tech Stack
 
-`Flask` · `SQLAlchemy` · `Flask-Login` · `Bootstrap 5` · `Chart.js` · `Leaflet Maps` · `Google Gemini API` · `SQLite`
+`Flask` · `SQLAlchemy` · `Flask-Login` · `Bootstrap 5` · `Chart.js` · `Leaflet Maps` · `Google Gemini API` · `SQLite` (local default) · optional Supabase PostgreSQL
 
 ## 🚀 Installation
 
@@ -47,6 +47,10 @@ python app.py
 Then visit **`http://localhost:5000`** 🎉
 
 On a hosted deployment (such as Vercel), set `SECRET_KEY` in the host's environment variables. The app will not start without it.
+
+### Optional Supabase PostgreSQL database
+
+The app keeps SQLite as its local default. To use Supabase PostgreSQL, add `DATABASE_URL` to `.env` locally and to the deployment environment. For Vercel, copy the **Transaction pooler** connection string from Supabase's **Connect** panel and include `sslmode=require`. Do not commit the populated connection string; `.env.example` contains only a placeholder. The Flask app continues using the existing SQLAlchemy models and routes. On first startup, it creates missing tables and seeds only when the districts table is empty; it does not copy existing SQLite records.
 
 Public sign-up is limited to farmers and veterinarians. District and state head accounts are not self-service.
 

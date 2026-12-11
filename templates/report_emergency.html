@@ -1,12 +1,12 @@
 {% extends "base.html" %}
-{% block title %}Report Emergency - Karnataka Biosecurity Network{% endblock %}
+{% block title %}Report Emergency - PashuSetu{% endblock %}
 {% block content %}
 <div class="container py-5">
     <div class="row justify-content-center">
         <div class="col-md-8">
             <div class="card shadow-sm">
-                <div class="card-header text-white" style="background:#8f312b;">
-                    <h4 class="fw-bold mb-0"><i class="fas fa-exclamation-triangle me-2"></i>Report Animal Health Emergency</h4>
+                <div class="card-header text-white bg-danger">
+                    <h4 class="fw-bold mb-0">Report Animal Health Emergency</h4>
                 </div>
                 <div class="card-body p-4">
                     <form method="POST" enctype="multipart/form-data" id="emergencyForm">
@@ -14,12 +14,12 @@
                         <!-- AI Vision Image Upload Section -->
                         <div class="mb-4 p-3 bg-light rounded border border-warning">
                             <label class="form-label fw-bold text-dark">
-                                <i class="fas fa-camera text-danger me-2"></i>1. Upload Image (AI Auto-Fill Enabled)
+                                <i class="fas fa-camera text-danger me-2"></i>1. Upload Image (Optional)
                             </label>
                             <input type="file" name="images" id="imageInput" class="form-control" accept="image/*" multiple capture="environment">
                             <small class="text-muted d-block mt-1">
                                 <i class="fas fa-magic text-primary me-1"></i>
-                                <strong>Smart Feature:</strong> Uploading photos will cause AI Vision to detect animal type, symptoms & auto-fill the questions below.
+                                <strong>Optional:</strong> A clear animal photo can help AI Vision detect the animal type and symptoms. You can submit a report without a photo.
                             </small>
 
                             <!-- AI Status Container -->
@@ -33,7 +33,7 @@
                             <div class="d-flex justify-content-between align-items-center mb-1">
                                 <label class="form-label fw-bold mb-0">Issue Title *</label>
                                 <button type="button" class="btn btn-sm btn-outline-warning text-dark py-0 px-2 fw-bold" onclick="startMicDictation('issueTitle')" title="Speak in Kannada/English">
-                                    <i class="fas fa-microphone text-danger me-1"></i>🎤 Speak
+                                    <i class="fas fa-microphone text-danger me-1"></i>Speak
                                 </button>
                             </div>
                             <input type="text" name="title" id="issueTitle" class="form-control" placeholder="e.g., Sudden mortality in poultry flock" required>
@@ -76,7 +76,7 @@
                             <div class="d-flex justify-content-between align-items-center mb-1">
                                 <label class="form-label fw-bold mb-0">Symptoms Observed *</label>
                                 <button type="button" class="btn btn-sm btn-outline-warning text-dark py-0 px-2 fw-bold" onclick="startMicDictation('symptomsInput')" title="Speak in Kannada/English">
-                                    <i class="fas fa-microphone text-danger me-1"></i>🎤 Speak
+                                    <i class="fas fa-microphone text-danger me-1"></i>Speak
                                 </button>
                             </div>
                             <textarea name="symptoms" id="symptomsInput" class="form-control" rows="2" placeholder="e.g., Fever, coughing, nasal discharge, reduced feed intake" required></textarea>
@@ -86,7 +86,7 @@
                             <div class="d-flex justify-content-between align-items-center mb-1">
                                 <label class="form-label fw-bold mb-0">Description *</label>
                                 <button type="button" class="btn btn-sm btn-outline-warning text-dark py-0 px-2 fw-bold" onclick="startMicDictation('descriptionInput')" title="Speak in Kannada/English">
-                                    <i class="fas fa-microphone text-danger me-1"></i>🎤 Speak
+                                    <i class="fas fa-microphone text-danger me-1"></i>Speak
                                 </button>
                             </div>
                             <textarea name="description" id="descriptionInput" class="form-control" rows="4" placeholder="Describe when it started, how many animals are affected, recent changes, and vaccination history..." required></textarea>
@@ -173,7 +173,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 ['issueTitle', 'animalType', 'symptomsInput', 'descriptionInput'].forEach(id => {
                     const el = document.getElementById(id);
                     if (el) {
-                        el.style.backgroundColor = '#e8f0fe';
+                        el.style.backgroundColor = getComputedStyle(document.documentElement).getPropertyValue('--color-glass-hover').trim();
                         el.style.transition = 'background-color 0.5s ease';
                         setTimeout(() => { el.style.backgroundColor = ''; }, 3000);
                     }
@@ -186,10 +186,17 @@ document.addEventListener('DOMContentLoaded', function() {
                     </div>
                 `;
             } else {
+                const animalNotDetected = data.error_code === 'animal_not_detected';
+                const message = animalNotDetected
+                    ? (currentLang === 'kn'
+                        ? 'ಈ ಚಿತ್ರದಲ್ಲಿ ಪಶುವನ್ನು ಗುರುತಿಸಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ನಿಜವಾದ ಪಶುವಿನ ಸ್ಪಷ್ಟ ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ ಅಥವಾ ಚಿತ್ರವಿಲ್ಲದೆ ವರದಿಯನ್ನು ಮುಂದುವರಿಸಿ.'
+                        : 'We could not identify a livestock animal in this photo. Please upload a clear photo of an actual animal, or continue without a photo.')
+                    : 'Could not auto-fill details from image. Please fill out the form manually.';
+                if (animalNotDetected) imageInput.value = '';
                 statusBox.innerHTML = `
                     <div class="alert alert-warning shadow-sm mb-0">
                         <i class="fas fa-exclamation-triangle me-2"></i>
-                        Could not auto-fill details from image. Please fill out the form manually.
+                        ${message}
                     </div>
                 `;
             }

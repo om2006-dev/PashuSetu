@@ -18,6 +18,9 @@ class AIService:
 Your task is ONLY to describe what is directly visible in the image.
 
 Rules:
+- First decide whether a real livestock animal is clearly visible.
+- If no livestock animal is visible, or you cannot identify one, set "is_animal" to false, set "animal" to an empty string, and do not guess.
+- If a livestock animal is visible, set "is_animal" to true and set "animal" to its species (cattle, goat, pig, or poultry).
 - Do NOT diagnose diseases.
 - Do NOT identify parasites unless they are unmistakably visible.
 - Do NOT mention disease names.
@@ -27,7 +30,8 @@ Rules:
 Return ONLY valid JSON in this format:
 
 {
-  "animal": "",
+  "is_animal": true,
+  "animal": "cattle|goat|pig|poultry",
   "visible_abnormalities": [],
   "possible_concern": "",
   "urgency": "",
@@ -70,7 +74,10 @@ Return ONLY valid JSON in this format:
                             elif raw_text.startswith("```"):
                                 raw_text = raw_text.split("```")[1].split("```")[0].strip()
                             
-                            return json.loads(raw_text)
+                            parsed = json.loads(raw_text)
+                            if isinstance(parsed, dict):
+                                return parsed
+                            raise ValueError("Vision model response must be a JSON object.")
                 except Exception as ex:
                     print(f"AIService Gemma Vision Error ({model_name}): {ex}")
 
@@ -101,19 +108,24 @@ Return ONLY valid JSON in this format:
                         raw_text = raw_text.split("```json")[1].split("```")[0].strip()
                     elif raw_text.startswith("```"):
                         raw_text = raw_text.split("```")[1].split("```")[0].strip()
-                    return json.loads(raw_text)
+                    parsed = json.loads(raw_text)
+                    if isinstance(parsed, dict):
+                        return parsed
+                    raise ValueError("Vision model response must be a JSON object.")
             except Exception as ex:
                 print(f"AIService NVIDIA Vision Error: {ex}")
 
         # Default fallback
         return {
-            "animal": "cattle",
-            "visible_abnormalities": ["Observable physical discomfort"],
-            "possible_concern": "Livestock distress observed",
-            "urgency": "medium",
-            "confidence": 0.85,
-            "requires_vet_review": True,
-            "farmer_action": "Requires veterinary examination."
+            "is_animal": False,
+            "animal": "",
+            "visible_abnormalities": [],
+            "possible_concern": "",
+            "urgency": "",
+            "confidence": 0.0,
+            "requires_vet_review": False,
+            "farmer_action": "",
+            "_analysis_available": False,
         }
 
     def translate_text_to_kannada(self, text):

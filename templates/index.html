@@ -1,113 +1,62 @@
 {% extends "base.html" %}
-{% block title %}Home - Karnataka Biosecurity Network{% endblock %}
+{% block title %}Home - PashuSetu{% endblock %}
 {% block content %}
-<!-- Hero Section -->
-<section class="hero-section">
-    <div class="container text-center">
-        <div class="page-kicker text-white mb-3">Field response network</div>
-        <h1 class="display-5 fw-bold mb-3">Protecting Karnataka's Livestock</h1>
-        <p class="lead mb-4 mx-auto" style="max-width: 720px;">Community-driven biosecurity network connecting farmers, veterinarians, and officials for rapid disease response</p>
-        <div class="d-flex flex-wrap justify-content-center gap-3">
-            <a href="{{ url_for('auth.signup') }}" class="btn btn-light btn-lg px-4">Join Network</a>
-            <a href="{{ url_for('auth.about') }}" class="btn btn-outline-light btn-lg px-4">Learn More</a>
-        </div>
-    </div>
-</section>
-
-<!-- Stats Section -->
-<section class="py-5 soft-section">
+<section class="hero">
     <div class="container">
-        <div class="row g-4">
-            <div class="col-md-3">
-                <div class="card stat-card p-4 text-center">
-                    <i class="fas fa-tractor fa-2x text-success mb-2"></i>
-                    <h3 class="fw-bold">{{ stats.total_farms }}</h3>
-                    <p class="text-muted mb-0">Registered Farms</p>
-                </div>
-            </div>
-            <div class="col-md-3">
-                <div class="card stat-card warning p-4 text-center">
-                    <i class="fas fa-exclamation-triangle fa-2x text-warning mb-2"></i>
-                    <h3 class="fw-bold">{{ stats.active_cases }}</h3>
-                    <p class="text-muted mb-0">Active Cases</p>
-                </div>
-            </div>
-            <div class="col-md-3">
-                <div class="card stat-card success p-4 text-center">
-                    <i class="fas fa-check-circle fa-2x text-success mb-2"></i>
-                    <h3 class="fw-bold">{{ stats.resolved_cases }}</h3>
-                    <p class="text-muted mb-0">Cases Resolved</p>
-                </div>
-            </div>
-            <div class="col-md-3">
-                <div class="card stat-card p-4 text-center">
-                    <i class="fas fa-user-md fa-2x text-primary mb-2"></i>
-                    <h3 class="fw-bold">{{ stats.total_vets }}</h3>
-                    <p class="text-muted mb-0">Veterinarians</p>
-                </div>
-            </div>
+        <span class="hero-pin mb-4"><span class="leaf-dot" aria-hidden="true"><i class="fas fa-location-dot"></i></span>Karnataka</span>
+        <div class="page-kicker mb-2">Farm to district, connected</div>
+        <h1 class="mb-3">One report can bring the right people together.</h1>
+        <p class="lead mb-0">PashuSetu helps farmers report animal health concerns, veterinarians review and respond, and district and state teams follow cases across Karnataka.</p>
+        <div class="hero-cta">
+            <a href="{{ url_for('auth.signup') }}" class="btn btn-primary btn-lg btn-leaf"><span class="leaf-dot" aria-hidden="true"><i class="fas fa-seedling"></i></span>Create an account</a>
+            <a href="{{ url_for('auth.about') }}" class="btn btn-outline-light btn-lg">See how it works</a>
         </div>
     </div>
 </section>
 
-<!-- Features Section -->
+<section class="network-counts" aria-label="PashuSetu network counts">
+    <div class="container">
+        <p class="network-counts-label mb-2">Current network snapshot</p>
+        <dl class="network-counts-list mb-0">
+            <div><dt>Farms</dt><dd>{{ stats.total_farms }}</dd></div>
+            <div><dt>Active cases</dt><dd>{{ stats.active_cases }}</dd></div>
+            <div><dt>Resolved cases</dt><dd>{{ stats.resolved_cases }}</dd></div>
+            <div><dt>Veterinarians</dt><dd>{{ stats.total_vets }}</dd></div>
+            <div><dt>Districts</dt><dd>{{ stats.districts_covered }}</dd></div>
+        </dl>
+    </div>
+</section>
+
+<section class="py-5 mt-4">
+    <div class="container">
+        <div class="mb-5">
+            <div class="page-kicker">A shared response</div>
+            <h2 class="mb-0">One report, a clear path to action.</h2>
+            <p class="text-muted mt-3 mb-0">Each role adds to the same incident record, from the first report through veterinary review and district monitoring.</p>
+        </div>
+        <ol class="workflow-list mb-0">
+            <li><span class="workflow-step">Farmer</span><h3 class="h5">Report the issue</h3><p class="text-muted mb-0">Describe symptoms and severity. Add an animal photo for AI-assisted review, or submit without one.</p></li>
+            <li><span class="workflow-step">Veterinarian</span><h3 class="h5">Review and respond</h3><p class="text-muted mb-0">Review cases, schedule a visit, record notes, and resolve the incident.</p></li>
+            <li><span class="workflow-step">District</span><h3 class="h5">Coordinate locally</h3><p class="text-muted mb-0">Review incidents, vaccination summaries, vet verification, and district alerts.</p></li>
+            <li><span class="workflow-step">State</span><h3 class="h5">Monitor statewide</h3><p class="text-muted mb-0">Follow district risk summaries, case counts, and state-wide messages.</p></li>
+        </ol>
+    </div>
+</section>
+
 <section class="py-5">
     <div class="container">
-        <div class="text-center mb-5">
-            <div class="page-kicker">Workflow</div>
-            <h2 class="fw-bold mb-0">How It Works</h2>
-        </div>
-        <div class="row g-4">
-            <div class="col-md-4 text-center">
-                <div class="feature-icon"><i class="fas fa-mobile-alt"></i></div>
-                <h4>Farmer Reports Issue</h4>
-                <p class="text-muted">Farmers report emergencies via simple dashboard with images and symptoms in Kannada or English.</p>
-            </div>
-            <div class="col-md-4 text-center">
-                <div class="feature-icon"><i class="fas fa-robot"></i></div>
-                <h4>AI Temporary Solution</h4>
-                <p class="text-muted">Gemini AI provides immediate temporary measures while the veterinarian travels to the farm.</p>
-            </div>
-            <div class="col-md-4 text-center">
-                <div class="feature-icon"><i class="fas fa-user-md"></i></div>
-                <h4>Vet Responds Quickly</h4>
-                <p class="text-muted">Nearby veterinarians receive alerts, schedule visits, and resolve cases efficiently.</p>
-            </div>
-        </div>
-        <div class="row g-4 mt-3">
-            <div class="col-md-4 text-center">
-                <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
-                <h4>District Monitoring</h4>
-                <p class="text-muted">District heads track active cases, vaccination coverage, and send targeted alerts.</p>
-            </div>
-            <div class="col-md-4 text-center">
-                <div class="feature-icon"><i class="fas fa-map-marked-alt"></i></div>
-                <h4>State Risk Mapping</h4>
-                <p class="text-muted">Real-time risk zone mapping with red/yellow/green indicators across all districts.</p>
-            </div>
-            <div class="col-md-4 text-center">
-                <div class="feature-icon"><i class="fas fa-comments"></i></div>
-                <h4>Community Network</h4>
-                <p class="text-muted">Direct messaging between all stakeholders ensures no information gap.</p>
-            </div>
+        <div class="alert-banner p-4 p-lg-5 rounded-4 d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3">
+            <div><div class="page-kicker mb-2">Built around real workflows</div><h2 class="h3 mb-2">A photo can help. It is never required to report.</h2><p class="text-muted mb-0">AI image analysis is an aid for the report. A veterinarian remains responsible for review and resolution.</p></div>
+            <a href="{{ url_for('auth.about') }}" class="btn btn-primary flex-shrink-0">Explore PashuSetu</a>
         </div>
     </div>
 </section>
 
-<!-- Disease Alert Banner -->
-<section class="py-4" style="background:#8f312b;color:white;">
+<section class="py-5 soft-section mt-5">
     <div class="container text-center">
-        <h4><i class="fas fa-bell me-2"></i>Current Alerts</h4>
-        <p class="mb-0">High alert for Avian Influenza in Belagavi and Kalaburagi districts. Strict biosecurity measures advised.</p>
-    </div>
-</section>
-
-<!-- CTA Section -->
-<section class="py-5 soft-section">
-    <div class="container text-center">
-        <h2 class="fw-bold mb-3">Ready to Secure Your Farm?</h2>
-        <p class="lead text-muted mb-4">Join thousands of Karnataka farmers in building a disease-resilient livestock sector</p>
-        <a href="{{ url_for('auth.signup') }}" class="btn btn-success btn-lg px-5">Register Now</a>
+        <h2 class="mb-3">Start with your role in the response.</h2>
+        <p class="lead text-muted mb-4">Create a PashuSetu account to report an issue or access your team dashboard.</p>
+        <a href="{{ url_for('auth.signup') }}" class="btn btn-primary btn-lg">Create an account</a>
     </div>
 </section>
 {% endblock %}

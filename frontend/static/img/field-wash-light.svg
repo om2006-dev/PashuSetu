@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfcf8"/>
+      <stop offset="0.6" stop-color="#f1f6ec"/>
+      <stop offset="1" stop-color="#e9f1e3"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.12" cy="0.1" r="0.55"><stop offset="0" stop-color="#a3c53c" stop-opacity="0.28"/><stop offset="1" stop-color="#a3c53c" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB" cx="0.9" cy="0.95" r="0.5"><stop offset="0" stop-color="#f2a541" stop-opacity="0.22"/><stop offset="1" stop-color="#f2a541" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#glowA)"/>
+  <rect width="1600" height="1000" fill="url(#glowB)"/>
+  <g opacity="0.55">
+    <path d="M-100 300 L700 120 L1700 330 L900 640Z" fill="#cfe2c6" opacity="0.5"/>
+    <path d="M-100 700 L520 460 L1500 760 L700 1100Z" fill="#dcebd2" opacity="0.6"/>
+    <path d="M900 -50 L1750 200 L1500 520 L760 260Z" fill="#e0eed8" opacity="0.7"/>
+  </g>
+  <g fill="none" stroke="#6f9020" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="3 12" stroke-linecap="round">
+    <path d="M-20 300 L700 120 L1620 330"/>
+    <path d="M-20 700 L520 460 L1500 760"/>
+  </g>
+</svg>

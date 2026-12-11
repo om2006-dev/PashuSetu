@@ -35,7 +35,7 @@
             <!-- SECTION 1: Farmer Report -->
             <div class="card mb-4 shadow-sm border-primary">
                 <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
-                    <h5 class="fw-bold mb-0"><i class="fas fa-user-edit me-2"></i>SECTION 1: Farmer Report</h5>
+                    <h5 class="fw-bold mb-0">SECTION 1: Farmer Report</h5>
                     <span class="badge bg-light text-primary fw-bold">Incident Information</span>
                 </div>
                 <div class="card-body">
@@ -82,7 +82,7 @@
             <!-- SECTION 2: Gemma Visual Analysis -->
             <div class="card mb-4 shadow-sm border-info">
                 <div class="card-header bg-info text-white d-flex justify-content-between align-items-center">
-                    <h5 class="fw-bold mb-0"><i class="fas fa-camera-retro me-2"></i>SECTION 2: Gemma Visual Analysis</h5>
+                    <h5 class="fw-bold mb-0">SECTION 2: Gemma Visual Analysis</h5>
                     <span class="badge bg-light text-info fw-bold">Structured Vision Output</span>
                 </div>
                 <div class="card-body">
@@ -121,7 +121,7 @@
                         </div>
                     </div>
 
-                    <h6 class="fw-bold text-secondary mb-2 small"><i class="fas fa-code me-1"></i>Raw Gemma Vision JSON:</h6>
+                    <h6 class="fw-bold text-secondary mb-2 small">Raw Gemma Vision JSON:</h6>
                     <pre class="bg-light p-3 border rounded font-monospace small mb-0">{{ gemma_out | tojson(indent=2) }}</pre>
                 </div>
             </div>
@@ -129,18 +129,18 @@
             <!-- SECTION 3: Agentic RAG Findings -->
             <div class="card mb-4 shadow-sm border-success">
                 <div class="card-header bg-success text-white d-flex justify-content-between align-items-center">
-                    <h5 class="fw-bold mb-0"><i class="fas fa-brain me-2"></i>SECTION 3: Agentic RAG Findings</h5>
+                    <h5 class="fw-bold mb-0">SECTION 3: Agentic RAG Findings</h5>
                     <span class="badge bg-light text-success fw-bold">Semantic Knowledge Synthesis</span>
                 </div>
                 <div class="card-body">
                     <div class="mb-3 p-3 bg-light rounded border">
-                        <h6 class="fw-bold text-success"><i class="fas fa-exclamation-triangle me-2"></i>Possible Concern</h6>
+                        <h6 class="fw-bold text-success">Possible Concern</h6>
                         <div class="markdown-content mb-0">{{ vet_sum.get('possible_concern') or 'Requires clinical inspection by visiting veterinarian.' }}</div>
                     </div>
 
                     <!-- Retrieved Reference Documents -->
                     <div class="mb-3">
-                        <h6 class="fw-bold text-secondary mb-2"><i class="fas fa-book-medical me-2"></i>Retrieved Reference Documents (Source Cited)</h6>
+                        <h6 class="fw-bold text-secondary mb-2">Retrieved Reference Documents (Source Cited)</h6>
                         {% if retrieved_docs %}
                         <div class="accordion" id="ragDocsAccordion">
                             {% for doc in retrieved_docs %}
@@ -168,19 +168,19 @@
                     <div class="row g-3">
                         <div class="col-md-6">
                             <div class="p-3 bg-light rounded border h-100">
-                                <h6 class="fw-bold text-warning"><i class="fas fa-shield-alt me-2"></i>Immediate Precautions</h6>
+                                <h6 class="fw-bold text-warning">Immediate Precautions</h6>
                                 <div class="markdown-content small mb-0">{{ vet_sum.get('immediate_precautions') or 'Isolate animal and restrict handler movement.' }}</div>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="p-3 bg-light rounded border h-100">
-                                <h6 class="fw-bold text-danger"><i class="fas fa-door-closed me-2"></i>Isolation Recommendations</h6>
+                                <h6 class="fw-bold text-danger">Isolation Recommendations</h6>
                                 <div class="markdown-content small mb-0">{{ vet_sum.get('isolation_recommendation') or 'Isolate at least 100 meters away from healthy livestock.' }}</div>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="p-3 bg-light rounded border h-100">
-                                <h6 class="fw-bold text-info"><i class="fas fa-user-shield me-2"></i>Farmer Advisory</h6>
+                                <h6 class="fw-bold text-info">Farmer Advisory</h6>
                                 <ul class="small mb-0 ps-3">
                                     {% for rec in farmer_resp.get('recommended', []) %}
                                     <li>{{ rec }}</li>
@@ -193,7 +193,7 @@
                         </div>
                         <div class="col-md-6">
                             <div class="p-3 bg-light rounded border h-100">
-                                <h6 class="fw-bold text-primary"><i class="fas fa-stethoscope me-2"></i>Veterinary Advisory</h6>
+                                <h6 class="fw-bold text-primary">Veterinary Advisory</h6>
                                 <div class="markdown-content small mb-0">{{ vet_sum.get('vet_advisory') or 'Clinical evaluation and diagnostic sample collection advised.' }}</div>
                             </div>
                         </div>
@@ -208,7 +208,7 @@
             <!-- SECTION 4: AI Recommendation -->
             <div class="card mb-4 shadow-sm border-warning">
                 <div class="card-header bg-warning text-dark d-flex justify-content-between align-items-center">
-                    <h5 class="fw-bold mb-0"><i class="fas fa-robot me-2"></i>SECTION 4: AI Decision Support Recommendation</h5>
+                    <h5 class="fw-bold mb-0">SECTION 4: AI Decision Support Recommendation</h5>
                     <span class="badge bg-dark text-white fw-bold">Rule-Based Decision Guidance</span>
                 </div>
                 <div class="card-body">
@@ -218,7 +218,7 @@
                         <i class="fas fa-check-circle fa-2x me-3"></i>
                         <div>
                             <h6 class="fw-bold mb-1">Recommended Action:</h6>
-                            <p class="mb-1"><strong>✓ Veterinary visit not immediately required. Continue monitoring.</strong></p>
+                            <p class="mb-1"><strong>Veterinary visit not immediately required. Continue monitoring.</strong></p>
                             <small class="text-muted">Reason: Low risk severity detected. Standard farmer biosecurity measures apply.</small>
                         </div>
                     </div>
@@ -227,7 +227,7 @@
                         <i class="fas fa-exclamation-circle fa-2x me-3"></i>
                         <div>
                             <h6 class="fw-bold mb-1">Recommended Action:</h6>
-                            <p class="mb-1"><strong>✓ Veterinary review recommended within 24 hours.</strong></p>
+                            <p class="mb-1"><strong>Veterinary review recommended within 24 hours.</strong></p>
                             <small class="text-muted">Reason: Moderate symptoms and guidance indicate veterinary review is necessary.</small>
                         </div>
                     </div>
@@ -236,7 +236,7 @@
                         <i class="fas fa-bell fa-2x me-3"></i>
                         <div>
                             <h6 class="fw-bold mb-1">Recommended Action:</h6>
-                            <p class="mb-1"><strong>✓ Immediate veterinary visit recommended, escalate to district authority after verification.</strong></p>
+                            <p class="mb-1"><strong>Immediate veterinary visit recommended, escalate to district authority after verification.</strong></p>
                             <small class="text-muted">Reason: High severity / contagious risk signs detected. Requires emergency containment.</small>
                         </div>
                     </div>
@@ -248,12 +248,12 @@
             <!-- SECTION 5: Veterinarian Verification -->
             <div class="card mb-4 shadow-sm border-dark">
                 <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center">
-                    <h5 class="fw-bold mb-0"><i class="fas fa-user-check me-2"></i>SECTION 5: Veterinarian Verification & Corrections</h5>
+                    <h5 class="fw-bold mb-0">SECTION 5: Veterinarian Verification & Corrections</h5>
                     <span class="badge bg-light text-dark fw-bold">Interactive Review Panel</span>
                 </div>
                 <div class="card-body">
                     <form id="vetVerificationForm">
-                        <h6 class="fw-bold mb-2 text-primary"><i class="fas fa-poll me-1"></i>AI Assessment Accuracy Check</h6>
+                        <h6 class="fw-bold mb-2 text-primary">AI Assessment Accuracy Check</h6>
                         <div class="mb-3 bg-light p-3 border rounded">
                             <label class="form-label d-block fw-bold small">Is the AI assessment correct?</label>
                             <div class="form-check form-check-inline">
@@ -270,7 +270,7 @@
                             </div>
                         </div>
 
-                        <h6 class="fw-bold mb-2 text-primary"><i class="fas fa-edit me-1"></i>Editable Fields for Veterinarian Corrections</h6>
+                        <h6 class="fw-bold mb-2 text-primary">Editable Fields for Veterinarian Corrections</h6>
                         <div class="row g-3">
                             <div class="col-md-6">
                                 <label class="form-label small fw-bold">Issue Title</label>
@@ -309,7 +309,7 @@
             <!-- SECTION 6: Final Decision -->
             <div class="card mb-4 shadow-sm border-secondary">
                 <div class="card-header bg-secondary text-white d-flex justify-content-between align-items-center">
-                    <h5 class="fw-bold mb-0"><i class="fas fa-gavel me-2"></i>SECTION 6: Final Decision & Verification Actions</h5>
+                    <h5 class="fw-bold mb-0">SECTION 6: Final Decision & Verification Actions</h5>
                     <span class="badge bg-light text-dark fw-bold">Veterinarian Authorization</span>
                 </div>
                 <div class="card-body text-center py-4">
@@ -336,7 +336,7 @@
             {% if correction %}
             <div class="card border-warning mb-4 shadow-sm">
                 <div class="card-header bg-warning text-dark fw-bold">
-                    <i class="fas fa-history me-2"></i>Audit Trail: Stored Veterinarian Verification & Corrections Record
+                    Audit Trail: Stored Veterinarian Verification & Corrections Record
                 </div>
                 <div class="card-body bg-light">
                     <p class="small text-muted mb-2">Verified at: {{ correction.verified_at }} | Reviewed by: Dr. {{ current_user.username }}</p>
@@ -393,16 +393,18 @@ function submitFinalDecision(action) {
         statusBox.className = 'mt-3 alert alert-danger py-2 small';
         statusBox.innerText = 'Server error occurred during verification.';
     });
+}
 </script>
 
 <!-- Markdown Parser for AI Output -->
-<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
 <script>
   document.addEventListener("DOMContentLoaded", function() {
     const mdElements = document.querySelectorAll('.markdown-content');
     mdElements.forEach(el => {
       if (el.textContent) {
-         el.innerHTML = marked.parse(el.textContent);
+         el.innerHTML = DOMPurify.sanitize(marked.parse(el.textContent));
       }
     });
   });

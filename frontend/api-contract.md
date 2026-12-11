@@ -200,9 +200,10 @@ Other roles on the farmer routes get `302 /` with "Access denied".
 | `description` | str | none | |
 | `affected_count` | int | 1 | Empty or non-numeric is a `500`. |
 | `severity` | Severity | `medium` | |
-| `images` | file, repeatable | none | `png`, `jpg`, `jpeg`, `gif`. Others are silently dropped. |
+| `images` | file, repeatable | none | Optional. `png`, `jpg`, `jpeg`, `gif`; supplied photos must show a recognized livestock animal. Others are silently dropped. |
 
 - Success: `302 /incident/<id>`. New incidents are `status: "pending"`.
+- Rejected/unchecked photo: `422 animal_not_detected` or `503 image_analysis_unavailable`. The farmer can upload a clear animal photo or remove the photo and submit without one.
 - **Slow:** the AI pipeline runs inside the request, with 35 s timeouts per model attempt. Show a busy state and prevent double submission. The incident is saved before the pipeline runs, so a retry after a timeout can create a duplicate.
 - Stored filenames are `incident_YYYYMMDD_HHMMSS_<sanitised original>`.
 - Vets in the district get a `Message`. No `Notification` is created and the district risk level does not change.
@@ -509,7 +510,8 @@ Flash categories used: `success`, `danger`, `warning`, `info`.
 | Data | Why |
 |---|---|
 | `/api/district/<id>/stats` `incidents` | Random numbers. Do not chart them. |
-| `analyze-image` results with no provider available | Canned: "cattle", "Livestock distress observed", confidence `0.85`, `success: true`. Not distinguishable by any flag. |
+| `analyze-image` with no vision provider available | Returns `503` with `error_code: image_analysis_unavailable`; the client should let the user retry later or enter report details manually. |
+| `analyze-image` with no livestock animal identified | Returns `422` with `error_code: animal_not_detected`; ask the user to upload a clear image of an actual animal. |
 | `confidence` values | Model-reported or hard-coded defaults, not a measured accuracy. |
 | `RagResult` text with no model available | Template sentences naming the top document. |
 | `District.vaccination_coverage`, `risk_level` | Start as seed values. Only risk changes at runtime, and it never goes back down. |

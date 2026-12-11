@@ -4,6 +4,7 @@ from backend.services.ai_service import AIService
 from backend.services.incident_service import IncidentService
 from backend.services.dashboard_service import DashboardService
 from backend.services.voice_service import VoiceService
+from backend.rag.animal_filter import normalize_animal
 import base64
 import os
 import tempfile
@@ -39,6 +40,27 @@ def analyze_image_endpoint():
 
         # Step 1: Gemma Vision Analysis
         gemma_json = ai_service.analyze_image_with_gemma(image_bytes, mime_type)
+
+        # Do not let an empty or out-of-scope prediction fall through to the
+        # image agent, whose general-purpose fallback is cattle.
+        analysis_available = gemma_json.pop('_analysis_available', True)
+        if not analysis_available:
+            return jsonify({
+                'success': False,
+                'error_code': 'image_analysis_unavailable',
+                'error': 'Image analysis is unavailable right now. Please try again later or fill out the report manually.'
+            }), 503
+
+        animal = gemma_json.get('animal_type') or gemma_json.get('animal')
+        model_says_no_animal = gemma_json.get('is_animal') is False or str(
+            gemma_json.get('is_animal', '')
+        ).strip().lower() in {'false', 'no', '0'}
+        if model_says_no_animal or not normalize_animal(animal):
+            return jsonify({
+                'success': False,
+                'error_code': 'animal_not_detected',
+                'error': 'We could not identify a livestock animal in this photo. Please upload a clear image of an actual animal.'
+            }), 422
 
         # Step 2: Run Agentic RAG Pipeline
         if _rag_service:

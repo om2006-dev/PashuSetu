@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}Login - PashuSetu{% endblock %}
+{% block content %}
+<div class="auth-wrap bg-photo position-relative">
+    <div class="card position-relative" style="max-width: 28rem; z-index: 1;">
+        <div class="card-body p-4 p-md-5">
+            <div class="text-center mb-4">
+                <div class="page-kicker">Secure access</div>
+                <h2 class="mb-0">Login</h2>
+            </div>
+            <form method="POST">
+                <div class="mb-3">
+                    <label class="form-label" for="username">Username</label>
+                    <input type="text" id="username" name="username" class="form-control" autocomplete="username" required>
+                </div>
+                <div class="mb-4">
+                    <label class="form-label" for="password">Password</label>
+                    <input type="password" id="password" name="password" class="form-control" autocomplete="current-password" required>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Login</button>
+            </form>
+            <hr class="my-4">
+            <p class="text-center mb-3">Don't have an account? <a href="{{ url_for('auth.signup') }}">Sign Up</a></p>
+            <div class="p-3 rounded-4 glass-light border">
+                <small class="text-muted d-block fw-bold mb-2"><i class="fas fa-key me-1" aria-hidden="true"></i>Quick 1-Click Demo Login:</small>
+                <div class="d-flex flex-wrap gap-2">
+                    <button type="button" class="btn btn-sm btn-outline-success" onclick="fillLogin('farmer_bengaluru_urban_1', 'farmer123')"><i class="fas fa-tractor me-1" aria-hidden="true"></i>Farmer</button>
+                    <button type="button" class="btn btn-sm btn-outline-primary" onclick="fillLogin('vet_bengaluru_urban_1', 'vet123')"><i class="fas fa-user-md me-1" aria-hidden="true"></i>Veterinarian</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function fillLogin(username, password) {
+    document.querySelector('input[name="username"]').value = username;
+    document.querySelector('input[name="password"]').value = password;
+    document.querySelector('form').submit();
+}
+</script>
+{% endblock %}

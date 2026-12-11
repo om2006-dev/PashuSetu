@@ -1,18 +1,18 @@
 {% extends "base.html" %}
-{% block title %}State Dashboard - Karnataka Biosecurity Network{% endblock %}
+{% block title %}State Dashboard - PashuSetu{% endblock %}
 {% block content %}
 <div class="container-fluid">
     <div class="row">
         <!-- Sidebar -->
         <div class="col-md-3 col-lg-2 dashboard-sidebar p-0">
             <div class="p-3">
-                <h5 class="fw-bold text-danger"><i class="fas fa-landmark me-2"></i>State Panel</h5>
+                <h5 class="fw-bold text-danger">State Panel</h5>
                 <hr>
                 <nav class="nav flex-column">
                     <a class="nav-link active" href="{{ url_for('state.state_dashboard') }}"><i class="fas fa-home me-2"></i>Dashboard</a>
                     <a class="nav-link" href="#map"><i class="fas fa-map-marked-alt me-2"></i>Risk Map</a>
                     <a class="nav-link" href="#districts"><i class="fas fa-chart-bar me-2"></i>Districts</a>
-                    <a class="nav-link" href="#ai-insights"><i class="fas fa-brain me-2"></i>AI Insights</a>
+                    <a class="nav-link" href="#ai-insights"><i class="fas fa-lightbulb me-2"></i>District Watch Notes</a>
                     <a class="nav-link" href="#alerts"><i class="fas fa-bullhorn me-2"></i>Send Alerts</a>
                 </nav>
             </div>
@@ -26,19 +26,18 @@
                     <h3 class="fw-bold">Karnataka State Overview</h3>
                     <p class="text-muted mb-0">Animal Husbandry & Veterinary Services Department</p>
                 </div>
-                <button class="btn btn-danger" onclick="loadAIInsights()">
-                    <i class="fas fa-brain me-2"></i>Generate AI Insights
+                <button class="btn btn-primary" onclick="loadAIInsights()">
+                    <i class="fas fa-lightbulb me-2"></i>Load district watch notes
                 </button>
             </div>
 
             <!-- Official NADRES Redirect Button -->
-            <div class="nadres-redirect-card mb-4" style="background: #ffffff; padding: 24px; border-radius: 12px; border: 1px solid #e5e7eb; box-shadow: 0 2px 10px rgba(0,0,0,0.04); display: flex; align-items: center; justify-content: space-between;">
+            <div class="card glass mb-4 p-4 d-flex flex-row align-items-center justify-content-between gap-3 flex-wrap">
                 <div>
-                    <h3 style="margin: 0 0 8px 0; color: #111827; font-size: 18px;"><i class="fas fa-satellite-dish text-primary me-2"></i>Early Warning Intelligence</h3>
-                    <p style="margin: 0; color: #6b7280; font-size: 14px;">Access state-wide livestock disease forewarning maps and district risk analyses.</p>
+                    <h3 class="h5 mb-2">External disease forecasting</h3>
+                    <p class="text-muted small mb-0">Open the NADRES forecast service in a new tab.</p>
                 </div>
-                <a href="https://nivedi.res.in/Nadres_v2/all_disease_forecast_state_wise/forecast/" target="_blank" rel="noopener noreferrer" style="background-color: #1d4ed8; color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; display: inline-flex; align-items: center; gap: 8px; transition: background-color 0.2s;">
-                    <span>🌍</span> View NADRES 3.0 Dashboard
+                <a href="https://nivedi.res.in/Nadres_v2/all_disease_forecast_state_wise/forecast/" target="_blank" rel="noopener noreferrer" class="btn btn-primary"> View NADRES 3.0 Dashboard
                     <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"></path>
                     </svg>
@@ -118,17 +117,17 @@
             <!-- Map -->
             <div class="card mb-4" id="map">
                 <div class="card-header bg-white d-flex justify-content-between align-items-center">
-                    <h5 class="fw-bold mb-0"><i class="fas fa-map-marked-alt me-2"></i>Live Risk Zone Map</h5>
+                    <h5 class="fw-bold mb-0">District risk map</h5>
                     <div id="map-legend">
-                        <span class="badge" style="background-color: #c62828;">Red: High</span>
-                        <span class="badge" style="background-color: #f9a825;">Yellow: Mod</span>
-                        <span class="badge" style="background-color: #2e7d32;">Green: Low</span>
+                        <span class="badge pill-risk-red">Red: High</span>
+                        <span class="badge pill-risk-yellow">Yellow: Mod</span>
+                        <span class="badge pill-risk-green">Green: Low</span>
                     </div>
                 </div>
                 <div class="card-body p-0 position-relative">
                     <div id="stateMap"></div>
                     <div class="map-overlay-info">
-                        <small class="text-muted"><i class="fas fa-info-circle me-1"></i>Radius indicates active cases.</small>
+                        <small class="text-muted"><i class="fas fa-info-circle me-1"></i>Markers are district centres; marker size reflects active cases.</small>
                     </div>
                 </div>
             </div>
@@ -138,7 +137,7 @@
                 <div class="col-lg-8 mb-4" id="districts">
                     <div class="card">
                         <div class="card-header bg-white">
-                            <h5 class="fw-bold mb-0"><i class="fas fa-chart-bar me-2"></i>District Performance</h5>
+                            <h5 class="fw-bold mb-0">Cases by district</h5>
                         </div>
                         <div class="card-body">
                             <canvas id="districtChart" height="250"></canvas>
@@ -150,7 +149,7 @@
                 <div class="col-lg-4 mb-4">
                     <div class="card">
                         <div class="card-header bg-white">
-                            <h5 class="fw-bold mb-0"><i class="fas fa-shield-alt me-2"></i>Biosecurity Status</h5>
+                            <h5 class="fw-bold mb-0">Farm biosecurity records</h5>
                         </div>
                         <div class="card-body">
                             <canvas id="bioPieChart" height="200"></canvas>
@@ -162,12 +161,12 @@
             <!-- AI Insights -->
             <div class="card mb-4" id="ai-insights">
                 <div class="card-header bg-dark text-white">
-                    <h5 class="fw-bold mb-0"><i class="fas fa-brain me-2"></i>AI-Powered Insights</h5>
+                    <h5 class="fw-bold mb-0">Rule-based district watch notes</h5>
                 </div>
                 <div class="card-body" id="aiInsightsContainer">
                     <div class="text-center py-4 text-muted">
                         <i class="fas fa-robot fa-3x mb-2"></i>
-                        <p>Click "Generate AI Insights" to get AI-powered recommendations based on current risk zones and incident patterns.</p>
+                        <p>Load the current rule-based notes from district risk levels, vaccination coverage, and pending incident counts.</p>
                     </div>
                 </div>
             </div>
@@ -175,7 +174,7 @@
             <!-- Districts Table -->
             <div class="card mb-4">
                 <div class="card-header bg-white">
-                    <h5 class="fw-bold mb-0"><i class="fas fa-table me-2"></i>All Districts Summary</h5>
+                    <h5 class="fw-bold mb-0">All Districts Summary</h5>
                 </div>
                 <div class="card-body">
                     <div class="table-responsive">
@@ -221,7 +220,7 @@
             <!-- Send State Alert -->
             <div class="card mb-4" id="alerts">
                 <div class="card-header bg-danger text-white">
-                    <h5 class="fw-bold mb-0"><i class="fas fa-bullhorn me-2"></i>Send State-Wide Alert</h5>
+                    <h5 class="fw-bold mb-0">Send State-Wide Alert</h5>
                 </div>
                 <div class="card-body">
                     <form method="POST" action="{{ url_for('state.state_send_alert') }}">
@@ -271,7 +270,7 @@
             <!-- Recent Alerts -->
             <div class="card">
                 <div class="card-header bg-white">
-                    <h5 class="fw-bold mb-0"><i class="fas fa-history me-2"></i>Recent State Alerts</h5>
+                    <h5 class="fw-bold mb-0">Recent State Alerts</h5>
                 </div>
                 <div class="card-body">
                     {% for msg in messages %}
@@ -309,11 +308,12 @@ document.addEventListener('DOMContentLoaded', function() {
         // Add district markers
         districts.forEach(d => {
             if (!d.lat || !d.lng) return;
-            const color = d.risk === 'red' ? '#c62828' : d.risk === 'yellow' ? '#f9a825' : '#2e7d32';
+            const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+            const color = css(d.risk === 'red' ? '--color-risk-red' : d.risk === 'yellow' ? '--color-risk-yellow' : '--color-risk-green');
             const marker = L.circleMarker([d.lat, d.lng], {
                 radius: 12 + (d.active * 1.5), 
                 fillColor: color,
-                color: '#fff',
+                color: css('--color-ink'),
                 weight: 2,
                 opacity: 1,
                 fillOpacity: 0.8
@@ -346,12 +346,12 @@ document.addEventListener('DOMContentLoaded', function() {
                     {
                         label: 'Total Cases',
                         data: districts.map(d => d.cases),
-                        backgroundColor: 'rgba(198, 40, 40, 0.7)'
+                            backgroundColor: css('--color-risk-red')
                     },
                     {
                         label: 'Active Cases',
                         data: districts.map(d => d.active),
-                        backgroundColor: 'rgba(249, 168, 37, 0.7)'
+                            backgroundColor: css('--color-risk-yellow')
                     }
                 ]
             },
@@ -367,13 +367,16 @@ document.addEventListener('DOMContentLoaded', function() {
     if (bioCtx) {
         const totalSecure = districts.reduce((sum, d) => sum + d.secure, 0);
         const totalInsecure = districts.reduce((sum, d) => sum + d.insecure, 0);
+        const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+        Chart.defaults.color = css('--color-ink');
         new Chart(bioCtx.getContext('2d'), {
             type: 'pie',
             data: {
                 labels: ['Biosecure Farms', 'Non-Biosecure Farms'],
                 datasets: [{
                     data: [totalSecure, totalInsecure],
-                    backgroundColor: ['#2e7d32', '#c62828']
+                    backgroundColor: [css('--color-risk-green'), css('--color-risk-red')],
+                    borderColor: css('--color-glass-fill-solid')
                 }]
             }
         });
@@ -389,10 +392,14 @@ function loadAIInsights() {
         .then(r => r.json())
         .then(data => {
             let html = '';
+            if (!Array.isArray(data) || data.length === 0) {
+                container.innerHTML = '<p class="text-muted mb-0">No district watch notes are available right now.</p>';
+                return;
+            }
             data.forEach(insight => {
                 html += `
                     <div class="alert alert-info border-start border-4 border-primary p-3 mb-3">
-                        <h6 class="fw-bold"><i class="fas fa-lightbulb me-2 text-warning"></i>${insight.title}</h6>
+                        <h6 class="fw-bold">${insight.title}</h6>
                         <p class="mb-0">${insight.content}</p>
                     </div>
                 `;
