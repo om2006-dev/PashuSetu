@@ -238,3 +238,11 @@ class VaccinationRecord(db.Model):
 
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
+
+
+class VoiceCallEvent(db.Model):
+    """Idempotency record for Sarvam call-completion webhook deliveries."""
+    __tablename__ = 'voice_call_events'
+    interaction_id = db.Column(db.String(160), primary_key=True)
+    incident_id = db.Column(db.Integer, db.ForeignKey('incidents.id'), nullable=False)
+    created_at = db.Column(db.DateTime, default=get_ist, nullable=False)

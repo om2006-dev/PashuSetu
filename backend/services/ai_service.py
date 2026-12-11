@@ -332,3 +332,38 @@ Rules:
             base_solution.append("🚨 EMERGENCY: Multiple sudden deaths require immediate veterinary investigation and sample collection.")
 
         return "[Source: Offline Fallback System]\n\n" + "\n".join(base_solution)
+
+    def extract_livestock_incident_from_text(self, transcript):
+        """Extract only caller-stated incident details from a Sarvam transcript."""
+        if not transcript or not str(transcript).strip() or not self.gemma_key or self.gemma_key.startswith('nvapi-'):
+            return None
+
+        prompt = f'''Extract a livestock health incident from this phone-call transcript.
+The transcript may be English or an Indian language. Do not diagnose a disease or invent facts.
+Return ONLY a JSON object with these keys:
+{{"is_livestock_incident": true, "animal_type": "cattle|goat|pig|poultry|", "title": "", "symptoms": "", "description": "", "severity": "low|medium|high|critical|", "affected_count": 1, "village": "", "taluk": "", "district": "", "dead_count": 0, "call_language": "", "info_missing": []}}
+Set is_livestock_incident false if the caller did not report a livestock health issue. Use empty strings for unknown fields. Set symptoms only from what the caller actually said. Preserve the meaning of the original language.
+
+TRANSCRIPT:
+{str(transcript)[:8000]}'''
+
+        for model_name in ('gemini-3.5-flash', 'gemini-2.5-flash'):
+            try:
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={self.gemma_key}"
+                response = requests.post(
+                    url,
+                    json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.1}},
+                    timeout=25,
+                )
+                if response.status_code != 200:
+                    continue
+                parts = response.json().get('candidates', [{}])[0].get('content', {}).get('parts', [])
+                raw_text = ''.join(part.get('text', '') for part in parts if not part.get('thought')).strip()
+                if raw_text.startswith('```'):
+                    raw_text = raw_text.split('```', 2)[1].removeprefix('json').strip()
+                parsed = json.loads(raw_text)
+                if isinstance(parsed, dict):
+                    return parsed
+            except Exception as exc:
+                print(f"AIService call transcript extraction error ({model_name}): {type(exc).__name__}")
+        return None

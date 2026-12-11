@@ -52,6 +52,12 @@ On a hosted deployment (such as Vercel), set `SECRET_KEY` in the host's environm
 
 The app keeps SQLite as its local default. To use Supabase PostgreSQL, add `DATABASE_URL` to `.env` locally and to the deployment environment. For Vercel, copy the **Transaction pooler** connection string from Supabase's **Connect** panel and include `sslmode=require`. Do not commit the populated connection string; `.env.example` contains only a placeholder. The Flask app continues using the existing SQLAlchemy models and routes. On first startup, it creates missing tables and seeds only when the districts table is empty; it does not copy existing SQLite records.
 
+### Sarvam phone-call integration
+
+The Sarvam call tools can use `POST /api/voice-agent/context` to look up a caller and relevant knowledge-base facts, and `POST /api/voice-agent/incident` to save a structured incident during a call. Configure `VOICE_AGENT_SECRET` in the deployment and send it as a Bearer token from those tools.
+
+For completed inbound calls, configure a **saved, signed webhook** in Sarvam with callback URL `https://<your-deployment-host>/api/voice-agent/webhook`, then select that webhook for the inbound line. Store the signing secret Sarvam displays once as `SARVAM_WEBHOOK_SECRET`. The endpoint verifies Sarvam's timestamped HMAC signature, extracts the caller's transcript, uses collected agent variables when available (or `GEMINI_API_KEY` / `GEMMA_API_KEY` to extract incident fields), runs the existing Agentic RAG pipeline, and saves the incident and vet alert. Repeated delivery of the same interaction is deduplicated. Calls without a clear livestock type and symptoms are acknowledged without creating a guessed incident.
+
 Public sign-up is limited to farmers and veterinarians. District and state head accounts are not self-service.
 
 Admin accounts have no default password. To use them, set these in `.env` or the host's environment (at least 12 characters each), then restart:

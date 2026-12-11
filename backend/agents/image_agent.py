@@ -60,7 +60,10 @@ class ImageAnalysisAgent:
             raw_form_data.get("description")
         )
         if action and str(action).strip():
-            description = f"Visual inspection notes: {action}. Symptoms observed: {symptoms}."
+            if raw_form_data.get("source") == "phone_call":
+                description = str(action).strip()
+            else:
+                description = f"Visual inspection notes: {action}. Symptoms observed: {symptoms}."
         else:
             description = f"Gemma AI vision detected {symptoms} in {animal_type}. Immediate isolation and veterinary examination recommended."
 
