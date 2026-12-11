@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 from flask import Flask, send_from_directory
 from flask_login import LoginManager
 from models import db, User, get_ist
-from data import seed_database, KARNATAKA_DISTRICTS
+from data import seed_database, apply_admin_passwords, KARNATAKA_DISTRICTS
 
 # Load environment variables from .env file
 load_dotenv()
@@ -12,7 +12,15 @@ load_dotenv()
 IS_VERCEL = os.environ.get('VERCEL', False)
 
 app = Flask(__name__)
-app.config['SECRET_KEY'] = os.environ.get('SECRET_KEY', 'karnataka-biosecurity-2025-default-dev-key')
+
+# The session cookie is signed with this key, so refuse to start without a private one
+secret_key = os.environ.get('SECRET_KEY', '').strip()
+if len(secret_key) < 32 or secret_key == 'karnataka-biosecurity-2025-default-dev-key':
+    raise RuntimeError(
+        'SECRET_KEY is missing or unsafe. Set a private random value of at least 32 characters '
+        'in .env or in the host environment. See README.md.'
+    )
+app.config['SECRET_KEY'] = secret_key
 
 # Use /tmp for SQLite on Vercel (only writable directory in serverless)
 if IS_VERCEL:
@@ -77,6 +85,9 @@ app.register_blueprint(district_bp)
 
 from backend.routes.state_routes import state_bp
 app.register_blueprint(state_bp)
+
+from backend.routes.voice_agent_routes import voice_agent_bp
+app.register_blueprint(voice_agent_bp, url_prefix='/api/voice-agent')
 
 # ============================================================
 # INITIALIZE SOCKET.IO (skip on Vercel — no WebSocket support)
@@ -144,6 +155,7 @@ if IS_VERCEL:
         from models import District
         if District.query.first() is None:
             seed_database()
+        apply_admin_passwords()
 
 # ============================================================
 # LOCAL DEVELOPMENT
@@ -154,4 +166,5 @@ if __name__ == '__main__':
         from models import District
         if District.query.first() is None:
             seed_database()
+        apply_admin_passwords()
     socketio.run(app, debug=True, host='0.0.0.0', port=5000)

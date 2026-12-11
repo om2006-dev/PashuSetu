@@ -1,8 +1,11 @@
 from flask import Blueprint, render_template, request, redirect, url_for, flash
 from flask_login import login_user, logout_user, login_required, current_user
-from models import db, User, District, FarmerProfile, VetProfile, DistrictHeadProfile, StateHeadProfile, Incident
+from models import db, User, District, FarmerProfile, VetProfile, Incident
 
 auth_bp = Blueprint('auth', __name__)
+
+# Roles anyone may register for. District and state heads must be created by an operator.
+PUBLIC_SIGNUP_ROLES = ('farmer', 'vet')
 
 @auth_bp.route('/')
 def index():
@@ -54,6 +57,10 @@ def signup():
         phone = request.form.get('phone')
         language = request.form.get('language', 'en')
 
+        if role not in PUBLIC_SIGNUP_ROLES:
+            flash('You can only sign up as a farmer or veterinarian', 'danger')
+            return redirect(url_for('auth.signup'))
+
         if User.query.filter((User.username == username) | (User.email == email)).first():
             flash('Username or email already exists', 'danger')
             return redirect(url_for('auth.signup'))
@@ -90,23 +97,6 @@ def signup():
                 district_id=district_id,
                 taluka=request.form.get('taluka'),
                 is_verified=False
-            )
-            db.session.add(profile)
-
-        elif role == 'district_head':
-            district_id = request.form.get('district_id')
-            profile = DistrictHeadProfile(
-                user_id=user.id,
-                district_id=district_id,
-                phone_office=request.form.get('phone_office')
-            )
-            db.session.add(profile)
-
-        elif role == 'state_head':
-            profile = StateHeadProfile(
-                user_id=user.id,
-                state_name='Karnataka',
-                phone_office=request.form.get('phone_office')
             )
             db.session.add(profile)
 

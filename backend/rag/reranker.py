@@ -1,3 +1,6 @@
+from backend.rag.animal_filter import normalize_animal
+
+
 class RAGReranker:
     """
     Handles Multi-Query expansion, Top-K retrieval reranking,
@@ -22,7 +25,7 @@ class RAGReranker:
         
         seen_chunks = {}
         for q in queries:
-            results = self.vector_store.search(q, top_k=top_k)
+            results = self.vector_store.search(q, top_k=top_k, animal=normalize_animal(animal_type))
             for r in results:
                 cid = r["chunk_id"]
                 if cid not in seen_chunks or r["confidence"] > seen_chunks[cid]["confidence"]:
@@ -43,4 +46,13 @@ class RAGReranker:
             chunk["confidence"] = round(min(0.98, chunk["confidence"] + boost), 3)
 
         all_chunks.sort(key=lambda x: x["confidence"], reverse=True)
-        return all_chunks[:top_k]
+        # Search matches small chunks, but the model gets each match's whole section
+        sections = {c["chunk_id"]: c.get("section") for c in self.vector_store.chunks}
+        results, seen_sections = [], set()
+        for chunk in all_chunks:
+            content = sections.get(chunk["chunk_id"]) or chunk["content"]
+            if content not in seen_sections:
+                seen_sections.add(content)
+                results.append({**chunk, "content": content})
+
+        return results[:top_k]

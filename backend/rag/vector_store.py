@@ -14,6 +14,7 @@ except ImportError:
     print("[WARNING] Install with: pip install chromadb")
 
 from backend.rag.embedder import TextEmbedder
+from backend.rag.animal_filter import animal_flags
 
 
 class VectorStore:
@@ -122,7 +123,8 @@ class VectorStore:
                     "source": chunks[j].get("source", "unknown"),
                     "title": chunks[j].get("title", ""),
                     "chunk_id": chunks[j]["chunk_id"],
-                    "word_count": chunks[j].get("word_count", 0)
+                    "word_count": chunks[j].get("word_count", 0),
+                    **animal_flags(chunks[j].get("animal_type", "all"))
                 }
                 for j in range(i, batch_end)
             ]
@@ -144,23 +146,24 @@ class VectorStore:
         self.vectors = self.embedder.embed_batch(texts)
         self._save_db()
     
-    def search(self, query: str, top_k: int = 4) -> List[Dict]:
+    def search(self, query: str, top_k: int = 4, animal: str = None) -> List[Dict]:
         """
         Search for most relevant chunks given a query.
         
         Args:
             query: Search query text
             top_k: Number of top results to return
+            animal: If given, only return chunks that apply to this animal
             
         Returns:
             List of chunk dicts with added 'confidence' score
         """
         if self._use_chromadb:
-            return self._search_chromadb(query, top_k)
+            return self._search_chromadb(query, top_k, animal)
         else:
-            return self._search_json(query, top_k)
+            return self._search_json(query, top_k, animal)
     
-    def _search_chromadb(self, query: str, top_k: int) -> List[Dict]:
+    def _search_chromadb(self, query: str, top_k: int, animal: str = None) -> List[Dict]:
         """Search using ChromaDB."""
         # Ensure collection is loaded
         if self._collection is None:
@@ -199,6 +202,7 @@ class VectorStore:
         results = self._collection.query(
             query_embeddings=[query_embedding],
             n_results=actual_k,
+            where={f"for_{animal}": True} if animal else None,
             include=["documents", "metadatas", "distances"]
         )
         
@@ -225,7 +229,7 @@ class VectorStore:
         
         return output
     
-    def _search_json(self, query: str, top_k: int) -> List[Dict]:
+    def _search_json(self, query: str, top_k: int, animal: str = None) -> List[Dict]:
         """Fallback: Search using JSON store (original implementation)."""
         if not self.chunks:
             self._load_db()
@@ -238,6 +242,8 @@ class VectorStore:
 
         for idx, chunk_vec in enumerate(self.vectors):
             sim = self.embedder.cosine_similarity(query_vec, chunk_vec)
+            if animal and not animal_flags(self.chunks[idx].get("animal_type", "all"))[f"for_{animal}"]:
+                continue
             scores.append((sim, idx))
 
         scores.sort(key=lambda x: x[0], reverse=True)

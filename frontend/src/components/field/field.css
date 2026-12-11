@@ -1,0 +1,15 @@
+.f-file { position: relative; cursor: pointer; }
+.f-file input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.f-file:focus-within { outline: var(--focus-width) solid var(--color-focus); outline-offset: var(--focus-width); }
+.f-photo-controls { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); }
+.f-form { display: grid; gap: var(--space-3); padding: var(--space-4); border: var(--border-width) solid var(--color-glass-border); border-radius: var(--radius-md); background: var(--color-glass); box-shadow: var(--shadow-card); }
+.f-form label { display: grid; gap: var(--space-1); font-size: var(--text-sm); font-weight: var(--weight-bold); }
+.f-form label.btn { display: inline-flex; }
+.f-form textarea, .f-form select, .f-form input[type='number'] { width: 100%; min-width: 0; min-height: var(--tap-min); padding: var(--space-2) var(--space-3); border: var(--border-width) solid var(--color-border-strong); border-radius: var(--radius-sm); background: var(--color-surface); font-weight: var(--weight-regular); }
+.f-form-row { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.f-form-row > * { flex: 1; min-width: var(--size-field-min); }
+.f-shots { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.f-shots li { position: relative; }
+.f-shots img { width: var(--size-circle); height: var(--size-circle); object-fit: cover; border-radius: var(--radius-sm); }
+.f-shots button { position: absolute; top: 0; right: 0; display: grid; place-items: center; padding: var(--space-1); border: 0; border-radius: var(--radius-round); background: var(--color-surface); }
+.f-sent { padding: var(--space-3) var(--space-4); border-radius: var(--radius-sm); background: var(--color-green-bg); color: var(--color-green-ink); }

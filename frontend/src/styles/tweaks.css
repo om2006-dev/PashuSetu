@@ -1,0 +1,11 @@
+/* Dev tool: its fixed sizes are in px tokens so it stays usable while the page is tweaked. */
+.tweaks-toggle, .tweaks { position: fixed; right: var(--space-3); bottom: var(--space-3); z-index: 2000; background: var(--color-surface); border: var(--border-width) solid var(--color-border-strong); border-radius: var(--radius-md); box-shadow: var(--shadow-raised); }
+.tweaks-toggle { display: flex; align-items: center; gap: var(--space-2); min-height: var(--tap-min); padding: 0 var(--space-4); cursor: pointer; }
+.tweaks { width: min(var(--size-tweaks), calc(100vw - 2 * var(--space-3))); max-height: calc(100dvh - 2 * var(--space-3)); overflow-y: auto; padding: var(--space-3); display: flex; flex-direction: column; gap: var(--space-3); font-size: var(--text-sm); }
+.tweaks fieldset { border: 0; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); }
+.tweaks legend { margin-bottom: var(--space-1); }
+.tweaks label { display: flex; flex-direction: column; gap: var(--space-1); }
+.tweaks fieldset label { flex-direction: row; align-items: center; justify-content: space-between; }
+.tweaks select, .tweaks input[type='range'], .tweaks textarea { width: 100%; }
+.tweaks input[type='color'] { width: var(--size-swatch-input-w); height: var(--size-swatch-input-h); padding: 0; border: var(--border-width) solid var(--color-border); }
+.tweaks select { min-height: var(--size-tweaks-control); }

@@ -2,47 +2,860 @@
   "chunks": [
     {
       "chunk_id": "chunk_1",
-      "source": "african_swine_fever_sop.md",
-      "title": "African Swine Fever Sop.Md",
-      "content": "# African Swine Fever (ASF) Emergency Response SOP ## 1. Disease Profile & Symptoms African Swine Fever (ASF) is a lethal viral disease affecting domestic and wild pigs. ASF is NOT zoonotic (does not infect humans) but carries near 100% mortality in pigs. ### Clinical Signs - Sudden high fever (105°F - 107°F / 40.5°C - 42°C). - Erythema (redness/cyanosis) of ear tips, tail, abdomen, and legs. - Loss of appetite, extreme lethargy, and weakness. - Bloody diarrhea, vomiting, and nasal bleeding (epistaxis). - Abortion in pregnant sows. - Sudden death within 6 to 13 days of exposure. --- ## 2. Containment & Biosecurity Protocols 1. **Zero Pig Movement**: Total ban on pig transportation, slaughterhouses, and pork trade in affected zones. 2. **Disinfection**: Use 2% Sodium Hydroxide (caustic soda), Citric acid, or Virkon-S for thorough facility washing. 3. **Culling & Deep Burial**: Culling within 1 km infected zone. Carcasses must be buried 2 meters deep with a layer of quicklime. 4. **No Swill Feeding**: Absolute prohibition of feeding food waste or hotel scraps to pigs.",
-      "word_count": 175
+      "source": "01_animals/cattle_buffalo.md",
+      "title": "Cattle and Buffalo",
+      "animal_type": "cattle",
+      "content": "Cattle and Buffalo\nCattle and buffalo share one schedule. Tag buffalo chunks as animal_type=cattle.",
+      "section": "Cattle and Buffalo\n# Cattle and Buffalo\nCattle and buffalo share one schedule. Tag buffalo chunks as animal_type=cattle.",
+      "word_count": 14
     },
     {
       "chunk_id": "chunk_2",
-      "source": "avian_influenza_guidelines.md",
-      "title": "Avian Influenza Guidelines.Md",
-      "content": "# Avian Influenza (Bird Flu) Containment & Biohazard Guidelines ## 1. Disease Profile & Signs Avian Influenza (H5N1 / H5N8 strains) is a highly contagious zoonotic viral disease affecting domestic poultry (chickens, ducks, turkeys, quail). ### Clinical Symptoms - Sudden unexplained mass mortality in poultry flocks without prior warning signs. - Severe cyanosis (blue/purple discoloration) of comb, wattles, and unfeathered skin. - Swelling of head, eyelids, comb, and hocks. - Profuse watery greenish-white diarrhea. - Respiratory distress, gasping for air, sneezing, coughing, and nasal discharge. - Drop in egg production with soft-shelled or shell-less eggs. --- ## 2. Biohazard Containment & Action Plan 1. **Strict Farm Lockdown**: Seal off farm gates immediately. No movement of birds, eggs, manure, or feed vehicles in or out. 2. **Personal Protective Equipment (PPE)**: All staff handling birds MUST wear full PPE including N95 masks, goggles, gloves, and protective suits. 3. **Culling Protocol (1 km Radius)**: If Avian Influenza is confirmed by ICAR-NIHSAD Bhopal, humane culling of all birds within 1 km radius (Infected Zone) is mandatory under National Action Plan guidelines. 4. **Disinfection Protocol**: Spray coops with 2% Sodium Hypochlorite or Formalin solution. --- ## 3. Mandatory Reporting & Public Health Warning - Immediately alert the District Magistrate, Animal Husbandry Department, and Health Officer upon suspecting high mortality. - Avian Influenza is ZOONOTIC and can infect humans. Any farm worker presenting with fever, cough, or conjunctivitis must report to a government hospital.",
-      "word_count": 238
+      "source": "01_animals/cattle_buffalo.md",
+      "title": "Cattle and Buffalo",
+      "animal_type": "cattle",
+      "content": "Cattle and Buffalo\nVaccination schedule\n| Disease | First dose | Booster | Repeat |\n|---|---|---|---|\n| FMD (trivalent O, A, Asia-1) | 4 months+ | 1 month later | Every 6 months |\n| Haemorrhagic Septicaemia (HS) | 6 months+ | none | Yearly in endemic areas, before monsoon (May-June) |\n| Black Quarter (BQ) | 6 months+ | none | Yearly in endemic areas, before monsoon |\n| Brucellosis (S19) | Female calves 4-8 months | none | One-time |\n| Lumpy Skin Disease (LSD) | 4 months+ | none | Yearly, per state drive |\n| Anthrax | Endemic areas only | none | Yearly |",
+      "section": "Cattle and Buffalo\n## Vaccination schedule\n| Disease | First dose | Booster | Repeat |\n|---|---|---|---|\n| FMD (trivalent O, A, Asia-1) | 4 months+ | 1 month later | Every 6 months |\n| Haemorrhagic Septicaemia (HS) | 6 months+ | none | Yearly in endemic areas, before monsoon (May-June) |\n| Black Quarter (BQ) | 6 months+ | none | Yearly in endemic areas, before monsoon |\n| Brucellosis (S19) | Female calves 4-8 months | none | One-time |\n| Lumpy Skin Disease (LSD) | 4 months+ | none | Yearly, per state drive |\n| Anthrax | Endemic areas only | none | Yearly |\n| Rabies | After suspected bite | Days 7, 14, 28, optional 90 | none |",
+      "word_count": 109
     },
     {
       "chunk_id": "chunk_3",
-      "source": "fmd_sop_karnataka.md",
-      "title": "Fmd Sop Karnataka.Md",
-      "content": "# Foot and Mouth Disease (FMD) Standard Operating Procedure - Karnataka Animal Husbandry Department ## 1. Overview and Disease Profile Foot and Mouth Disease (FMD) is a highly contagious viral disease affecting cloven-hoofed animals including cattle, buffaloes, sheep, goats, and pigs. ### Clinical Symptoms - High fever (104°F - 106°F / 40°C - 41°C). - Vesicles (blisters) on tongue, dental pad, gums, teats, and interdigital spaces of hooves. - Profuse salivation with ropy, stringy saliva (\"drooling\"). - Severe lameness, reluctance to move, and loss of appetite (anorexia). - Sudden mortality in young calves due to myocarditis (\"tiger heart\"). --- ## 2. Emergency Isolation & Biohazard Control 1. **Immediate Quarantine**: Isolate affected animals at least 100 meters away from healthy livestock immediately. 2. **Movement Prohibition**: Ban all animal movement within a 10 km radius ring zone of the reported infected farm. 3. **Farm Disinfection**: - Apply 4% Sodium Carbonate (Washing Soda) or 2% Sodium Hydroxide solution daily to sheds, troughs, and equipment. - Use quicklime (slaked lime) at farm entry gates and pathways. 4. **Footbaths**: Install 4% washing soda footbaths at shed entryways for all handlers. --- ## 3. Treatment Guidelines & Supportive Care *Note: FMD is viral; no specific antiviral cure exists. Treatment is symptomatic and supportive to prevent secondary bacterial infection.* - **Mouth Lesions**: Wash oral cavity 2-3 times daily with 1% Potassium Permanganate (KMnO4) solution or 0.5% Alum solution. Apply boro-glycerine paste. - **Foot Lesions**: Clean interdigital wounds with 1% KMnO4 solution, dry thoroughly, and apply antiseptic fly-repellent ointment (e.g., Loraxene or copper sulphate). - **Fever & Pain Relief**: Administer NSAIDs (Meloxicam @ 0.5 mg/kg body weight IV/IM) as prescribed by a licensed veterinarian. - **Hydration**: Provide soft green fodder, gruel (ragi/wheat porridge), and oral electrolyte solutions continuously. --- ## 4. Government Notification & Reporting SOP - Any suspect case of FMD MUST be reported immediately to the nearest Veterinary Assistant Surgeon (VAS) or District Deputy Director within **6 hours**. - Ring vaccination with FMD trivalent vaccine (O, A, Asia-1) must be conducted in a **10 km radius** around the focus of infection.",
-      "word_count": 345
+      "source": "01_animals/cattle_buffalo.md",
+      "title": "Cattle and Buffalo",
+      "animal_type": "cattle",
+      "content": "Cattle and Buffalo\nVaccination schedule\n| Disease | First dose | Booster | Repeat |\n|---|---|---|---|\n| Rabies | After suspected bite | Days 7, 14, 28, optional 90 | none |",
+      "section": "Cattle and Buffalo\n## Vaccination schedule\n| Disease | First dose | Booster | Repeat |\n|---|---|---|---|\n| FMD (trivalent O, A, Asia-1) | 4 months+ | 1 month later | Every 6 months |\n| Haemorrhagic Septicaemia (HS) | 6 months+ | none | Yearly in endemic areas, before monsoon (May-June) |\n| Black Quarter (BQ) | 6 months+ | none | Yearly in endemic areas, before monsoon |\n| Brucellosis (S19) | Female calves 4-8 months | none | One-time |\n| Lumpy Skin Disease (LSD) | 4 months+ | none | Yearly, per state drive |\n| Anthrax | Endemic areas only | none | Yearly |\n| Rabies | After suspected bite | Days 7, 14, 28, optional 90 | none |",
+      "word_count": 32
     },
     {
       "chunk_id": "chunk_4",
-      "source": "karnataka_livestock_biosecurity_act.txt",
-      "title": "Karnataka Livestock Biosecurity Act.Txt",
-      "content": "GOVERNMENT OF KARNATAKA - DEPARTMENT OF ANIMAL HUSBANDRY AND VETERINARY SERVICES LEGAL NOTIFICATION & BIOSECURITY EMERGENCY PROTOCOL 2025 1. NOTIFICATION OF SCHEDULED DISEASES Under the Prevention and Control of Infectious and Contagious Diseases in Animals Act, the following livestock diseases are declared as Scheduled Contagious Diseases: - Foot and Mouth Disease (FMD) in Cattle/Buffalo/Goats - Peste des Petits Ruminants (PPR) in Sheep/Goats - Haemorrhagic Septicaemia (HS) in Cattle/Buffalo - Avian Influenza (H5N1/H5N8) in Poultry - African Swine Fever (ASF) & Classical Swine Fever in Swine 2. DUTY OF LIVESTOCK OWNERS AND VETERINARIANS Every farmer, livestock owner, and practicing veterinarian who suspects or detects a Scheduled Disease MUST report the outbreak within 6 hours to the local Veterinary Officer, District Deputy Director, or District Magistrate. 3. EMERGENCY ISOLATION AND MOVEMENT CONTROL POWERS - The District Deputy Director is empowered to establish a 1 km Infected Zone, 3 km Surveillance Zone, and 10 km Buffer Zone. - Transportation of livestock, animal products, dung, and fodder outside an Infected Zone is strictly prohibited. - Checkposts with vehicle disinfection footbaths shall be established at district boundaries during outbreak declarations. 4. BIOSECURITY MANDATES FOR FARMS - All commercial livestock and poultry farms must maintain perimeter fencing, footbaths at shed entrances, and visitor logbooks. - Disposal of dead animals must be via deep burial (minimum 6 feet) with lime powder coating or incineration. Disposal in rivers, lakes, or open fields is a punishable offense.",
-      "word_count": 238
+      "source": "01_animals/cattle_buffalo.md",
+      "title": "Cattle and Buffalo",
+      "animal_type": "cattle",
+      "content": "Cattle and Buffalo\nProgramme facts\n- FMD and brucellosis vaccination is 100% centrally funded under NADCP (now part of the Livestock Health and Disease Control Programme).\n- NADCP had given about 147.16 crore FMD doses to about 8.04 crore farmers by August 2026; PIB reports over 152 crore doses by 31 Oct 2026.\n- FMD outbreaks fell from 132 (2019) to 40 (2025); brucellosis outbreaks from 22 to 15.",
+      "section": "Cattle and Buffalo\n## Programme facts\n- FMD and brucellosis vaccination is 100% centrally funded under NADCP (now part of the Livestock Health and Disease Control Programme).\n- NADCP had given about 147.16 crore FMD doses to about 8.04 crore farmers by August 2026; PIB reports over 152 crore doses by 31 Oct 2026.\n- FMD outbreaks fell from 132 (2019) to 40 (2025); brucellosis outbreaks from 22 to 15.",
+      "word_count": 69
     },
     {
       "chunk_id": "chunk_5",
-      "source": "ppr_control_manual.md",
-      "title": "Ppr Control Manual.Md",
-      "content": "# Peste des Petits Ruminants (PPR) Control & Management Guidelines ## 1. Disease Profile & Symptoms Peste des Petits Ruminants (PPR), also known as \"Goat Plague\", is an acute, contagious viral disease of sheep and goats caused by a Morbillivirus. ### Observable Symptoms - High fever (104°F - 106°F) lasting 3 to 5 days. - Serous to mucopurulent nasal and ocular discharge leading to crusting around nostrils and eyes. - Ulcerative stomatitis (sores inside mouth, eroded gums, foul breath). - Severe necrotizing enteritis resulting in watery, fetid, blood-stained diarrhea. - Severe dyspnea (labored breathing) and coughing due to secondary pneumonia. - Dehydration and rapid emaciation leading to mortality rate up to 80-90% in unvaccinated flocks. --- ## 2. Containment & Biosecurity Protocols 1. **Flock Isolation**: Immediately segregate sick sheep and goats into a dry, well-ventilated isolation bay. 2. **Prevent Mixed Grazing**: Halt communal pasture grazing immediately to stop horizontal aerosol transmission. 3. **Premises Sanitation**: Spray premises with 2% Phenol or 1% Sodium Hypochlorite. Burn or deeply bury all contaminated litter and feces with quicklime. --- ## 3. Supportive Treatment Protocols - **Oral Care**: Flush mouth sores with warm 1% Alum or Potassium Permanganate solution twice daily. - **Hydration & Nutrition**: Administer Oral Rehydration Salts (ORS) with dextrose. Feed soft palatable green leaves or gruel. - **Antibiotic Umbrella**: Administer broad-spectrum antibiotics (e.g., Long-acting Oxytetracycline @ 20 mg/kg IM) under veterinary supervision to prevent secondary bacterial pneumonia. - **Antipyretics**: Meloxicam or Paracetamol for fever management. --- ## 4. Vaccination & Eradication - Administer PPR Live Attenuated Vaccine (Sungri 96 strain) to all healthy goats and sheep above 3 months of age. - Provides long-lasting immunity for up to 3 years.",
-      "word_count": 278
+      "source": "01_animals/cattle_buffalo.md",
+      "title": "Cattle and Buffalo",
+      "animal_type": "cattle",
+      "content": "Cattle and Buffalo\nFeeding and nutrition\n- Dry matter intake is 2.5-3.2% of body weight: crossbred cow (400-500 kg) 10-16 kg DM; buffalo (450-600 kg) 11.5-18 kg DM.\n- Roughage:concentrate 60:40 to 65:35 on DM basis; about 2 parts green fodder to 1 part dry straw.\n- Concentrate: maintenance 1-1.5 kg (cow) or 1.5-2 kg (buffalo), plus 350-400 g per litre of cow milk or 450-500 g per litre of buffalo milk. An NDDB-style formula uses 300 g per litre, so the range is 300-500 g by source.",
+      "section": "Cattle and Buffalo\n## Feeding and nutrition\n- Dry matter intake is 2.5-3.2% of body weight: crossbred cow (400-500 kg) 10-16 kg DM; buffalo (450-600 kg) 11.5-18 kg DM.\n- Roughage:concentrate 60:40 to 65:35 on DM basis; about 2 parts green fodder to 1 part dry straw.\n- Concentrate: maintenance 1-1.5 kg (cow) or 1.5-2 kg (buffalo), plus 350-400 g per litre of cow milk or 450-500 g per litre of buffalo milk. An NDDB-style formula uses 300 g per litre, so the range is 300-500 g by source.\n- NDDB-style daily ration for a lactating cow: 20-25 kg green fodder, about 4 kg dry fodder, 1.5 kg maintenance concentrate plus milk allowance, 80-100 g mineral mixture.\n- Feed green fodder in cool hours. Water: cow 57-120 L a day, buffalo 68-120 L.",
+      "word_count": 88
     },
     {
       "chunk_id": "chunk_6",
-      "source": "vaccination_schedules_2025.txt",
-      "title": "Vaccination Schedules 2025.Txt",
-      "content": "KARNATAKA ANIMAL HUSBANDRY DEPARTMENT - ANNUAL LIVESTOCK VACCINATION SCHEDULE 2025 CATTLE AND BUFFALO VACCINATION CALENDAR: 1. Foot and Mouth Disease (FMD) Trivalent Vaccine: - Initial dose at 4 months of age. - Booster at 1 month after initial dose. - Bi-annual revaccination (every 6 months: May/June and November/December). 2. Haemorrhagic Septicaemia (HS) Vaccine: - Annual vaccination before monsoon (May/June). 3. Black Quarter (BQ) Vaccine: - Annual vaccination in endemic districts before monsoon. 4. Anthrax Vaccine: - Annual vaccination in designated endemic areas. GOAT AND SHEEP VACCINATION CALENDAR: 1. PPR (Peste des Petits Ruminants) Sungri Strain Vaccine: - Vaccination at 3 months of age and above. - Single dose gives immunity for 3 years. 2. Enterotoxaemia (ET) Vaccine: - Vaccination at 3-4 months of age before monsoon (May). - Annual booster. 3. Goat Pox Vaccine: - Annual vaccination in December/January. POULTRY VACCINATION CALENDAR: 1. Newcastle Disease (Ranikhet) RDVK / F1 Strain: - Day 7 (Eye drop/Nasal), Booster at Day 28 (LaSota). 2. Infectious Bursal Disease (Gumboro): - Day 14 (Drinking water), Booster at Day 21. SWINE VACCINATION CALENDAR: 1. Classical Swine Fever (CSF) Cell Culture Vaccine: - Piglets at 2-3 months of age, Annual booster for breeding stock. 2. African Swine Fever (ASF): - No commercial vaccine available. Strict biosecurity and culling mandatory.",
-      "word_count": 212
+      "source": "01_animals/cattle_buffalo.md",
+      "title": "Cattle and Buffalo",
+      "animal_type": "cattle",
+      "content": "Cattle and Buffalo\nFeeding and nutrition\n- NDDB-style daily ration for a lactating cow: 20-25 kg green fodder, about 4 kg dry fodder, 1.5 kg maintenance concentrate plus milk allowance, 80-100 g mineral mixture.\n- Feed green fodder in cool hours. Water: cow 57-120 L a day, buffalo 68-120 L.",
+      "section": "Cattle and Buffalo\n## Feeding and nutrition\n- Dry matter intake is 2.5-3.2% of body weight: crossbred cow (400-500 kg) 10-16 kg DM; buffalo (450-600 kg) 11.5-18 kg DM.\n- Roughage:concentrate 60:40 to 65:35 on DM basis; about 2 parts green fodder to 1 part dry straw.\n- Concentrate: maintenance 1-1.5 kg (cow) or 1.5-2 kg (buffalo), plus 350-400 g per litre of cow milk or 450-500 g per litre of buffalo milk. An NDDB-style formula uses 300 g per litre, so the range is 300-500 g by source.\n- NDDB-style daily ration for a lactating cow: 20-25 kg green fodder, about 4 kg dry fodder, 1.5 kg maintenance concentrate plus milk allowance, 80-100 g mineral mixture.\n- Feed green fodder in cool hours. Water: cow 57-120 L a day, buffalo 68-120 L.",
+      "word_count": 50
+    },
+    {
+      "chunk_id": "chunk_7",
+      "source": "01_animals/cattle_buffalo.md",
+      "title": "Cattle and Buffalo",
+      "animal_type": "cattle",
+      "content": "Cattle and Buffalo\nBreeding and calving\n- Standing to be mounted is the only sure sign of heat. Other signs: mounting others, restlessness, bawling, frequent urination, swollen reddened vulva with watery mucus, raised tail in heifers, milk drop.\n- Use the morning-evening rule for AI. Heifers commonly first cycle at 13-14 months; rebreed cows about 60 days after calving.\n- Provide a calving box (12 m2, soft bedding) and an isolation box.",
+      "section": "Cattle and Buffalo\n## Breeding and calving\n- Standing to be mounted is the only sure sign of heat. Other signs: mounting others, restlessness, bawling, frequent urination, swollen reddened vulva with watery mucus, raised tail in heifers, milk drop.\n- Use the morning-evening rule for AI. Heifers commonly first cycle at 13-14 months; rebreed cows about 60 days after calving.\n- Provide a calving box (12 m2, soft bedding) and an isolation box.",
+      "word_count": 72
+    },
+    {
+      "chunk_id": "chunk_8",
+      "source": "01_animals/cattle_buffalo.md",
+      "title": "Cattle and Buffalo",
+      "animal_type": "cattle",
+      "content": "Cattle and Buffalo\nHousing\n- Covered/open space: cow 3.5 / 7 m2; buffalo 4 / 8 m2; bull 12 / 120 m2; down-calver 12 / 12 m2; calf 1.5-2 m2.\n- Shed height 175 cm sides in heavy-rain areas, 220 cm in dry areas; about 800 cubic feet air space per adult cow; at most 80-100 cows per building.\n- Heat stress: shade, east-west orientation, ventilation, fans with sprinklers. Evaporative cooling raised milk yield about 7.5 kg in one study.",
+      "section": "Cattle and Buffalo\n## Housing\n- Covered/open space: cow 3.5 / 7 m2; buffalo 4 / 8 m2; bull 12 / 120 m2; down-calver 12 / 12 m2; calf 1.5-2 m2.\n- Shed height 175 cm sides in heavy-rain areas, 220 cm in dry areas; about 800 cubic feet air space per adult cow; at most 80-100 cows per building.\n- Heat stress: shade, east-west orientation, ventilation, fans with sprinklers. Evaporative cooling raised milk yield about 7.5 kg in one study.",
+      "word_count": 80
+    },
+    {
+      "chunk_id": "chunk_9",
+      "source": "01_animals/cattle_buffalo.md",
+      "title": "Cattle and Buffalo",
+      "animal_type": "cattle",
+      "content": "Cattle and Buffalo\nKarnataka vaccination months (2025 schedule)\n- FMD: every 6 months, in May-June and November-December.\n- HS: yearly before monsoon (May-June). BQ: yearly before monsoon in endemic districts. Anthrax: yearly in designated endemic areas.",
+      "section": "Cattle and Buffalo\n## Karnataka vaccination months (2025 schedule)\n- FMD: every 6 months, in May-June and November-December.\n- HS: yearly before monsoon (May-June). BQ: yearly before monsoon in endemic districts. Anthrax: yearly in designated endemic areas.",
+      "word_count": 36
+    },
+    {
+      "chunk_id": "chunk_10",
+      "source": "01_animals/pig.md",
+      "title": "Pigs",
+      "animal_type": "pig",
+      "content": "Pigs\nVaccination\n- Classical Swine Fever (CSF, hog cholera): piglets at 2-3 months, yearly booster for breeding stock. Mostly organised farms vaccinate.\n- FMD: covered by NADCP free vaccination for pigs.\n- Swine erysipelas: once after weaning, booster 3-4 weeks later.\n- African Swine Fever (ASF): no commercial vaccine; biosecurity, movement ban, culling. An indigenous ASF vaccine is under development.",
+      "section": "Pigs\n## Vaccination\n- Classical Swine Fever (CSF, hog cholera): piglets at 2-3 months, yearly booster for breeding stock. Mostly organised farms vaccinate.\n- FMD: covered by NADCP free vaccination for pigs.\n- Swine erysipelas: once after weaning, booster 3-4 weeks later.\n- African Swine Fever (ASF): no commercial vaccine; biosecurity, movement ban, culling. An indigenous ASF vaccine is under development.",
+      "word_count": 60
+    },
+    {
+      "chunk_id": "chunk_11",
+      "source": "01_animals/pig.md",
+      "title": "Pigs",
+      "animal_type": "pig",
+      "content": "Pigs\n2026 developments\n- Aug 2026: ASF confirmed in wild boars and a domestic pig in Kundapur/Byndoor, Udupi, Karnataka; first wild-boar detection in the state.\n- WOAH (May 2026): 32 new domestic-pig and 478 wild-boar ASF outbreaks across Asia-Pacific and Europe; no country vaccinating.",
+      "section": "Pigs\n## 2026 developments\n- Aug 2026: ASF confirmed in wild boars and a domestic pig in Kundapur/Byndoor, Udupi, Karnataka; first wild-boar detection in the state.\n- WOAH (May 2026): 32 new domestic-pig and 478 wild-boar ASF outbreaks across Asia-Pacific and Europe; no country vaccinating.",
+      "word_count": 44
+    },
+    {
+      "chunk_id": "chunk_12",
+      "source": "01_animals/pig.md",
+      "title": "Pigs",
+      "animal_type": "pig",
+      "content": "Pigs\nBreeding\n- Sows return to heat about every 21 days. Gestation 112-115 days; litter 8-10 piglets.\n- Feed grains with fish meal or skim milk 2-3 weeks before breeding for 200-300 g/day gain.\n- Boars: not before 8 months; young boar serves 15-20 sows a season, older 25-45; at most one service a day; quarantine new boars 2-3 weeks.\n- Large White Yorkshire is the most popular breed (10-12 piglets a litter).",
+      "section": "Pigs\n## Breeding\n- Sows return to heat about every 21 days. Gestation 112-115 days; litter 8-10 piglets.\n- Feed grains with fish meal or skim milk 2-3 weeks before breeding for 200-300 g/day gain.\n- Boars: not before 8 months; young boar serves 15-20 sows a season, older 25-45; at most one service a day; quarantine new boars 2-3 weeks.\n- Large White Yorkshire is the most popular breed (10-12 piglets a litter).",
+      "word_count": 73
+    },
+    {
+      "chunk_id": "chunk_13",
+      "source": "01_animals/pig.md",
+      "title": "Pigs",
+      "animal_type": "pig",
+      "content": "Pigs\nFarrowing and piglet care\n- About 3 m2 of dry space per sow. Clean farrowing pen with 2% phenyl and leave empty a week.\n- Deworm sow 2-3 weeks before farrowing; move her to the pen 3-10 days ahead; halve ration before farrowing and add wheat bran.\n- Farrowing can last up to 24 hours; piglets arrive minutes to 3 hours apart. Dry newborns, disinfect navel with tincture of iodine, keep warm (33-35 C), nurse within 30 minutes.\n- Iron: 1 ml iron dextran (150 mg iron) IM on day 3 (TNAU gives 50 mg on day 2). Castrate males not kept for breeding at 3-4 weeks. Creep feed; milk for 6-8 weeks.",
+      "section": "Pigs\n## Farrowing and piglet care\n- About 3 m2 of dry space per sow. Clean farrowing pen with 2% phenyl and leave empty a week.\n- Deworm sow 2-3 weeks before farrowing; move her to the pen 3-10 days ahead; halve ration before farrowing and add wheat bran.\n- Farrowing can last up to 24 hours; piglets arrive minutes to 3 hours apart. Dry newborns, disinfect navel with tincture of iodine, keep warm (33-35 C), nurse within 30 minutes.\n- Iron: 1 ml iron dextran (150 mg iron) IM on day 3 (TNAU gives 50 mg on day 2). Castrate males not kept for breeding at 3-4 weeks. Creep feed; milk for 6-8 weeks.\n- Lactating sow: 1.5 kg feed plus 0.5 kg per piglet, up to 5-6 kg a day.\n- Deworm piglets from 6-8 weeks, growing pigs every 45-60 days, adults every 2-3 months.\n- Feed conversion: 1:4.8 for Large White Yorkshire, 1:5.1 crossbred, 1:5.9 desi (one study).",
+      "word_count": 114
+    },
+    {
+      "chunk_id": "chunk_14",
+      "source": "01_animals/pig.md",
+      "title": "Pigs",
+      "animal_type": "pig",
+      "content": "Pigs\nFarrowing and piglet care\n- Lactating sow: 1.5 kg feed plus 0.5 kg per piglet, up to 5-6 kg a day.\n- Deworm piglets from 6-8 weeks, growing pigs every 45-60 days, adults every 2-3 months.\n- Feed conversion: 1:4.8 for Large White Yorkshire, 1:5.1 crossbred, 1:5.9 desi (one study).",
+      "section": "Pigs\n## Farrowing and piglet care\n- About 3 m2 of dry space per sow. Clean farrowing pen with 2% phenyl and leave empty a week.\n- Deworm sow 2-3 weeks before farrowing; move her to the pen 3-10 days ahead; halve ration before farrowing and add wheat bran.\n- Farrowing can last up to 24 hours; piglets arrive minutes to 3 hours apart. Dry newborns, disinfect navel with tincture of iodine, keep warm (33-35 C), nurse within 30 minutes.\n- Iron: 1 ml iron dextran (150 mg iron) IM on day 3 (TNAU gives 50 mg on day 2). Castrate males not kept for breeding at 3-4 weeks. Creep feed; milk for 6-8 weeks.\n- Lactating sow: 1.5 kg feed plus 0.5 kg per piglet, up to 5-6 kg a day.\n- Deworm piglets from 6-8 weeks, growing pigs every 45-60 days, adults every 2-3 months.\n- Feed conversion: 1:4.8 for Large White Yorkshire, 1:5.1 crossbred, 1:5.9 desi (one study).",
+      "word_count": 51
+    },
+    {
+      "chunk_id": "chunk_15",
+      "source": "01_animals/poultry.md",
+      "title": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)",
+      "animal_type": "poultry",
+      "content": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)\nBroiler vaccination schedule\n| Age | Vaccine | Route |\n|---|---|---|\n| Day 1 | Marek's (HVT) | Subcutaneous, hatchery |\n| Day 5-10 | Newcastle/Ranikhet (Lasota or F1) | Eye/nose drop |\n| Day 14 | Gumboro (IBD) intermediate | Drinking water |\n| Day 18-28 | Newcastle booster (Lasota) | Drinking water |\n| Day 24-28 | Gumboro booster | Drinking water |\n- Layers continue to week 17+: fowl pox, infectious bronchitis, R2B booster; killed ND+IB+EDS at week 16. Desi birds: R2B at weeks 8-9.",
+      "section": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)\n## Broiler vaccination schedule\n| Age | Vaccine | Route |\n|---|---|---|\n| Day 1 | Marek's (HVT) | Subcutaneous, hatchery |\n| Day 5-10 | Newcastle/Ranikhet (Lasota or F1) | Eye/nose drop |\n| Day 14 | Gumboro (IBD) intermediate | Drinking water |\n| Day 18-28 | Newcastle booster (Lasota) | Drinking water |\n| Day 24-28 | Gumboro booster | Drinking water |\n- Layers continue to week 17+: fowl pox, infectious bronchitis, R2B booster; killed ND+IB+EDS at week 16. Desi birds: R2B at weeks 8-9.\n- Sources differ by a few days; treat as ranges and follow hatchery or vet advice.",
+      "word_count": 96
+    },
+    {
+      "chunk_id": "chunk_16",
+      "source": "01_animals/poultry.md",
+      "title": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)",
+      "animal_type": "poultry",
+      "content": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)\nBroiler vaccination schedule\n| Age | Vaccine | Route |\n|---|---|---|\n- Sources differ by a few days; treat as ranges and follow hatchery or vet advice.",
+      "section": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)\n## Broiler vaccination schedule\n| Age | Vaccine | Route |\n|---|---|---|\n| Day 1 | Marek's (HVT) | Subcutaneous, hatchery |\n| Day 5-10 | Newcastle/Ranikhet (Lasota or F1) | Eye/nose drop |\n| Day 14 | Gumboro (IBD) intermediate | Drinking water |\n| Day 18-28 | Newcastle booster (Lasota) | Drinking water |\n| Day 24-28 | Gumboro booster | Drinking water |\n- Layers continue to week 17+: fowl pox, infectious bronchitis, R2B booster; killed ND+IB+EDS at week 16. Desi birds: R2B at weeks 8-9.\n- Sources differ by a few days; treat as ranges and follow hatchery or vet advice.",
+      "word_count": 35
+    },
+    {
+      "chunk_id": "chunk_17",
+      "source": "01_animals/poultry.md",
+      "title": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)",
+      "animal_type": "poultry",
+      "content": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)\nHousing and brooding\n- Broiler floor space 0.8-1.0 sq ft per bird on deep litter; layers about 2 sq ft on deep litter or 0.6-0.65 sq ft in cages. Feeding space about 5 inches per bird; one nest box per 4-5 layers.\n- Layers prefer about 23.8 C and are comfortable up to 29.4 C.\n- Brooder temperature at chick level: day 1-7 about 35 C, day 8-14 about 32 C, day 15-21 about 29 C, day 22-28 about 27 C; drop about 3 C a week.",
+      "section": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)\n## Housing and brooding\n- Broiler floor space 0.8-1.0 sq ft per bird on deep litter; layers about 2 sq ft on deep litter or 0.6-0.65 sq ft in cages. Feeding space about 5 inches per bird; one nest box per 4-5 layers.\n- Layers prefer about 23.8 C and are comfortable up to 29.4 C.\n- Brooder temperature at chick level: day 1-7 about 35 C, day 8-14 about 32 C, day 15-21 about 29 C, day 22-28 about 27 C; drop about 3 C a week.",
+      "word_count": 95
+    },
+    {
+      "chunk_id": "chunk_18",
+      "source": "01_animals/poultry.md",
+      "title": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)",
+      "animal_type": "poultry",
+      "content": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)\nFeed\n- ICAR-NIANP broiler FCR targets: 1-1.1 at 0.5 kg, 1.25-1.40 at 1 kg, 1.4-1.55 at 2 kg; commercial day-42 target 1.55-1.70. Layers eat 100-130 g per day.\n- Energy: 2,600-2,850 kcal/kg starter; 2,500-2,900 growing; 2,500-2,800 laying. Broiler pre-starter protein 22-24%, finisher 18-20%.\n- BIS standard IS 1374:2024 covers 18 chicken feed types.",
+      "section": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)\n## Feed\n- ICAR-NIANP broiler FCR targets: 1-1.1 at 0.5 kg, 1.25-1.40 at 1 kg, 1.4-1.55 at 2 kg; commercial day-42 target 1.55-1.70. Layers eat 100-130 g per day.\n- Energy: 2,600-2,850 kcal/kg starter; 2,500-2,900 growing; 2,500-2,800 laying. Broiler pre-starter protein 22-24%, finisher 18-20%.\n- BIS standard IS 1374:2024 covers 18 chicken feed types.",
+      "word_count": 61
+    },
+    {
+      "chunk_id": "chunk_19",
+      "source": "01_animals/poultry.md",
+      "title": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)",
+      "animal_type": "poultry",
+      "content": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)\nAvian influenza 2026\n- 14 Apr 2026: H5N1 confirmed at Hesaraghatta (Bengaluru); 7,444 chickens culled; 10-day surveillance, no human cases.\n- Dec 2026: outbreaks in Kerala, Tamil Nadu, Chhattisgarh (Surguja culled 18,525 chickens).\n- National plan: 1 km infected zone, 10 km surveillance zone; ICAR-NIHSAD Bhopal confirms; shops within 10 km closed; restock 90 days after sanitisation certificate. Zoonotic.",
+      "section": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)\n## Avian influenza 2026\n- 14 Apr 2026: H5N1 confirmed at Hesaraghatta (Bengaluru); 7,444 chickens culled; 10-day surveillance, no human cases.\n- Dec 2026: outbreaks in Kerala, Tamil Nadu, Chhattisgarh (Surguja culled 18,525 chickens).\n- National plan: 1 km infected zone, 10 km surveillance zone; ICAR-NIHSAD Bhopal confirms; shops within 10 km closed; restock 90 days after sanitisation certificate. Zoonotic.",
+      "word_count": 67
+    },
+    {
+      "chunk_id": "chunk_20",
+      "source": "01_animals/poultry.md",
+      "title": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)",
+      "animal_type": "poultry",
+      "content": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)\nKarnataka vaccination days (2025 schedule)\n- Newcastle/Ranikhet (RDVK or F1): day 7 by eye or nose drop; LaSota booster on day 28.\n- Gumboro (IBD): day 14 in drinking water; booster on day 21 (the broiler table above gives day 24-28; follow vet advice).",
+      "section": "Poultry (hen, chicken, duck, turkey, quail, broiler, layer)\n## Karnataka vaccination days (2025 schedule)\n- Newcastle/Ranikhet (RDVK or F1): day 7 by eye or nose drop; LaSota booster on day 28.\n- Gumboro (IBD): day 14 in drinking water; booster on day 21 (the broiler table above gives day 24-28; follow vet advice).",
+      "word_count": 52
+    },
+    {
+      "chunk_id": "chunk_21",
+      "source": "01_animals/sheep_goat.md",
+      "title": "Sheep and Goats",
+      "animal_type": "goat",
+      "content": "Sheep and Goats\nTag both species as animal_type=goat and keep the species in the text.",
+      "section": "Sheep and Goats\n# Sheep and Goats\nTag both species as animal_type=goat and keep the species in the text.",
+      "word_count": 15
+    },
+    {
+      "chunk_id": "chunk_22",
+      "source": "01_animals/sheep_goat.md",
+      "title": "Sheep and Goats",
+      "animal_type": "goat",
+      "content": "Sheep and Goats\nVaccination schedule\n| Disease | First dose | Booster | Repeat |\n|---|---|---|---|\n| PPR | 3 months | not required | Every 3 years |\n| FMD | 3 months | 3-4 weeks later | Every 6 or 12 months |\n| Goat pox / sheep pox | 3-5 months | 3-4 weeks later | Yearly (Dec-Jan in many states) |\n| Enterotoxaemia (ET) | 3-5 months | 3-4 weeks later | Yearly, before monsoon (May) |\n| HS | 3-5 months | 3-4 weeks later | Yearly, before monsoon |",
+      "section": "Sheep and Goats\n## Vaccination schedule\n| Disease | First dose | Booster | Repeat |\n|---|---|---|---|\n| PPR | 3 months | not required | Every 3 years |\n| FMD | 3 months | 3-4 weeks later | Every 6 or 12 months |\n| Goat pox / sheep pox | 3-5 months | 3-4 weeks later | Yearly (Dec-Jan in many states) |\n| Enterotoxaemia (ET) | 3-5 months | 3-4 weeks later | Yearly, before monsoon (May) |\n| HS | 3-5 months | 3-4 weeks later | Yearly, before monsoon |",
+      "word_count": 95
+    },
+    {
+      "chunk_id": "chunk_23",
+      "source": "01_animals/sheep_goat.md",
+      "title": "Sheep and Goats",
+      "animal_type": "goat",
+      "content": "Sheep and Goats\nHousing and management\n- Floor space inside shed: 1-1.5 m2 per adult goat; kids 0-3, 3-6, 6-9, 9-12 months need 0.25, 0.5, 0.75, 1.0 m2. Build on high ground with airflow and a dry floor.\n- Kidding pen about 1.5 m x 1.2 m, dry and draught-free.\n- Deworm at least 15 days before vaccination. PPR and pox have no specific treatment; supportive care plus antibiotics for secondary infection.\n- PPR vaccination rounds were running in Nov-Dec 2026 (for example Thoothukudi, 23 Nov to 24 Dec). SAARC roadmap targeted PPR freedom by 2027.",
+      "section": "Sheep and Goats\n## Housing and management\n- Floor space inside shed: 1-1.5 m2 per adult goat; kids 0-3, 3-6, 6-9, 9-12 months need 0.25, 0.5, 0.75, 1.0 m2. Build on high ground with airflow and a dry floor.\n- Kidding pen about 1.5 m x 1.2 m, dry and draught-free.\n- Deworm at least 15 days before vaccination. PPR and pox have no specific treatment; supportive care plus antibiotics for secondary infection.\n- PPR vaccination rounds were running in Nov-Dec 2026 (for example Thoothukudi, 23 Nov to 24 Dec). SAARC roadmap targeted PPR freedom by 2027.",
+      "word_count": 96
+    },
+    {
+      "chunk_id": "chunk_24",
+      "source": "01_animals/sheep_goat.md",
+      "title": "Sheep and Goats",
+      "animal_type": "goat",
+      "content": "Sheep and Goats\nFeeding and breeding\n- From the fourth month of pregnancy give extra feed. About 400 g a day of concentrate, clean water and mineral mixture shorten the inter-kidding period.\n- Sheep: grazing plus supplementary feeding is the most economic system. Lambs can get about 300 g concentrate in the evening; stall feeding uses concentrate:roughage of 50:50 or 60:40. Malpura lambs exceeded 30 kg at 6 months in an ICAR-CSWRI trial.\n- Let lambs suckle within 2-3 hours and stay with the dam for 3-5 days. Creep feed from day 10; wean at about 90 days (60 if re-breeding early).",
+      "section": "Sheep and Goats\n## Feeding and breeding\n- From the fourth month of pregnancy give extra feed. About 400 g a day of concentrate, clean water and mineral mixture shorten the inter-kidding period.\n- Sheep: grazing plus supplementary feeding is the most economic system. Lambs can get about 300 g concentrate in the evening; stall feeding uses concentrate:roughage of 50:50 or 60:40. Malpura lambs exceeded 30 kg at 6 months in an ICAR-CSWRI trial.\n- Let lambs suckle within 2-3 hours and stay with the dam for 3-5 days. Creep feed from day 10; wean at about 90 days (60 if re-breeding early).\n- Mutton production reached about 1.185 million tonnes in 2024-25.\n- Mastitis: penicillin-streptomycin 3-5 days; oxytetracycline, amoxicillin also used, under a vet.",
+      "word_count": 102
+    },
+    {
+      "chunk_id": "chunk_25",
+      "source": "01_animals/sheep_goat.md",
+      "title": "Sheep and Goats",
+      "animal_type": "goat",
+      "content": "Sheep and Goats\nFeeding and breeding\n- Mutton production reached about 1.185 million tonnes in 2024-25.\n- Mastitis: penicillin-streptomycin 3-5 days; oxytetracycline, amoxicillin also used, under a vet.",
+      "section": "Sheep and Goats\n## Feeding and breeding\n- From the fourth month of pregnancy give extra feed. About 400 g a day of concentrate, clean water and mineral mixture shorten the inter-kidding period.\n- Sheep: grazing plus supplementary feeding is the most economic system. Lambs can get about 300 g concentrate in the evening; stall feeding uses concentrate:roughage of 50:50 or 60:40. Malpura lambs exceeded 30 kg at 6 months in an ICAR-CSWRI trial.\n- Let lambs suckle within 2-3 hours and stay with the dam for 3-5 days. Creep feed from day 10; wean at about 90 days (60 if re-breeding early).\n- Mutton production reached about 1.185 million tonnes in 2024-25.\n- Mastitis: penicillin-streptomycin 3-5 days; oxytetracycline, amoxicillin also used, under a vet.",
+      "word_count": 28
+    },
+    {
+      "chunk_id": "chunk_26",
+      "source": "01_animals/sheep_goat.md",
+      "title": "Sheep and Goats",
+      "animal_type": "goat",
+      "content": "Sheep and Goats\nKarnataka vaccination months (2025 schedule)\n- PPR: 3 months of age and above; one dose protects for 3 years.\n- Enterotoxaemia: first dose at 3-4 months, before monsoon (May), then yearly.\n- Goat pox: yearly in December-January.",
+      "section": "Sheep and Goats\n## Karnataka vaccination months (2025 schedule)\n- PPR: 3 months of age and above; one dose protects for 3 years.\n- Enterotoxaemia: first dose at 3-4 months, before monsoon (May), then yearly.\n- Goat pox: yearly in December-January.",
+      "word_count": 40
+    },
+    {
+      "chunk_id": "chunk_27",
+      "source": "02_diseases/african_swine_fever.md",
+      "title": "African Swine Fever",
+      "animal_type": "pig",
+      "content": "African Swine Fever\n- Not zoonotic; near 100% mortality. Fever 105-107 F, red or blue ears, tail, belly; bloody diarrhoea, nose bleeding, abortion; death in 6-13 days.\n- Total ban on pig movement and pork trade in affected zones; cull within 1 km; bury 2 m deep with quicklime; disinfect with 2% NaOH, citric acid or Virkon-S; no swill feeding.",
+      "section": "African Swine Fever\n# African Swine Fever\n- Not zoonotic; near 100% mortality. Fever 105-107 F, red or blue ears, tail, belly; bloody diarrhoea, nose bleeding, abortion; death in 6-13 days.\n- Total ban on pig movement and pork trade in affected zones; cull within 1 km; bury 2 m deep with quicklime; disinfect with 2% NaOH, citric acid or Virkon-S; no swill feeding.",
+      "word_count": 60
+    },
+    {
+      "chunk_id": "chunk_28",
+      "source": "02_diseases/avian_influenza.md",
+      "title": "Avian Influenza",
+      "animal_type": "poultry",
+      "content": "Avian Influenza\n- Signs: sudden mass deaths, blue comb and wattles, swollen head, greenish diarrhoea, respiratory distress, soft or shell-less eggs.\n- Lock down farm; N95, goggles, gloves, suits; cull all birds within 1 km after ICAR-NIHSAD confirmation; spray 2% sodium hypochlorite or formalin.\n- Alert District Magistrate, Animal Husbandry and Health Officer. Workers with fever, cough or conjunctivitis go to a government hospital.",
+      "section": "Avian Influenza\n# Avian Influenza\n- Signs: sudden mass deaths, blue comb and wattles, swollen head, greenish diarrhoea, respiratory distress, soft or shell-less eggs.\n- Lock down farm; N95, goggles, gloves, suits; cull all birds within 1 km after ICAR-NIHSAD confirmation; spray 2% sodium hypochlorite or formalin.\n- Alert District Magistrate, Animal Husbandry and Health Officer. Workers with fever, cough or conjunctivitis go to a government hospital.",
+      "word_count": 64
+    },
+    {
+      "chunk_id": "chunk_29",
+      "source": "02_diseases/black_quarter.md",
+      "title": "Black Quarter",
+      "animal_type": "cattle",
+      "content": "Black Quarter\n- Clostridium chauvoei; acute disease of young cattle, buffalo and sheep.\n- Signs: high fever, lameness, crepitating swelling in heavy muscles that turns cold.\n- Early penicillin per vet. Prevention: yearly vaccine before monsoon. Source is weak; verify against a veterinary manual.",
+      "section": "Black Quarter\n# Black Quarter\n- Clostridium chauvoei; acute disease of young cattle, buffalo and sheep.\n- Signs: high fever, lameness, crepitating swelling in heavy muscles that turns cold.\n- Early penicillin per vet. Prevention: yearly vaccine before monsoon. Source is weak; verify against a veterinary manual.",
+      "word_count": 44
+    },
+    {
+      "chunk_id": "chunk_30",
+      "source": "02_diseases/bloat.md",
+      "title": "Bloat (afara)",
+      "animal_type": "cattle|goat",
+      "content": "Bloat (afara)\n- Gas or foam trapped in rumen after lush legumes, sudden feed change or blocked belching. Signs: swollen left flank, distress, laboured breathing; can kill within hours.\n- First aid: stop feed, keep standing and walking with front end raised, call a vet or 1962. Do not puncture or tube without training.\n- Vet treatment: stomach tube for free gas; anti-foaming agent (simethicone, poloxalene, oil) for frothy bloat; trocar or rumenotomy in extreme cases. Oil drench doses vary by source (500 ml oil for cattle quoted); leave dosing to a vet.",
+      "section": "Bloat (afara)\n# Bloat (afara)\n- Gas or foam trapped in rumen after lush legumes, sudden feed change or blocked belching. Signs: swollen left flank, distress, laboured breathing; can kill within hours.\n- First aid: stop feed, keep standing and walking with front end raised, call a vet or 1962. Do not puncture or tube without training.\n- Vet treatment: stomach tube for free gas; anti-foaming agent (simethicone, poloxalene, oil) for frothy bloat; trocar or rumenotomy in extreme cases. Oil drench doses vary by source (500 ml oil for cattle quoted); leave dosing to a vet.\n- Prevention: gradual feed changes; do not graze hungry animals on wet legumes; give dry roughage before green fodder.",
+      "word_count": 93
+    },
+    {
+      "chunk_id": "chunk_31",
+      "source": "02_diseases/bloat.md",
+      "title": "Bloat (afara)",
+      "animal_type": "cattle|goat",
+      "content": "Bloat (afara)\n- Prevention: gradual feed changes; do not graze hungry animals on wet legumes; give dry roughage before green fodder.",
+      "section": "Bloat (afara)\n# Bloat (afara)\n- Gas or foam trapped in rumen after lush legumes, sudden feed change or blocked belching. Signs: swollen left flank, distress, laboured breathing; can kill within hours.\n- First aid: stop feed, keep standing and walking with front end raised, call a vet or 1962. Do not puncture or tube without training.\n- Vet treatment: stomach tube for free gas; anti-foaming agent (simethicone, poloxalene, oil) for frothy bloat; trocar or rumenotomy in extreme cases. Oil drench doses vary by source (500 ml oil for cattle quoted); leave dosing to a vet.\n- Prevention: gradual feed changes; do not graze hungry animals on wet legumes; give dry roughage before green fodder.",
+      "word_count": 21
+    },
+    {
+      "chunk_id": "chunk_32",
+      "source": "02_diseases/brucellosis.md",
+      "title": "Brucellosis",
+      "animal_type": "cattle",
+      "content": "Brucellosis\n- Brucella abortus; abortion, infertility, milk loss. Zoonotic; no human vaccine.\n- No practical treatment. Control: vaccinate female calves, test herds, isolate positives, handle abortions safely.\n- India: one S19 dose for female calves 4-8 months, free under NADCP. Endemic; estimated loss USD 3.4 billion a year.",
+      "section": "Brucellosis\n# Brucellosis\n- Brucella abortus; abortion, infertility, milk loss. Zoonotic; no human vaccine.\n- No practical treatment. Control: vaccinate female calves, test herds, isolate positives, handle abortions safely.\n- India: one S19 dose for female calves 4-8 months, free under NADCP. Endemic; estimated loss USD 3.4 billion a year.",
+      "word_count": 48
+    },
+    {
+      "chunk_id": "chunk_33",
+      "source": "02_diseases/classical_swine_fever.md",
+      "title": "Classical Swine Fever",
+      "animal_type": "pig",
+      "content": "Classical Swine Fever\n- Highly contagious haemorrhagic viral disease. Signs: high fever, hiding in straw, rough coat, incoordination, posterior paralysis; chronic form gives diarrhoea and weakness.\n- Lock farm, no pig or pork movement, separate sick pigs, inform vet. Bury dead pigs 5-6 ft with salt, lime or washing soda; spray 4% washing soda or 4% phenol; boil kitchen waste; vaccinate on schedule.",
+      "section": "Classical Swine Fever\n# Classical Swine Fever\n- Highly contagious haemorrhagic viral disease. Signs: high fever, hiding in straw, rough coat, incoordination, posterior paralysis; chronic form gives diarrhoea and weakness.\n- Lock farm, no pig or pork movement, separate sick pigs, inform vet. Bury dead pigs 5-6 ft with salt, lime or washing soda; spray 4% washing soda or 4% phenol; boil kitchen waste; vaccinate on schedule.",
+      "word_count": 63
+    },
+    {
+      "chunk_id": "chunk_34",
+      "source": "02_diseases/enterotoxaemia.md",
+      "title": "Enterotoxaemia (overeating disease)",
+      "animal_type": "goat",
+      "content": "Enterotoxaemia (overeating disease)\n- Clostridium perfringens type D; triggered by sudden feed change, excess grain, lush pasture.\n- Signs: no appetite, belly pain, bloody watery diarrhoea, fever, convulsions, sudden death.\n- Prevention: ET toxoid vaccine (3-4 months, booster, yearly before monsoon); gradual feed changes; lock feed stores. Emergency treatment is C and D antitoxin by a vet.",
+      "section": "Enterotoxaemia (overeating disease)\n# Enterotoxaemia (overeating disease)\n- Clostridium perfringens type D; triggered by sudden feed change, excess grain, lush pasture.\n- Signs: no appetite, belly pain, bloody watery diarrhoea, fever, convulsions, sudden death.\n- Prevention: ET toxoid vaccine (3-4 months, booster, yearly before monsoon); gradual feed changes; lock feed stores. Emergency treatment is C and D antitoxin by a vet.",
+      "word_count": 57
+    },
+    {
+      "chunk_id": "chunk_35",
+      "source": "02_diseases/fmd.md",
+      "title": "Foot and Mouth Disease",
+      "animal_type": "cattle|goat|pig",
+      "content": "Foot and Mouth Disease\n- Affects cattle, buffalo, sheep, goats, pigs. Fever 104-106 F; vesicles on tongue, gums, teats, hooves; ropy drooling; lameness; calf death by myocarditis.\n- Isolate 100 m away; ban movement in 10 km ring; ring vaccination with trivalent vaccine in 10 km.\n- Disinfect daily with 4% washing soda or 2% NaOH; quicklime at gates; 4% washing-soda footbaths.\n- Supportive care: mouth wash 1% KMnO4 or 0.5% alum, boro-glycerine; foot cleaning and fly repellent; NSAID (meloxicam 0.5 mg/kg) per vet; soft fodder, electrolytes. Report within 6 hours.",
+      "section": "Foot and Mouth Disease\n# Foot and Mouth Disease\n- Affects cattle, buffalo, sheep, goats, pigs. Fever 104-106 F; vesicles on tongue, gums, teats, hooves; ropy drooling; lameness; calf death by myocarditis.\n- Isolate 100 m away; ban movement in 10 km ring; ring vaccination with trivalent vaccine in 10 km.\n- Disinfect daily with 4% washing soda or 2% NaOH; quicklime at gates; 4% washing-soda footbaths.\n- Supportive care: mouth wash 1% KMnO4 or 0.5% alum, boro-glycerine; foot cleaning and fly repellent; NSAID (meloxicam 0.5 mg/kg) per vet; soft fodder, electrolytes. Report within 6 hours.",
+      "word_count": 91
+    },
+    {
+      "chunk_id": "chunk_36",
+      "source": "02_diseases/haemorrhagic_septicaemia.md",
+      "title": "Haemorrhagic Septicaemia (galghotu)",
+      "animal_type": "cattle",
+      "content": "Haemorrhagic Septicaemia (galghotu)\n- Pasteurella multocida (B:2 in Asia); fast, often fatal, especially buffalo; monsoon risk.\n- Peracute cases die in 8-24 hours. Signs: fever 40-41 C, drooling, nasal discharge, hot swelling under jaw to brisket, laboured breathing, blue gums.\n- Antibiotics work only if started very early (oxytetracycline, penicillin-streptomycin, trimethoprim-sulfa, fluoroquinolones, ceftiofur, florfenicol; vet only). Prevention: yearly vaccine before monsoon.",
+      "section": "Haemorrhagic Septicaemia (galghotu)\n# Haemorrhagic Septicaemia (galghotu)\n- Pasteurella multocida (B:2 in Asia); fast, often fatal, especially buffalo; monsoon risk.\n- Peracute cases die in 8-24 hours. Signs: fever 40-41 C, drooling, nasal discharge, hot swelling under jaw to brisket, laboured breathing, blue gums.\n- Antibiotics work only if started very early (oxytetracycline, penicillin-streptomycin, trimethoprim-sulfa, fluoroquinolones, ceftiofur, florfenicol; vet only). Prevention: yearly vaccine before monsoon.",
+      "word_count": 61
+    },
+    {
+      "chunk_id": "chunk_37",
+      "source": "02_diseases/lumpy_skin_disease.md",
+      "title": "Lumpy Skin Disease",
+      "animal_type": "cattle",
+      "content": "Lumpy Skin Disease\n- Capripoxvirus spread by biting flies, mosquitoes, ticks; signs 7-14 days after infection.\n- Fever, firm skin nodules (2-5 cm) on head, neck, udder, limbs; milk drop. Large outbreaks from 2022.\n- No specific antiviral; supportive care. Vaccines: goat-pox vaccine used in outbreaks; indigenous Lumpi-ProVacInd (ICAR) approved 2024, about one year protection from one dose.\n- Control insects, drain stagnant water, isolate sick animals, disinfect equipment, screen new animals.",
+      "section": "Lumpy Skin Disease\n# Lumpy Skin Disease\n- Capripoxvirus spread by biting flies, mosquitoes, ticks; signs 7-14 days after infection.\n- Fever, firm skin nodules (2-5 cm) on head, neck, udder, limbs; milk drop. Large outbreaks from 2022.\n- No specific antiviral; supportive care. Vaccines: goat-pox vaccine used in outbreaks; indigenous Lumpi-ProVacInd (ICAR) approved 2024, about one year protection from one dose.\n- Control insects, drain stagnant water, isolate sick animals, disinfect equipment, screen new animals.",
+      "word_count": 72
+    },
+    {
+      "chunk_id": "chunk_38",
+      "source": "02_diseases/mastitis.md",
+      "title": "Mastitis",
+      "animal_type": "cattle|goat",
+      "content": "Mastitis\n- Signs: hard swollen udder, flakes or pus in milk, pain, reduced appetite. Subclinical cases found with the California Mastitis Test.\n- Prevention: clean dry bedding, clean udder preparation, post-milking teat dip, milk healthy cows first, fly control, dry cow therapy.\n- Treatment: antibiotics under a vet; isolate infected animals; observe milk withdrawal.\n- An ICAR trial cut mastitis from 9.5% to 1.5% in cows and 1.4% to nil in buffaloes through hygiene training.",
+      "section": "Mastitis\n# Mastitis\n- Signs: hard swollen udder, flakes or pus in milk, pain, reduced appetite. Subclinical cases found with the California Mastitis Test.\n- Prevention: clean dry bedding, clean udder preparation, post-milking teat dip, milk healthy cows first, fly control, dry cow therapy.\n- Treatment: antibiotics under a vet; isolate infected animals; observe milk withdrawal.\n- An ICAR trial cut mastitis from 9.5% to 1.5% in cows and 1.4% to nil in buffaloes through hygiene training.",
+      "word_count": 75
+    },
+    {
+      "chunk_id": "chunk_39",
+      "source": "02_diseases/metabolic_disorders.md",
+      "title": "Metabolic Disorders of Dairy Cattle and Buffalo",
+      "animal_type": "cattle",
+      "content": "Metabolic Disorders of Dairy Cattle and Buffalo\nMilk fever\n- First 72 hours after calving; weak, trembling, unable to stand, head turned into flank. Only effective treatment: slow IV calcium by a vet (too fast can stop the heart).\n- Prevention: dry period about 60 days, moderate condition, no extra calcium in the last 3 weeks, limit berseem and lucerne, low-calcium dry-cow minerals, ask vet about anionic salts or oral calcium at calving.",
+      "section": "Metabolic Disorders of Dairy Cattle and Buffalo\n## Milk fever\n- First 72 hours after calving; weak, trembling, unable to stand, head turned into flank. Only effective treatment: slow IV calcium by a vet (too fast can stop the heart).\n- Prevention: dry period about 60 days, moderate condition, no extra calcium in the last 3 weeks, limit berseem and lucerne, low-calcium dry-cow minerals, ask vet about anionic salts or oral calcium at calving.",
+      "word_count": 73
+    },
+    {
+      "chunk_id": "chunk_40",
+      "source": "02_diseases/metabolic_disorders.md",
+      "title": "Metabolic Disorders of Dairy Cattle and Buffalo",
+      "animal_type": "cattle",
+      "content": "Metabolic Disorders of Dairy Cattle and Buffalo\nKetosis\n- Early-lactation energy deficit: reduced intake, falling milk, body-condition loss, firm dung, acetone breath; nervous form shows licking and poor coordination. Vets use propylene glycol. Prevent with right body condition at dry-off and no sudden ration changes.",
+      "section": "Metabolic Disorders of Dairy Cattle and Buffalo\n## Ketosis\n- Early-lactation energy deficit: reduced intake, falling milk, body-condition loss, firm dung, acetone breath; nervous form shows licking and poor coordination. Vets use propylene glycol. Prevent with right body condition at dry-off and no sudden ration changes.",
+      "word_count": 45
+    },
+    {
+      "chunk_id": "chunk_41",
+      "source": "02_diseases/metabolic_disorders.md",
+      "title": "Metabolic Disorders of Dairy Cattle and Buffalo",
+      "animal_type": "cattle",
+      "content": "Metabolic Disorders of Dairy Cattle and Buffalo\nRumen acidosis\n- Too much fermentable carbohydrate with too little fibre; in one survey 71.5% of unorganised-sector farmers fed cooked rice to crossbreds. Prevent with roughage before concentrate, split concentrate, gradual changes, buffers. Severe cases are emergencies for a vet (IV bicarbonate, rumenotomy).",
+      "section": "Metabolic Disorders of Dairy Cattle and Buffalo\n## Rumen acidosis\n- Too much fermentable carbohydrate with too little fibre; in one survey 71.5% of unorganised-sector farmers fed cooked rice to crossbreds. Prevent with roughage before concentrate, split concentrate, gradual changes, buffers. Severe cases are emergencies for a vet (IV bicarbonate, rumenotomy).",
+      "word_count": 50
+    },
+    {
+      "chunk_id": "chunk_42",
+      "source": "02_diseases/newcastle_ranikhet.md",
+      "title": "Newcastle Disease (Ranikhet)",
+      "animal_type": "poultry",
+      "content": "Newcastle Disease (Ranikhet)\n- Paramyxovirus; mild to lethal pathotypes. Signs: gasping, green watery droppings, swollen eyes and face, twisted neck, paralysis, egg drop, shell-less eggs, sudden deaths.\n- No cure. Isolate, stop movement, electrolytes, emergency Lasota ring vaccination of healthy birds under vet guidance; never vaccinate sick birds.\n- Prevention: vaccination plus biosecurity; quarantine new birds 10-14 days; footbaths; exclude wild birds and rodents.",
+      "section": "Newcastle Disease (Ranikhet)\n# Newcastle Disease (Ranikhet)\n- Paramyxovirus; mild to lethal pathotypes. Signs: gasping, green watery droppings, swollen eyes and face, twisted neck, paralysis, egg drop, shell-less eggs, sudden deaths.\n- No cure. Isolate, stop movement, electrolytes, emergency Lasota ring vaccination of healthy birds under vet guidance; never vaccinate sick birds.\n- Prevention: vaccination plus biosecurity; quarantine new birds 10-14 days; footbaths; exclude wild birds and rodents.",
+      "word_count": 64
+    },
+    {
+      "chunk_id": "chunk_43",
+      "source": "02_diseases/poisoning_and_toxins.md",
+      "title": "Poisoning and Feed Toxins",
+      "animal_type": "cattle|goat|poultry",
+      "content": "Poisoning and Feed Toxins\nPlant poisoning\n- Common among small farmers because of open grazing. Treatments named in a 2026 review: saline cathartics, activated charcoal, thiamine; blood transfusion and slow IV calcium borogluconate for specific cases. All vet-only.",
+      "section": "Poisoning and Feed Toxins\n## Plant poisoning\n- Common among small farmers because of open grazing. Treatments named in a 2026 review: saline cathartics, activated charcoal, thiamine; blood transfusion and slow IV calcium borogluconate for specific cases. All vet-only.",
+      "word_count": 38
+    },
+    {
+      "chunk_id": "chunk_44",
+      "source": "02_diseases/poisoning_and_toxins.md",
+      "title": "Poisoning and Feed Toxins",
+      "animal_type": "cattle|goat|poultry",
+      "content": "Poisoning and Feed Toxins\nAflatoxin\n- Aflatoxin B1 is repeatedly found in Indian cattle feed, maize and groundnut cake; poultry are more susceptible. Effects: lower intake, weight gain, immunity; carry-over to milk as aflatoxin M1 within about 12 hours.\n- Prevention: representative sampling, testing, dry storage (grain under 12-14% moisture, 13% for poultry), segregate contaminated lots, clean bins. Binders complement but do not replace prevention.",
+      "section": "Poisoning and Feed Toxins\n## Aflatoxin\n- Aflatoxin B1 is repeatedly found in Indian cattle feed, maize and groundnut cake; poultry are more susceptible. Effects: lower intake, weight gain, immunity; carry-over to milk as aflatoxin M1 within about 12 hours.\n- Prevention: representative sampling, testing, dry storage (grain under 12-14% moisture, 13% for poultry), segregate contaminated lots, clean bins. Binders complement but do not replace prevention.",
+      "word_count": 65
+    },
+    {
+      "chunk_id": "chunk_45",
+      "source": "02_diseases/poisoning_and_toxins.md",
+      "title": "Poisoning and Feed Toxins",
+      "animal_type": "cattle|goat|poultry",
+      "content": "Poisoning and Feed Toxins\nPesticides\n- Organophosphates and carbamates cause a cholinergic emergency; atropine is the core antidote in human guidelines. Animal dosing must come from a vet. Remove animals from the source, wash skin with water, call a vet.",
+      "section": "Poisoning and Feed Toxins\n## Pesticides\n- Organophosphates and carbamates cause a cholinergic emergency; atropine is the core antidote in human guidelines. Animal dosing must come from a vet. Remove animals from the source, wash skin with water, call a vet.",
+      "word_count": 40
+    },
+    {
+      "chunk_id": "chunk_46",
+      "source": "02_diseases/ppr.md",
+      "title": "PPR (goat plague)",
+      "animal_type": "goat",
+      "content": "PPR (goat plague)\n- Morbillivirus; fever 104-106 F for 3-5 days, nasal and eye discharge, mouth ulcers, bloody diarrhoea, pneumonia; mortality 80-90% in unvaccinated flocks.\n- Isolate sick animals, stop communal grazing, spray 2% phenol or 1% sodium hypochlorite, bury litter with quicklime.\n- Supportive: mouth wash 1% alum or KMnO4, ORS with dextrose, soft leaves, long-acting oxytetracycline 20 mg/kg IM under vet supervision, meloxicam.\n- Vaccine: live attenuated Sungri 96, healthy animals over 3 months; immunity up to 3 years.",
+      "section": "PPR (goat plague)\n# PPR (goat plague)\n- Morbillivirus; fever 104-106 F for 3-5 days, nasal and eye discharge, mouth ulcers, bloody diarrhoea, pneumonia; mortality 80-90% in unvaccinated flocks.\n- Isolate sick animals, stop communal grazing, spray 2% phenol or 1% sodium hypochlorite, bury litter with quicklime.\n- Supportive: mouth wash 1% alum or KMnO4, ORS with dextrose, soft leaves, long-acting oxytetracycline 20 mg/kg IM under vet supervision, meloxicam.\n- Vaccine: live attenuated Sungri 96, healthy animals over 3 months; immunity up to 3 years.",
+      "word_count": 81
+    },
+    {
+      "chunk_id": "chunk_47",
+      "source": "02_diseases/reproductive_disorders.md",
+      "title": "Reproductive Disorders",
+      "animal_type": "cattle|goat|pig",
+      "content": "Reproductive Disorders\nDystocia in cattle and buffalo\n- A calf should be born within about an hour of the water bag or feet showing; assist if stage 2 exceeds 1 hour of effort, especially in heifers.\n- Causes: oversized calf, malpresentation (head back, leg back, breech, twins), incomplete cervical opening, weak contractions linked to low calcium, uterine torsion. Head deviation and limb flexion are the commonest fetal causes.",
+      "section": "Reproductive Disorders\n## Dystocia in cattle and buffalo\n- A calf should be born within about an hour of the water bag or feet showing; assist if stage 2 exceeds 1 hour of effort, especially in heifers.\n- Causes: oversized calf, malpresentation (head back, leg back, breech, twins), incomplete cervical opening, weak contractions linked to low calcium, uterine torsion. Head deviation and limb flexion are the commonest fetal causes.\n- Buffaloes: uterine torsion caused 53.57% of 112 buffalo dystocia cases against 14.58% in cattle (Rajasthan referral centre). If a buffalo strains with no water bag or feet, call a vet and do not pull.\n- Traction only for a correctly positioned calf: clean ropes or chains above the fetlocks, pull with contractions, out and slightly downward, at most two people, never a tractor.\n- Prevention: do not over-fatten, feed well in pregnancy, choose sires for calving ease, give space.",
+      "word_count": 68
+    },
+    {
+      "chunk_id": "chunk_48",
+      "source": "02_diseases/reproductive_disorders.md",
+      "title": "Reproductive Disorders",
+      "animal_type": "cattle|goat|pig",
+      "content": "Reproductive Disorders\nDystocia in cattle and buffalo\n- Buffaloes: uterine torsion caused 53.57% of 112 buffalo dystocia cases against 14.58% in cattle (Rajasthan referral centre). If a buffalo strains with no water bag or feet, call a vet and do not pull.\n- Traction only for a correctly positioned calf: clean ropes or chains above the fetlocks, pull with contractions, out and slightly downward, at most two people, never a tractor.\n- Prevention: do not over-fatten, feed well in pregnancy, choose sires for calving ease, give space.",
+      "section": "Reproductive Disorders\n## Dystocia in cattle and buffalo\n- A calf should be born within about an hour of the water bag or feet showing; assist if stage 2 exceeds 1 hour of effort, especially in heifers.\n- Causes: oversized calf, malpresentation (head back, leg back, breech, twins), incomplete cervical opening, weak contractions linked to low calcium, uterine torsion. Head deviation and limb flexion are the commonest fetal causes.\n- Buffaloes: uterine torsion caused 53.57% of 112 buffalo dystocia cases against 14.58% in cattle (Rajasthan referral centre). If a buffalo strains with no water bag or feet, call a vet and do not pull.\n- Traction only for a correctly positioned calf: clean ropes or chains above the fetlocks, pull with contractions, out and slightly downward, at most two people, never a tractor.\n- Prevention: do not over-fatten, feed well in pregnancy, choose sires for calving ease, give space.",
+      "word_count": 87
+    },
+    {
+      "chunk_id": "chunk_49",
+      "source": "02_diseases/reproductive_disorders.md",
+      "title": "Reproductive Disorders",
+      "animal_type": "cattle|goat|pig",
+      "content": "Reproductive Disorders\nRetained placenta\n- Prevention: vaccination, sanitation, dry-cow and fresh-cow nutrition. Do not pull membranes by hand; vet treats with supportive care and antibiotics.",
+      "section": "Reproductive Disorders\n## Retained placenta\n- Prevention: vaccination, sanitation, dry-cow and fresh-cow nutrition. Do not pull membranes by hand; vet treats with supportive care and antibiotics.",
+      "word_count": 25
+    },
+    {
+      "chunk_id": "chunk_50",
+      "source": "02_diseases/reproductive_disorders.md",
+      "title": "Reproductive Disorders",
+      "animal_type": "cattle|goat|pig",
+      "content": "Reproductive Disorders\nRepeat breeding\n- No conception after 3 or more services. Causes: endometritis (most common in a Himachal review), anatomical and functional problems, missed heat, wrong AI timing, thin body condition, mineral deficiency. Watch heat 2-3 times a day, keep records, call a vet if no heat 60-70 days after calving.",
+      "section": "Reproductive Disorders\n## Repeat breeding\n- No conception after 3 or more services. Causes: endometritis (most common in a Himachal review), anatomical and functional problems, missed heat, wrong AI timing, thin body condition, mineral deficiency. Watch heat 2-3 times a day, keep records, call a vet if no heat 60-70 days after calving.",
+      "word_count": 52
+    },
+    {
+      "chunk_id": "chunk_51",
+      "source": "02_diseases/reproductive_disorders.md",
+      "title": "Reproductive Disorders",
+      "animal_type": "cattle|goat|pig",
+      "content": "Reproductive Disorders\nSummer anoestrus in buffalo\n- Silent heat and ovarian inactivity; incidence 36-60%. Remedies: shade, fans, sprinklers, wallowing, cool-hour feeding, buffalo mineral mixture, plan autumn and winter calvings, watch heat at night. Hormonal synchronisation is vet-only.",
+      "section": "Reproductive Disorders\n## Summer anoestrus in buffalo\n- Silent heat and ovarian inactivity; incidence 36-60%. Remedies: shade, fans, sprinklers, wallowing, cool-hour feeding, buffalo mineral mixture, plan autumn and winter calvings, watch heat at night. Hormonal synchronisation is vet-only.",
+      "word_count": 37
+    },
+    {
+      "chunk_id": "chunk_52",
+      "source": "02_diseases/reproductive_disorders.md",
+      "title": "Reproductive Disorders",
+      "animal_type": "cattle|goat|pig",
+      "content": "Reproductive Disorders\nGoats\n- Dystocia: over 30 minutes of straining without progress; call a vet. Retained placenta beyond 12 hours risks metritis. Oxytocin or calcium only on veterinary advice. Check temperature, appetite and discharge daily for a week after kidding.",
+      "section": "Reproductive Disorders\n## Goats\n- Dystocia: over 30 minutes of straining without progress; call a vet. Retained placenta beyond 12 hours risks metritis. Oxytocin or calcium only on veterinary advice. Check temperature, appetite and discharge daily for a week after kidding.",
+      "word_count": 40
+    },
+    {
+      "chunk_id": "chunk_53",
+      "source": "02_diseases/reproductive_disorders.md",
+      "title": "Reproductive Disorders",
+      "animal_type": "cattle|goat|pig",
+      "content": "Reproductive Disorders\nPigs\n- Dystocia is a piglet interval over 60 minutes or an assisted sow; one study found it in 37.8% of sows. MMA appears 12 hours to 3 days after farrowing; treat if temperature exceeds 39.4 C at 12-18 hours: antibiotics, NSAIDs, milk stimulation under a vet.",
+      "section": "Reproductive Disorders\n## Pigs\n- Dystocia is a piglet interval over 60 minutes or an assisted sow; one study found it in 37.8% of sows. MMA appears 12 hours to 3 days after farrowing; treat if temperature exceeds 39.4 C at 12-18 hours: antibiotics, NSAIDs, milk stimulation under a vet.",
+      "word_count": 49
+    },
+    {
+      "chunk_id": "chunk_54",
+      "source": "02_diseases/sheep_goat_pox.md",
+      "title": "Sheep and Goat Pox",
+      "animal_type": "goat",
+      "content": "Sheep and Goat Pox\n- Poxvirus; pock lesions on non-hairy skin (udder, teats, scrotum, head, neck, ears), fever, swollen eyelids, crusted nostrils, respiratory distress. High kid mortality.\n- PCR diagnosis; no specific treatment. Vaccinate animals over 3 months; restrict movement; quarantine new animals; dispose carcasses properly; isolate or cull in emergencies.",
+      "section": "Sheep and Goat Pox\n# Sheep and Goat Pox\n- Poxvirus; pock lesions on non-hairy skin (udder, teats, scrotum, head, neck, ears), fever, swollen eyelids, crusted nostrils, respiratory distress. High kid mortality.\n- PCR diagnosis; no specific treatment. Vaccinate animals over 3 months; restrict movement; quarantine new animals; dispose carcasses properly; isolate or cull in emergencies.",
+      "word_count": 51
+    },
+    {
+      "chunk_id": "chunk_55",
+      "source": "02_diseases/snakebite.md",
+      "title": "Snakebite in Livestock",
+      "animal_type": "cattle|goat",
+      "content": "Snakebite in Livestock\n- Bites on nose or muzzle cause swelling that can block breathing; keep airway open (clean tubing in the nostrils).\n- Keep the animal calm and still; let the vet come to the animal. Do not cut the wound, suck venom, use hot or cold compresses or folk remedies.\n- Wipe gently and cover with clean cloth; a firm but not tight bandage above the bite is advised for cobra-type bites.\n- Only proven treatment is anti-snake venom, with fluids and supportive care by a vet. Some guidance is adapted from non-Indian pages.",
+      "section": "Snakebite in Livestock\n# Snakebite in Livestock\n- Bites on nose or muzzle cause swelling that can block breathing; keep airway open (clean tubing in the nostrils).\n- Keep the animal calm and still; let the vet come to the animal. Do not cut the wound, suck venom, use hot or cold compresses or folk remedies.\n- Wipe gently and cover with clean cloth; a firm but not tight bandage above the bite is advised for cobra-type bites.\n- Only proven treatment is anti-snake venom, with fluids and supportive care by a vet. Some guidance is adapted from non-Indian pages.",
+      "word_count": 96
+    },
+    {
+      "chunk_id": "chunk_56",
+      "source": "03_management/clean_milk_and_residues.md",
+      "title": "Clean Milk Production and Residues",
+      "animal_type": "cattle|goat",
+      "content": "Clean Milk Production and Residues\nHygienic milking\n- Clean the milking area at least 30 minutes before milking; no sweeping or dusty fodder just before; feed about an hour before.\n- Milker: trimmed nails, clean dry hands and clothes, covered head. Use the full-hand method, not knuckling. Keep hands dry.\n- Wash udder and teats with clean running water (sodium hypochlorite at 300 ppm is cited), wipe dry from teat tip upward with one cloth per animal. Buffaloes: damp towel, never splashed.",
+      "section": "Clean Milk Production and Residues\n## Hygienic milking\n- Clean the milking area at least 30 minutes before milking; no sweeping or dusty fodder just before; feed about an hour before.\n- Milker: trimmed nails, clean dry hands and clothes, covered head. Use the full-hand method, not knuckling. Keep hands dry.\n- Wash udder and teats with clean running water (sodium hypochlorite at 300 ppm is cited), wipe dry from teat tip upward with one cloth per animal. Buffaloes: damp towel, never splashed.\n- NDDB calls teat dipping right after milking the most important single step against mastitis. Milk healthy cows first, infected last. Finish within 6-8 minutes; strain through clean cloth.\n- Wash buckets and cans with warm water and detergent (soap leaves a film), let dry; cool milk quickly.",
+      "word_count": 82
+    },
+    {
+      "chunk_id": "chunk_57",
+      "source": "03_management/clean_milk_and_residues.md",
+      "title": "Clean Milk Production and Residues",
+      "animal_type": "cattle|goat",
+      "content": "Clean Milk Production and Residues\nHygienic milking\n- NDDB calls teat dipping right after milking the most important single step against mastitis. Milk healthy cows first, infected last. Finish within 6-8 minutes; strain through clean cloth.\n- Wash buckets and cans with warm water and detergent (soap leaves a film), let dry; cool milk quickly.",
+      "section": "Clean Milk Production and Residues\n## Hygienic milking\n- Clean the milking area at least 30 minutes before milking; no sweeping or dusty fodder just before; feed about an hour before.\n- Milker: trimmed nails, clean dry hands and clothes, covered head. Use the full-hand method, not knuckling. Keep hands dry.\n- Wash udder and teats with clean running water (sodium hypochlorite at 300 ppm is cited), wipe dry from teat tip upward with one cloth per animal. Buffaloes: damp towel, never splashed.\n- NDDB calls teat dipping right after milking the most important single step against mastitis. Milk healthy cows first, infected last. Finish within 6-8 minutes; strain through clean cloth.\n- Wash buckets and cans with warm water and detergent (soap leaves a film), let dry; cool milk quickly.",
+      "word_count": 55
+    },
+    {
+      "chunk_id": "chunk_58",
+      "source": "03_management/clean_milk_and_residues.md",
+      "title": "Clean Milk Production and Residues",
+      "animal_type": "cattle|goat",
+      "content": "Clean Milk Production and Residues\nWithdrawal periods and residues\n- Withdrawal period is the minimum wait between last drug dose and use of milk, meat or eggs. With a 6-day milk withdrawal, send milk from day 7.\n- FSSAI sets antibiotic limits for milk (2011 regulations); tetracycline limit in milk is 100 ug/kg. FSSAI's 2019 survey found unsafe antibiotic levels in 77 samples from 13 states and two UTs; 40 were processed milk. Later surveillance found unsafe samples were loose unpasteurised milk with meloxicam or sulfadimidine.",
+      "section": "Clean Milk Production and Residues\n## Withdrawal periods and residues\n- Withdrawal period is the minimum wait between last drug dose and use of milk, meat or eggs. With a 6-day milk withdrawal, send milk from day 7.\n- FSSAI sets antibiotic limits for milk (2011 regulations); tetracycline limit in milk is 100 ug/kg. FSSAI's 2019 survey found unsafe antibiotic levels in 77 samples from 13 states and two UTs; 40 were processed milk. Later surveillance found unsafe samples were loose unpasteurised milk with meloxicam or sulfadimidine.\n- Farmers often sell milk during treatment; train them on withdrawal. Aflatoxin M1 reaches milk within about 12 hours of contaminated feed.",
+      "word_count": 86
+    },
+    {
+      "chunk_id": "chunk_59",
+      "source": "03_management/clean_milk_and_residues.md",
+      "title": "Clean Milk Production and Residues",
+      "animal_type": "cattle|goat",
+      "content": "Clean Milk Production and Residues\nWithdrawal periods and residues\n- Farmers often sell milk during treatment; train them on withdrawal. Aflatoxin M1 reaches milk within about 12 hours of contaminated feed.",
+      "section": "Clean Milk Production and Residues\n## Withdrawal periods and residues\n- Withdrawal period is the minimum wait between last drug dose and use of milk, meat or eggs. With a 6-day milk withdrawal, send milk from day 7.\n- FSSAI sets antibiotic limits for milk (2011 regulations); tetracycline limit in milk is 100 ug/kg. FSSAI's 2019 survey found unsafe antibiotic levels in 77 samples from 13 states and two UTs; 40 were processed milk. Later surveillance found unsafe samples were loose unpasteurised milk with meloxicam or sulfadimidine.\n- Farmers often sell milk during treatment; train them on withdrawal. Aflatoxin M1 reaches milk within about 12 hours of contaminated feed.",
+      "word_count": 31
+    },
+    {
+      "chunk_id": "chunk_60",
+      "source": "03_management/deworming.md",
+      "title": "Deworming",
+      "animal_type": "cattle|goat|pig",
+      "content": "Deworming\n| Species | First dose | Repeat |\n|---|---|---|\n| Cattle and buffalo calves | 2-3 weeks (sources range from day 3 to 3 weeks) | Monthly to 6 months, every 2-3 months to 1 year, then 2-3 times a year |\n| Goats and sheep | 4-8 weeks | Every 2-3 months, or before rains (June-July), after rains (Sept-Oct), late spring (March-April) |\n| Pigs | 6-8 weeks | Growing pigs every 45-60 days; adults every 2-3 months; sows 2-3 weeks before farrowing |",
+      "section": "Deworming\n# Deworming\n| Species | First dose | Repeat |\n|---|---|---|\n| Cattle and buffalo calves | 2-3 weeks (sources range from day 3 to 3 weeks) | Monthly to 6 months, every 2-3 months to 1 year, then 2-3 times a year |\n| Goats and sheep | 4-8 weeks | Every 2-3 months, or before rains (June-July), after rains (Sept-Oct), late spring (March-April) |\n| Pigs | 6-8 weeks | Growing pigs every 45-60 days; adults every 2-3 months; sows 2-3 weeks before farrowing |\n- Liver fluke: twice a year (before and after monsoon) in endemic areas; flukicide three times a year at about 4-month intervals in another schedule. Tapeworm: January and June in problem herds.\n- Drug classes: albendazole, fenbendazole, ivermectin, levamisole, closantel, oxyclozanide. Dose by body weight, rotate drugs, observe milk withdrawal in lactating animals. Confirm with faecal egg count or a vet.\n- Reported piglet doses: ivermectin 0.3 mg/kg subcutaneous, or fenbendazole 5 mg/kg in feed 3-5 days; confirm with a vet.",
+      "word_count": 86
+    },
+    {
+      "chunk_id": "chunk_61",
+      "source": "03_management/deworming.md",
+      "title": "Deworming",
+      "animal_type": "cattle|goat|pig",
+      "content": "Deworming\n| Species | First dose | Repeat |\n|---|---|---|\n- Liver fluke: twice a year (before and after monsoon) in endemic areas; flukicide three times a year at about 4-month intervals in another schedule. Tapeworm: January and June in problem herds.\n- Drug classes: albendazole, fenbendazole, ivermectin, levamisole, closantel, oxyclozanide. Dose by body weight, rotate drugs, observe milk withdrawal in lactating animals. Confirm with faecal egg count or a vet.\n- Reported piglet doses: ivermectin 0.3 mg/kg subcutaneous, or fenbendazole 5 mg/kg in feed 3-5 days; confirm with a vet.",
+      "section": "Deworming\n# Deworming\n| Species | First dose | Repeat |\n|---|---|---|\n| Cattle and buffalo calves | 2-3 weeks (sources range from day 3 to 3 weeks) | Monthly to 6 months, every 2-3 months to 1 year, then 2-3 times a year |\n| Goats and sheep | 4-8 weeks | Every 2-3 months, or before rains (June-July), after rains (Sept-Oct), late spring (March-April) |\n| Pigs | 6-8 weeks | Growing pigs every 45-60 days; adults every 2-3 months; sows 2-3 weeks before farrowing |\n- Liver fluke: twice a year (before and after monsoon) in endemic areas; flukicide three times a year at about 4-month intervals in another schedule. Tapeworm: January and June in problem herds.\n- Drug classes: albendazole, fenbendazole, ivermectin, levamisole, closantel, oxyclozanide. Dose by body weight, rotate drugs, observe milk withdrawal in lactating animals. Confirm with faecal egg count or a vet.\n- Reported piglet doses: ivermectin 0.3 mg/kg subcutaneous, or fenbendazole 5 mg/kg in feed 3-5 days; confirm with a vet.",
+      "word_count": 91
+    },
+    {
+      "chunk_id": "chunk_62",
+      "source": "03_management/fodder_and_silage.md",
+      "title": "Fodder Crops, Silage and Azolla",
+      "animal_type": "cattle|goat",
+      "content": "Fodder Crops, Silage and Azolla\n| Crop | Season | Indicative green yield per hectare |\n|---|---|---|\n| Berseem | winter, 6-7 cuts | 70-100 t (about 20% crude protein) |\n| Hybrid Napier | perennial | 200-250 t a year |\n| Lucerne | perennial | 60-80 t |\n| Fodder maize | summer, rainy | 30-40 t per crop (TNAU African Tall 60 t) |\n| Multi-cut sorghum | summer | 50-100 t |\n- India's average fodder yield is only about 40 t/ha. ICAR reports berseem variety Wardan in a round-the-year system producing 273 t green fodder per ha per year.",
+      "section": "Fodder Crops, Silage and Azolla\n# Fodder Crops, Silage and Azolla\n| Crop | Season | Indicative green yield per hectare |\n|---|---|---|\n| Berseem | winter, 6-7 cuts | 70-100 t (about 20% crude protein) |\n| Hybrid Napier | perennial | 200-250 t a year |\n| Lucerne | perennial | 60-80 t |\n| Fodder maize | summer, rainy | 30-40 t per crop (TNAU African Tall 60 t) |\n| Multi-cut sorghum | summer | 50-100 t |\n- India's average fodder yield is only about 40 t/ha. ICAR reports berseem variety Wardan in a round-the-year system producing 273 t green fodder per ha per year.\n- Silage: harvest at peak stage, adjust moisture, compact, seal for lactic acid fermentation; bags, pits, bales, bunkers. Detailed crop-stage guidance was not found.\n- Azolla: 500-1,000 g (up to 1-2 kg fresh) a day to milch animals; reported milk increase 7-20% by source; can replace 20-25% of concentrate. Start 1:1 with concentrate. Grow in lined ponds with cow-dung slurry. Adoption has been slow due to yield, pests and labour.",
+      "word_count": 104
+    },
+    {
+      "chunk_id": "chunk_63",
+      "source": "03_management/fodder_and_silage.md",
+      "title": "Fodder Crops, Silage and Azolla",
+      "animal_type": "cattle|goat",
+      "content": "Fodder Crops, Silage and Azolla\n| Crop | Season | Indicative green yield per hectare |\n|---|---|---|\n- Silage: harvest at peak stage, adjust moisture, compact, seal for lactic acid fermentation; bags, pits, bales, bunkers. Detailed crop-stage guidance was not found.\n- Azolla: 500-1,000 g (up to 1-2 kg fresh) a day to milch animals; reported milk increase 7-20% by source; can replace 20-25% of concentrate. Start 1:1 with concentrate. Grow in lined ponds with cow-dung slurry. Adoption has been slow due to yield, pests and labour.",
+      "section": "Fodder Crops, Silage and Azolla\n# Fodder Crops, Silage and Azolla\n| Crop | Season | Indicative green yield per hectare |\n|---|---|---|\n| Berseem | winter, 6-7 cuts | 70-100 t (about 20% crude protein) |\n| Hybrid Napier | perennial | 200-250 t a year |\n| Lucerne | perennial | 60-80 t |\n| Fodder maize | summer, rainy | 30-40 t per crop (TNAU African Tall 60 t) |\n| Multi-cut sorghum | summer | 50-100 t |\n- India's average fodder yield is only about 40 t/ha. ICAR reports berseem variety Wardan in a round-the-year system producing 273 t green fodder per ha per year.\n- Silage: harvest at peak stage, adjust moisture, compact, seal for lactic acid fermentation; bags, pits, bales, bunkers. Detailed crop-stage guidance was not found.\n- Azolla: 500-1,000 g (up to 1-2 kg fresh) a day to milch animals; reported milk increase 7-20% by source; can replace 20-25% of concentrate. Start 1:1 with concentrate. Grow in lined ponds with cow-dung slurry. Adoption has been slow due to yield, pests and labour.",
+      "word_count": 87
+    },
+    {
+      "chunk_id": "chunk_64",
+      "source": "03_management/neonatal_care.md",
+      "title": "Neonatal Care",
+      "animal_type": "cattle|goat|pig|poultry",
+      "content": "Neonatal Care\nCalves (cattle and buffalo)\n- The first hour after calving is the most critical. Do not wait for the placenta before feeding the calf.\n- Colostrum: about 2 litres within 2 hours, then 1-2 litres more within 12 hours (NDDB); alternatively 10% of body weight in 24 hours (about 2.5-3 L for a crossbred). ICAR-CIRB advises about half a litre within 30 minutes for buffalo calves. Colostrum after 24 hours gives little protection.",
+      "section": "Neonatal Care\n## Calves (cattle and buffalo)\n- The first hour after calving is the most critical. Do not wait for the placenta before feeding the calf.\n- Colostrum: about 2 litres within 2 hours, then 1-2 litres more within 12 hours (NDDB); alternatively 10% of body weight in 24 hours (about 2.5-3 L for a crossbred). ICAR-CIRB advises about half a litre within 30 minutes for buffalo calves. Colostrum after 24 hours gives little protection.\n- Navel: cut or tie cord about 2 inches (5 cm) from belly with a clean blade, dip fully in 7% or stronger tincture iodine, repeat after 12 hours and daily until dry.\n- Keep calves in a clean, dry, draught-free pen; diarrhoea and worms cause most deaths in the first 3 months.",
+      "word_count": 75
+    },
+    {
+      "chunk_id": "chunk_65",
+      "source": "03_management/neonatal_care.md",
+      "title": "Neonatal Care",
+      "animal_type": "cattle|goat|pig|poultry",
+      "content": "Neonatal Care\nCalves (cattle and buffalo)\n- Navel: cut or tie cord about 2 inches (5 cm) from belly with a clean blade, dip fully in 7% or stronger tincture iodine, repeat after 12 hours and daily until dry.\n- Keep calves in a clean, dry, draught-free pen; diarrhoea and worms cause most deaths in the first 3 months.",
+      "section": "Neonatal Care\n## Calves (cattle and buffalo)\n- The first hour after calving is the most critical. Do not wait for the placenta before feeding the calf.\n- Colostrum: about 2 litres within 2 hours, then 1-2 litres more within 12 hours (NDDB); alternatively 10% of body weight in 24 hours (about 2.5-3 L for a crossbred). ICAR-CIRB advises about half a litre within 30 minutes for buffalo calves. Colostrum after 24 hours gives little protection.\n- Navel: cut or tie cord about 2 inches (5 cm) from belly with a clean blade, dip fully in 7% or stronger tincture iodine, repeat after 12 hours and daily until dry.\n- Keep calves in a clean, dry, draught-free pen; diarrhoea and worms cause most deaths in the first 3 months.",
+      "word_count": 59
+    },
+    {
+      "chunk_id": "chunk_66",
+      "source": "03_management/neonatal_care.md",
+      "title": "Neonatal Care",
+      "animal_type": "cattle|goat|pig|poultry",
+      "content": "Neonatal Care\nKids and lambs\n- Wipe mucus, check breathing, dip navel in 7% iodine.\n- Colostrum at least 10% of body weight (10-15% in some sources), half within 4 hours, rest within 24 hours, every 2-3 hours on day 1, every 4-6 hours on days 2-3. Colostrum can be heat-treated at 133-139 F for one hour.",
+      "section": "Neonatal Care\n## Kids and lambs\n- Wipe mucus, check breathing, dip navel in 7% iodine.\n- Colostrum at least 10% of body weight (10-15% in some sources), half within 4 hours, rest within 24 hours, every 2-3 hours on day 1, every 4-6 hours on days 2-3. Colostrum can be heat-treated at 133-139 F for one hour.",
+      "word_count": 57
+    },
+    {
+      "chunk_id": "chunk_67",
+      "source": "03_management/neonatal_care.md",
+      "title": "Neonatal Care",
+      "animal_type": "cattle|goat|pig|poultry",
+      "content": "Neonatal Care\nPiglets\n- Nurse within 30 minutes; keep at 33-35 C; iron injection on day 2-3; castrate at 3-4 weeks.",
+      "section": "Neonatal Care\n## Piglets\n- Nurse within 30 minutes; keep at 33-35 C; iron injection on day 2-3; castrate at 3-4 weeks.",
+      "word_count": 21
+    },
+    {
+      "chunk_id": "chunk_68",
+      "source": "03_management/neonatal_care.md",
+      "title": "Neonatal Care",
+      "animal_type": "cattle|goat|pig|poultry",
+      "content": "Neonatal Care\nChicks\n- Brooder 35 C in week 1, reducing about 3 C a week; keep litter dry; clean water and feed immediately.",
+      "section": "Neonatal Care\n## Chicks\n- Brooder 35 C in week 1, reducing about 3 C a week; keep litter dry; clean water and feed immediately.",
+      "word_count": 24
+    },
+    {
+      "chunk_id": "chunk_69",
+      "source": "04_regulatory/fssai_milk_residue.md",
+      "title": "FSSAI Milk Residue Rules",
+      "animal_type": "cattle|goat",
+      "content": "FSSAI Milk Residue Rules\n- FSSAI sets milk standards under the Food Safety and Standards Act and tolerance limits for antibiotics and veterinary drugs under sub-regulation 2.3.2 of the Contaminants, Toxins and Residues Regulations, 2011. Milk businesses must comply.\n- Example: tetracycline in milk 100 ug/kg. Chloramphenicol and some other drugs are not permitted in meat, poultry and eggs (extraneous MRL 0.001 mg/kg, 0.0003 mg/kg for chloramphenicol).",
+      "section": "FSSAI Milk Residue Rules\n# FSSAI Milk Residue Rules\n- FSSAI sets milk standards under the Food Safety and Standards Act and tolerance limits for antibiotics and veterinary drugs under sub-regulation 2.3.2 of the Contaminants, Toxins and Residues Regulations, 2011. Milk businesses must comply.\n- Example: tetracycline in milk 100 ug/kg. Chloramphenicol and some other drugs are not permitted in meat, poultry and eggs (extraneous MRL 0.001 mg/kg, 0.0003 mg/kg for chloramphenicol).",
+      "word_count": 67
+    },
+    {
+      "chunk_id": "chunk_70",
+      "source": "04_regulatory/karnataka_biosecurity.md",
+      "title": "Karnataka Livestock Biosecurity Protocol",
+      "animal_type": "all",
+      "content": "Karnataka Livestock Biosecurity Protocol\n- Scheduled diseases: FMD, PPR, HS, avian influenza, ASF and CSF.\n- Owners and vets must report suspected cases within 6 hours to the Veterinary Officer, District Deputy Director or District Magistrate.\n- Deputy Director may set 1 km infected, 3 km surveillance and 10 km buffer zones; movement of livestock, products, dung and fodder out of the infected zone is prohibited; checkposts with disinfection footbaths.",
+      "section": "Karnataka Livestock Biosecurity Protocol\n# Karnataka Livestock Biosecurity Protocol\n- Scheduled diseases: FMD, PPR, HS, avian influenza, ASF and CSF.\n- Owners and vets must report suspected cases within 6 hours to the Veterinary Officer, District Deputy Director or District Magistrate.\n- Deputy Director may set 1 km infected, 3 km surveillance and 10 km buffer zones; movement of livestock, products, dung and fodder out of the infected zone is prohibited; checkposts with disinfection footbaths.\n- Farms need perimeter fencing, shed footbaths, visitor logs. Dead animals: deep burial (minimum 6 ft) with lime, or incineration; dumping in rivers, lakes or open fields is punishable.",
+      "word_count": 70
+    },
+    {
+      "chunk_id": "chunk_71",
+      "source": "04_regulatory/karnataka_biosecurity.md",
+      "title": "Karnataka Livestock Biosecurity Protocol",
+      "animal_type": "all",
+      "content": "Karnataka Livestock Biosecurity Protocol\n- Farms need perimeter fencing, shed footbaths, visitor logs. Dead animals: deep burial (minimum 6 ft) with lime, or incineration; dumping in rivers, lakes or open fields is punishable.",
+      "section": "Karnataka Livestock Biosecurity Protocol\n# Karnataka Livestock Biosecurity Protocol\n- Scheduled diseases: FMD, PPR, HS, avian influenza, ASF and CSF.\n- Owners and vets must report suspected cases within 6 hours to the Veterinary Officer, District Deputy Director or District Magistrate.\n- Deputy Director may set 1 km infected, 3 km surveillance and 10 km buffer zones; movement of livestock, products, dung and fodder out of the infected zone is prohibited; checkposts with disinfection footbaths.\n- Farms need perimeter fencing, shed footbaths, visitor logs. Dead animals: deep burial (minimum 6 ft) with lime, or incineration; dumping in rivers, lakes or open fields is punishable.",
+      "word_count": 33
+    },
+    {
+      "chunk_id": "chunk_72",
+      "source": "05_breeds/cattle_buffalo_breeds.md",
+      "title": "Cattle and Buffalo Breeds",
+      "animal_type": "cattle",
+      "content": "Cattle and Buffalo Breeds\n| Breed | Species | Home tract | Average milk per lactation | Notes |\n|---|---|---|---|---|\n| Gir | cow | Gujarat | 2,110 kg, fat 4.6% | Stress tolerant |\n| Sahiwal | cow | Punjab, Rajasthan | 2,325 kg (1,600-2,750) | Highest indigenous average (NDDB) |\n| Tharparkar | cow | Rajasthan, Kutch | 1,749 kg | Dual purpose |\n| Hallikar | cow | Karnataka | about 2-5 L/day | Draught |\n| Amrit Mahal | cow | Karnataka | about 2-3 L/day | Draught |\n| Murrah | buffalo | Haryana | 1,752 kg, fat 7.3% | Used to upgrade local buffaloes |",
+      "section": "Cattle and Buffalo Breeds\n# Cattle and Buffalo Breeds\n| Breed | Species | Home tract | Average milk per lactation | Notes |\n|---|---|---|---|---|\n| Gir | cow | Gujarat | 2,110 kg, fat 4.6% | Stress tolerant |\n| Sahiwal | cow | Punjab, Rajasthan | 2,325 kg (1,600-2,750) | Highest indigenous average (NDDB) |\n| Tharparkar | cow | Rajasthan, Kutch | 1,749 kg | Dual purpose |\n| Hallikar | cow | Karnataka | about 2-5 L/day | Draught |\n| Amrit Mahal | cow | Karnataka | about 2-3 L/day | Draught |\n| Murrah | buffalo | Haryana | 1,752 kg, fat 7.3% | Used to upgrade local buffaloes |\n| Jaffarabadi | buffalo | Gujarat | 2,239 kg, fat 7.7% | Among the heaviest |\n| Surti | buffalo | Gujarat | 1,667 kg, fat 7.0% | Suits small farmers |\n- Buffalo milk carries 6.8-7.7% fat against about 4.5-4.6% in cow breeds.",
+      "word_count": 111
+    },
+    {
+      "chunk_id": "chunk_73",
+      "source": "05_breeds/cattle_buffalo_breeds.md",
+      "title": "Cattle and Buffalo Breeds",
+      "animal_type": "cattle",
+      "content": "Cattle and Buffalo Breeds\n| Breed | Species | Home tract | Average milk per lactation | Notes |\n|---|---|---|---|---|\n| Jaffarabadi | buffalo | Gujarat | 2,239 kg, fat 7.7% | Among the heaviest |\n| Surti | buffalo | Gujarat | 1,667 kg, fat 7.0% | Suits small farmers |\n- Buffalo milk carries 6.8-7.7% fat against about 4.5-4.6% in cow breeds.",
+      "section": "Cattle and Buffalo Breeds\n# Cattle and Buffalo Breeds\n| Breed | Species | Home tract | Average milk per lactation | Notes |\n|---|---|---|---|---|\n| Gir | cow | Gujarat | 2,110 kg, fat 4.6% | Stress tolerant |\n| Sahiwal | cow | Punjab, Rajasthan | 2,325 kg (1,600-2,750) | Highest indigenous average (NDDB) |\n| Tharparkar | cow | Rajasthan, Kutch | 1,749 kg | Dual purpose |\n| Hallikar | cow | Karnataka | about 2-5 L/day | Draught |\n| Amrit Mahal | cow | Karnataka | about 2-3 L/day | Draught |\n| Murrah | buffalo | Haryana | 1,752 kg, fat 7.3% | Used to upgrade local buffaloes |\n| Jaffarabadi | buffalo | Gujarat | 2,239 kg, fat 7.7% | Among the heaviest |\n| Surti | buffalo | Gujarat | 1,667 kg, fat 7.0% | Suits small farmers |\n- Buffalo milk carries 6.8-7.7% fat against about 4.5-4.6% in cow breeds.",
+      "word_count": 64
+    },
+    {
+      "chunk_id": "chunk_74",
+      "source": "05_breeds/small_ruminant_pig_poultry_breeds.md",
+      "title": "Goat, Sheep, Pig and Poultry Breeds",
+      "animal_type": "goat|pig|poultry",
+      "content": "Goat, Sheep, Pig and Poultry Breeds\nGoats\n- Jamunapari (UP, MP): large dual-purpose; about 280 kg milk over 270 days. Beetal (Punjab): dual purpose. Black Bengal (east, north-east): small, prolific, about 53 kg milk per lactation. Osmanabadi (Maharashtra): meat, 0.5-1.5 L/day. Malabari (Kerala): meat with moderate milk.",
+      "section": "Goat, Sheep, Pig and Poultry Breeds\n## Goats\n- Jamunapari (UP, MP): large dual-purpose; about 280 kg milk over 270 days. Beetal (Punjab): dual purpose. Black Bengal (east, north-east): small, prolific, about 53 kg milk per lactation. Osmanabadi (Maharashtra): meat, 0.5-1.5 L/day. Malabari (Kerala): meat with moderate milk.",
+      "word_count": 47
+    },
+    {
+      "chunk_id": "chunk_75",
+      "source": "05_breeds/small_ruminant_pig_poultry_breeds.md",
+      "title": "Goat, Sheep, Pig and Poultry Breeds",
+      "animal_type": "goat|pig|poultry",
+      "content": "Goat, Sheep, Pig and Poultry Breeds\nSheep\n- Nellore (Andhra): tallest, largest contributor among indigenous breeds (19.17%). Deccani: mutton. Marwari: carpet wool 0.9-1.8 kg a year. Bellary (Bellary, Davangere, Haveri, Chitradurga): mutton and carpet wool; Kenguri and Bellary are larger than Hassan and Mandya sheep.",
+      "section": "Goat, Sheep, Pig and Poultry Breeds\n## Sheep\n- Nellore (Andhra): tallest, largest contributor among indigenous breeds (19.17%). Deccani: mutton. Marwari: carpet wool 0.9-1.8 kg a year. Bellary (Bellary, Davangere, Haveri, Chitradurga): mutton and carpet wool; Kenguri and Bellary are larger than Hassan and Mandya sheep.",
+      "word_count": 45
+    },
+    {
+      "chunk_id": "chunk_76",
+      "source": "05_breeds/small_ruminant_pig_poultry_breeds.md",
+      "title": "Goat, Sheep, Pig and Poultry Breeds",
+      "animal_type": "goat|pig|poultry",
+      "content": "Goat, Sheep, Pig and Poultry Breeds\nPigs\n- Large White Yorkshire is the most popular breed in India.",
+      "section": "Goat, Sheep, Pig and Poultry Breeds\n## Pigs\n- Large White Yorkshire is the most popular breed in India.",
+      "word_count": 18
+    },
+    {
+      "chunk_id": "chunk_77",
+      "source": "05_breeds/small_ruminant_pig_poultry_breeds.md",
+      "title": "Goat, Sheep, Pig and Poultry Breeds",
+      "animal_type": "goat|pig|poultry",
+      "content": "Goat, Sheep, Pig and Poultry Breeds\nPoultry\n- Commercial: Cobb 500, Ross 308 broilers; Hy-Line Brown layers. Backyard: Vanaraja (110-160 eggs a year), Gramapriya (160-225 eggs a year), Kaveri, Giriraja; Kadaknath and Aseel indigenous. Unselected desi hens lay 60-80 eggs a year.",
+      "section": "Goat, Sheep, Pig and Poultry Breeds\n## Poultry\n- Commercial: Cobb 500, Ross 308 broilers; Hy-Line Brown layers. Backyard: Vanaraja (110-160 eggs a year), Gramapriya (160-225 eggs a year), Kaveri, Giriraja; Kadaknath and Aseel indigenous. Unselected desi hens lay 60-80 eggs a year.",
+      "word_count": 42
+    },
+    {
+      "chunk_id": "chunk_78",
+      "source": "06_costs/feed_costs.md",
+      "title": "Feed Costs (India, December 2026)",
+      "animal_type": "all",
+      "content": "Feed Costs (India, December 2026)\nPrices moved sharply in 2026. Treat as a dated snapshot.\n- Soybean meal rose from about Rs 46 to nearly Rs 65 per kg; maize from about Rs 23 to over Rs 33 per kg. Maize sources conflict: mandi sites Rs 19-27 per kg, KMF about Rs 35.",
+      "section": "Feed Costs (India, December 2026)\n# Feed Costs (India, December 2026)\nPrices moved sharply in 2026. Treat as a dated snapshot.\n- Soybean meal rose from about Rs 46 to nearly Rs 65 per kg; maize from about Rs 23 to over Rs 33 per kg. Maize sources conflict: mandi sites Rs 19-27 per kg, KMF about Rs 35.",
+      "word_count": 53
+    },
+    {
+      "chunk_id": "chunk_79",
+      "source": "06_costs/feed_costs.md",
+      "title": "Feed Costs (India, December 2026)",
+      "animal_type": "all",
+      "content": "Feed Costs (India, December 2026)\nCattle and buffalo\n- Branded compound feed Rs 1,120-1,380 per 50 kg bag (Rs 22-28 per kg): Godrej Bypro Rs 1,380, Milk More Rs 1,200, Amul Nutri Rich Rs 1,180. Concentrate Rs 28-35 per kg; mineral mixture Rs 80-150 per kg.\n- KMF Nandini Gold Rs 1,198 and Nandini Bypass Rs 1,320 per 50 kg bag; KMF says it loses about Rs 250 per bag and has proposed a hike (not final). Karnataka farmer: bag Rs 1,250, minerals about Rs 40 per kg, grass Rs 4,000-5,000 a tonne.",
+      "section": "Feed Costs (India, December 2026)\n## Cattle and buffalo\n- Branded compound feed Rs 1,120-1,380 per 50 kg bag (Rs 22-28 per kg): Godrej Bypro Rs 1,380, Milk More Rs 1,200, Amul Nutri Rich Rs 1,180. Concentrate Rs 28-35 per kg; mineral mixture Rs 80-150 per kg.\n- KMF Nandini Gold Rs 1,198 and Nandini Bypass Rs 1,320 per 50 kg bag; KMF says it loses about Rs 250 per bag and has proposed a hike (not final). Karnataka farmer: bag Rs 1,250, minerals about Rs 40 per kg, grass Rs 4,000-5,000 a tonne.\n- Punjab: custom feed Rs 3,900 to Rs 5,300 a quintal (Aug to Dec). Paddy straw Rs 350 to Rs 1,300 a quintal; bhusa Rs 1,200-1,800 a quintal in flood-hit Uttar Pradesh; wheat straw listed Rs 5.5-10 per kg.\n- Example: about Rs 670 a day to feed a cow in Chhattisgarh (12-15 kg green fodder plus 5 kg concentrate per feeding).",
+      "word_count": 93
+    },
+    {
+      "chunk_id": "chunk_80",
+      "source": "06_costs/feed_costs.md",
+      "title": "Feed Costs (India, December 2026)",
+      "animal_type": "all",
+      "content": "Feed Costs (India, December 2026)\nCattle and buffalo\n- Punjab: custom feed Rs 3,900 to Rs 5,300 a quintal (Aug to Dec). Paddy straw Rs 350 to Rs 1,300 a quintal; bhusa Rs 1,200-1,800 a quintal in flood-hit Uttar Pradesh; wheat straw listed Rs 5.5-10 per kg.\n- Example: about Rs 670 a day to feed a cow in Chhattisgarh (12-15 kg green fodder plus 5 kg concentrate per feeding).",
+      "section": "Feed Costs (India, December 2026)\n## Cattle and buffalo\n- Branded compound feed Rs 1,120-1,380 per 50 kg bag (Rs 22-28 per kg): Godrej Bypro Rs 1,380, Milk More Rs 1,200, Amul Nutri Rich Rs 1,180. Concentrate Rs 28-35 per kg; mineral mixture Rs 80-150 per kg.\n- KMF Nandini Gold Rs 1,198 and Nandini Bypass Rs 1,320 per 50 kg bag; KMF says it loses about Rs 250 per bag and has proposed a hike (not final). Karnataka farmer: bag Rs 1,250, minerals about Rs 40 per kg, grass Rs 4,000-5,000 a tonne.\n- Punjab: custom feed Rs 3,900 to Rs 5,300 a quintal (Aug to Dec). Paddy straw Rs 350 to Rs 1,300 a quintal; bhusa Rs 1,200-1,800 a quintal in flood-hit Uttar Pradesh; wheat straw listed Rs 5.5-10 per kg.\n- Example: about Rs 670 a day to feed a cow in Chhattisgarh (12-15 kg green fodder plus 5 kg concentrate per feeding).",
+      "word_count": 70
+    },
+    {
+      "chunk_id": "chunk_81",
+      "source": "06_costs/feed_costs.md",
+      "title": "Feed Costs (India, December 2026)",
+      "animal_type": "all",
+      "content": "Feed Costs (India, December 2026)\nPoultry\n- Broiler feed Rs 55-56 per kg (from Rs 40-42); layer feed Rs 38-40 (from Rs 24-26). Feed is 65-70% of egg cost. Broiler production cost about Rs 110 per kg live weight against farmgate Rs 90-102.",
+      "section": "Feed Costs (India, December 2026)\n## Poultry\n- Broiler feed Rs 55-56 per kg (from Rs 40-42); layer feed Rs 38-40 (from Rs 24-26). Feed is 65-70% of egg cost. Broiler production cost about Rs 110 per kg live weight against farmgate Rs 90-102.",
+      "word_count": 43
+    },
+    {
+      "chunk_id": "chunk_82",
+      "source": "06_costs/feed_costs.md",
+      "title": "Feed Costs (India, December 2026)",
+      "animal_type": "all",
+      "content": "Feed Costs (India, December 2026)\nGoats and sheep\n- Branded pellet Rs 35-45 per kg; homemade mix about Rs 24 per kg; minerals Rs 40-150 per kg.",
+      "section": "Feed Costs (India, December 2026)\n## Goats and sheep\n- Branded pellet Rs 35-45 per kg; homemade mix about Rs 24 per kg; minerals Rs 40-150 per kg.",
+      "word_count": 27
+    },
+    {
+      "chunk_id": "chunk_83",
+      "source": "06_costs/feed_costs.md",
+      "title": "Feed Costs (India, December 2026)",
+      "animal_type": "all",
+      "content": "Feed Costs (India, December 2026)\nNot found\n- Verified 2026 pig feed price; state-wise silage, azolla or green fodder prices.",
+      "section": "Feed Costs (India, December 2026)\n## Not found\n- Verified 2026 pig feed price; state-wise silage, azolla or green fodder prices.",
+      "word_count": 20
+    },
+    {
+      "chunk_id": "chunk_84",
+      "source": "06_costs/karnataka_market_prices.md",
+      "title": "Karnataka Market Prices (December 2026)",
+      "animal_type": "all",
+      "content": "Karnataka Market Prices (December 2026)\n- Maize, Bengaluru APMC: modal about Rs 3,500 per quintal on 10 Dec (Rs 2,900 on 4 Dec); state average about Rs 3,100 (range 2,800-4,800). A year earlier maize was Rs 1,700-1,800.\n- Groundnut (with shell), Mysuru: modal about Rs 8,062 on 25 Nov; soyabean about Rs 7,160 state average. Groundnut and cottonseed cake prices were not found.\n- KMF Nandini farmer base price raised from Rs 35 to Rs 42 per litre (3.5% fat, 8.5% SNF) from 1 Nov 2026, plus Rs 5 per litre state incentive. Another report calls it Rs 8 total (Rs 7 producers, Rs 1 unions).",
+      "section": "Karnataka Market Prices (December 2026)\n# Karnataka Market Prices (December 2026)\n- Maize, Bengaluru APMC: modal about Rs 3,500 per quintal on 10 Dec (Rs 2,900 on 4 Dec); state average about Rs 3,100 (range 2,800-4,800). A year earlier maize was Rs 1,700-1,800.\n- Groundnut (with shell), Mysuru: modal about Rs 8,062 on 25 Nov; soyabean about Rs 7,160 state average. Groundnut and cottonseed cake prices were not found.\n- KMF Nandini farmer base price raised from Rs 35 to Rs 42 per litre (3.5% fat, 8.5% SNF) from 1 Nov 2026, plus Rs 5 per litre state incentive. Another report calls it Rs 8 total (Rs 7 producers, Rs 1 unions).\n- Live broiler ex-farm (KPFBA, 9 Dec): Bangalore Rs 112, Mysore and Hassan Rs 110, Shimoga Rs 113, Davangere, Hubli, Belgaum Rs 105 per kg. All-India average Rs 110.\n- Eggs: NECC Bengaluru Rs 6.20 per egg (Rs 186 per tray of 30); retail about Rs 7; country egg about Rs 16. Retail chicken Rs 260 per kg, country chicken Rs 480.\n- Goat, sheep, pig prices for Karnataka were not found.",
+      "word_count": 106
+    },
+    {
+      "chunk_id": "chunk_85",
+      "source": "06_costs/karnataka_market_prices.md",
+      "title": "Karnataka Market Prices (December 2026)",
+      "animal_type": "all",
+      "content": "Karnataka Market Prices (December 2026)\n- Live broiler ex-farm (KPFBA, 9 Dec): Bangalore Rs 112, Mysore and Hassan Rs 110, Shimoga Rs 113, Davangere, Hubli, Belgaum Rs 105 per kg. All-India average Rs 110.\n- Eggs: NECC Bengaluru Rs 6.20 per egg (Rs 186 per tray of 30); retail about Rs 7; country egg about Rs 16. Retail chicken Rs 260 per kg, country chicken Rs 480.\n- Goat, sheep, pig prices for Karnataka were not found.",
+      "section": "Karnataka Market Prices (December 2026)\n# Karnataka Market Prices (December 2026)\n- Maize, Bengaluru APMC: modal about Rs 3,500 per quintal on 10 Dec (Rs 2,900 on 4 Dec); state average about Rs 3,100 (range 2,800-4,800). A year earlier maize was Rs 1,700-1,800.\n- Groundnut (with shell), Mysuru: modal about Rs 8,062 on 25 Nov; soyabean about Rs 7,160 state average. Groundnut and cottonseed cake prices were not found.\n- KMF Nandini farmer base price raised from Rs 35 to Rs 42 per litre (3.5% fat, 8.5% SNF) from 1 Nov 2026, plus Rs 5 per litre state incentive. Another report calls it Rs 8 total (Rs 7 producers, Rs 1 unions).\n- Live broiler ex-farm (KPFBA, 9 Dec): Bangalore Rs 112, Mysore and Hassan Rs 110, Shimoga Rs 113, Davangere, Hubli, Belgaum Rs 105 per kg. All-India average Rs 110.\n- Eggs: NECC Bengaluru Rs 6.20 per egg (Rs 186 per tray of 30); retail about Rs 7; country egg about Rs 16. Retail chicken Rs 260 per kg, country chicken Rs 480.\n- Goat, sheep, pig prices for Karnataka were not found.",
+      "word_count": 77
+    },
+    {
+      "chunk_id": "chunk_86",
+      "source": "06_costs/vet_treatment_costs.md",
+      "title": "Veterinary Treatment Costs",
+      "animal_type": "all",
+      "content": "Veterinary Treatment Costs\nMany figures come from older studies; treat them as indicative.",
+      "section": "Veterinary Treatment Costs\n# Veterinary Treatment Costs\nMany figures come from older studies; treat them as indicative.",
+      "word_count": 13
+    },
+    {
+      "chunk_id": "chunk_87",
+      "source": "06_costs/vet_treatment_costs.md",
+      "title": "Veterinary Treatment Costs",
+      "animal_type": "all",
+      "content": "Veterinary Treatment Costs\nFees\n- Vet home visit in Bengaluru or Delhi NCR: about Rs 500-800 basic (pet-focused providers); Rs 1,500 or more with tests or a procedure. Clinic Rs 200-500; government hospitals charge a registration fee of Rs 30-100.\n- LSD models assume Rs 75-150 per vet visit; an FMD costing study used para-vet charges of Rs 700 for 7 days (cattle) and Rs 350 (sheep, goat, pig).",
+      "section": "Veterinary Treatment Costs\n## Fees\n- Vet home visit in Bengaluru or Delhi NCR: about Rs 500-800 basic (pet-focused providers); Rs 1,500 or more with tests or a procedure. Clinic Rs 200-500; government hospitals charge a registration fee of Rs 30-100.\n- LSD models assume Rs 75-150 per vet visit; an FMD costing study used para-vet charges of Rs 700 for 7 days (cattle) and Rs 350 (sheep, goat, pig).",
+      "word_count": 69
+    },
+    {
+      "chunk_id": "chunk_88",
+      "source": "06_costs/vet_treatment_costs.md",
+      "title": "Veterinary Treatment Costs",
+      "animal_type": "all",
+      "content": "Veterinary Treatment Costs\nCost per case\n| Disease | Species | Treatment cost | Notes |\n|---|---|---|---|\n| FMD | cattle, buffalo | Rs 1,270 (2013); Rs 1,236 (highland outbreak) | Total loss Rs 12,532 cattle, Rs 21,682 buffalo (2013); Rs 10,150 in the outbreak study, mostly lost milk |\n| FMD | sheep, goat, pig | Rs 485 sheep and goat; Rs 520 pig | Total loss Rs 2,023 sheep, Rs 3,046 goat, Rs 2,830 pig |\n| LSD | crossbred cattle | Rs 810 mean (423-1,353) | Indigenous Rs 727 (431-1,080); USD 8.4-60 median in 7 states |",
+      "section": "Veterinary Treatment Costs\n## Cost per case\n| Disease | Species | Treatment cost | Notes |\n|---|---|---|---|\n| FMD | cattle, buffalo | Rs 1,270 (2013); Rs 1,236 (highland outbreak) | Total loss Rs 12,532 cattle, Rs 21,682 buffalo (2013); Rs 10,150 in the outbreak study, mostly lost milk |\n| FMD | sheep, goat, pig | Rs 485 sheep and goat; Rs 520 pig | Total loss Rs 2,023 sheep, Rs 3,046 goat, Rs 2,830 pig |\n| LSD | crossbred cattle | Rs 810 mean (423-1,353) | Indigenous Rs 727 (431-1,080); USD 8.4-60 median in 7 states |\n| Mastitis | cow | about Rs 219 per case over 6 days (2002) | Milk loss Rs 297 a day at Rs 30 per litre (2018) |\n| Milk fever | cow, buffalo | retail calcium gel Rs 75, injections Rs 85-110, larger products Rs 835-1,000 | IV calcium must be given by a vet; add visit fee |\n- CSF vaccine under Rs 2 to Rs 30 per dose depending on type. FMD and brucellosis vaccination is free under NADCP.\n- Not found: dystocia or caesarean cost in private practice, bloat, PPR, enterotoxaemia, ASF, poultry flock treatment.",
+      "word_count": 100
+    },
+    {
+      "chunk_id": "chunk_89",
+      "source": "06_costs/vet_treatment_costs.md",
+      "title": "Veterinary Treatment Costs",
+      "animal_type": "all",
+      "content": "Veterinary Treatment Costs\nCost per case\n| Disease | Species | Treatment cost | Notes |\n|---|---|---|---|\n| Mastitis | cow | about Rs 219 per case over 6 days (2002) | Milk loss Rs 297 a day at Rs 30 per litre (2018) |\n| Milk fever | cow, buffalo | retail calcium gel Rs 75, injections Rs 85-110, larger products Rs 835-1,000 | IV calcium must be given by a vet; add visit fee |\n- CSF vaccine under Rs 2 to Rs 30 per dose depending on type. FMD and brucellosis vaccination is free under NADCP.",
+      "section": "Veterinary Treatment Costs\n## Cost per case\n| Disease | Species | Treatment cost | Notes |\n|---|---|---|---|\n| FMD | cattle, buffalo | Rs 1,270 (2013); Rs 1,236 (highland outbreak) | Total loss Rs 12,532 cattle, Rs 21,682 buffalo (2013); Rs 10,150 in the outbreak study, mostly lost milk |\n| FMD | sheep, goat, pig | Rs 485 sheep and goat; Rs 520 pig | Total loss Rs 2,023 sheep, Rs 3,046 goat, Rs 2,830 pig |\n| LSD | crossbred cattle | Rs 810 mean (423-1,353) | Indigenous Rs 727 (431-1,080); USD 8.4-60 median in 7 states |\n| Mastitis | cow | about Rs 219 per case over 6 days (2002) | Milk loss Rs 297 a day at Rs 30 per litre (2018) |\n| Milk fever | cow, buffalo | retail calcium gel Rs 75, injections Rs 85-110, larger products Rs 835-1,000 | IV calcium must be given by a vet; add visit fee |\n- CSF vaccine under Rs 2 to Rs 30 per dose depending on type. FMD and brucellosis vaccination is free under NADCP.\n- Not found: dystocia or caesarean cost in private practice, bloat, PPR, enterotoxaemia, ASF, poultry flock treatment.",
+      "word_count": 99
+    },
+    {
+      "chunk_id": "chunk_90",
+      "source": "06_costs/vet_treatment_costs.md",
+      "title": "Veterinary Treatment Costs",
+      "animal_type": "all",
+      "content": "Veterinary Treatment Costs\nCost per case\n| Disease | Species | Treatment cost | Notes |\n|---|---|---|---|\n- Not found: dystocia or caesarean cost in private practice, bloat, PPR, enterotoxaemia, ASF, poultry flock treatment.",
+      "section": "Veterinary Treatment Costs\n## Cost per case\n| Disease | Species | Treatment cost | Notes |\n|---|---|---|---|\n| FMD | cattle, buffalo | Rs 1,270 (2013); Rs 1,236 (highland outbreak) | Total loss Rs 12,532 cattle, Rs 21,682 buffalo (2013); Rs 10,150 in the outbreak study, mostly lost milk |\n| FMD | sheep, goat, pig | Rs 485 sheep and goat; Rs 520 pig | Total loss Rs 2,023 sheep, Rs 3,046 goat, Rs 2,830 pig |\n| LSD | crossbred cattle | Rs 810 mean (423-1,353) | Indigenous Rs 727 (431-1,080); USD 8.4-60 median in 7 states |\n| Mastitis | cow | about Rs 219 per case over 6 days (2002) | Milk loss Rs 297 a day at Rs 30 per litre (2018) |\n| Milk fever | cow, buffalo | retail calcium gel Rs 75, injections Rs 85-110, larger products Rs 835-1,000 | IV calcium must be given by a vet; add visit fee |\n- CSF vaccine under Rs 2 to Rs 30 per dose depending on type. FMD and brucellosis vaccination is free under NADCP.\n- Not found: dystocia or caesarean cost in private practice, bloat, PPR, enterotoxaemia, ASF, poultry flock treatment.",
+      "word_count": 34
+    },
+    {
+      "chunk_id": "chunk_91",
+      "source": "07_services_schemes/karnataka_vet_services.md",
+      "title": "Karnataka Veterinary Services",
+      "animal_type": "all",
+      "content": "Karnataka Veterinary Services\n- Toll-free 1962: call centre answers 24x7; 275 mobile veterinary units treat animals at the farmer's door free of cost but run only 9 am to 5 pm.",
+      "section": "Karnataka Veterinary Services\n# Karnataka Veterinary Services\n- Toll-free 1962: call centre answers 24x7; 275 mobile veterinary units treat animals at the farmer's door free of cost but run only 9 am to 5 pm.\n- IAH&VB Hebbal is the Southern Regional Disease Diagnostic Laboratory (since 1999) serving Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Lakshadweep. Phone 080-23515882; open Mon-Fri 9:30-5, Sat 9:30-1. Regional labs (Bidar, Belgaum, Bellary, Davangere, Gulburga, Mangalore, Mysore, Shimoga, Sirsi, Sira, Bagalkot, Kolar) offer haematology, biochemistry, toxicology, antibiotic sensitivity, faecal tests, PCR.\n- Veterinary College Hebbal (2021 fees): large animal clinic Rs 10 a week; surgery on cattle, sheep, goats and large-animal caesarean free; faecal test Rs 20; ultrasound Rs 300; rabies DFA Rs 300 per sample; mastitis milk culture and brucellosis screening offered.",
+      "word_count": 31
+    },
+    {
+      "chunk_id": "chunk_92",
+      "source": "07_services_schemes/karnataka_vet_services.md",
+      "title": "Karnataka Veterinary Services",
+      "animal_type": "all",
+      "content": "Karnataka Veterinary Services\n- IAH&VB Hebbal is the Southern Regional Disease Diagnostic Laboratory (since 1999) serving Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Lakshadweep. Phone 080-23515882; open Mon-Fri 9:30-5, Sat 9:30-1. Regional labs (Bidar, Belgaum, Bellary, Davangere, Gulburga, Mangalore, Mysore, Shimoga, Sirsi, Sira, Bagalkot, Kolar) offer haematology, biochemistry, toxicology, antibiotic sensitivity, faecal tests, PCR.",
+      "section": "Karnataka Veterinary Services\n# Karnataka Veterinary Services\n- Toll-free 1962: call centre answers 24x7; 275 mobile veterinary units treat animals at the farmer's door free of cost but run only 9 am to 5 pm.\n- IAH&VB Hebbal is the Southern Regional Disease Diagnostic Laboratory (since 1999) serving Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Lakshadweep. Phone 080-23515882; open Mon-Fri 9:30-5, Sat 9:30-1. Regional labs (Bidar, Belgaum, Bellary, Davangere, Gulburga, Mangalore, Mysore, Shimoga, Sirsi, Sira, Bagalkot, Kolar) offer haematology, biochemistry, toxicology, antibiotic sensitivity, faecal tests, PCR.\n- Veterinary College Hebbal (2021 fees): large animal clinic Rs 10 a week; surgery on cattle, sheep, goats and large-animal caesarean free; faecal test Rs 20; ultrasound Rs 300; rabies DFA Rs 300 per sample; mastitis milk culture and brucellosis screening offered.",
+      "word_count": 55
+    },
+    {
+      "chunk_id": "chunk_93",
+      "source": "07_services_schemes/karnataka_vet_services.md",
+      "title": "Karnataka Veterinary Services",
+      "animal_type": "all",
+      "content": "Karnataka Veterinary Services\n- Veterinary College Hebbal (2021 fees): large animal clinic Rs 10 a week; surgery on cattle, sheep, goats and large-animal caesarean free; faecal test Rs 20; ultrasound Rs 300; rabies DFA Rs 300 per sample; mastitis milk culture and brucellosis screening offered.",
+      "section": "Karnataka Veterinary Services\n# Karnataka Veterinary Services\n- Toll-free 1962: call centre answers 24x7; 275 mobile veterinary units treat animals at the farmer's door free of cost but run only 9 am to 5 pm.\n- IAH&VB Hebbal is the Southern Regional Disease Diagnostic Laboratory (since 1999) serving Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Lakshadweep. Phone 080-23515882; open Mon-Fri 9:30-5, Sat 9:30-1. Regional labs (Bidar, Belgaum, Bellary, Davangere, Gulburga, Mangalore, Mysore, Shimoga, Sirsi, Sira, Bagalkot, Kolar) offer haematology, biochemistry, toxicology, antibiotic sensitivity, faecal tests, PCR.\n- Veterinary College Hebbal (2021 fees): large animal clinic Rs 10 a week; surgery on cattle, sheep, goats and large-animal caesarean free; faecal test Rs 20; ultrasound Rs 300; rabies DFA Rs 300 per sample; mastitis milk culture and brucellosis screening offered.",
+      "word_count": 45
+    },
+    {
+      "chunk_id": "chunk_94",
+      "source": "07_services_schemes/livestock_schemes_2026.md",
+      "title": "Livestock Schemes and Subsidies",
+      "animal_type": "all",
+      "content": "Livestock Schemes and Subsidies\nCentral\n- National Livestock Mission (NLM-EDP): 50% capital subsidy up to Rs 50 lakh for sheep, goat, poultry, pig and fodder units (caps Rs 50 lakh goat and sheep, Rs 30 lakh piggery, Rs 25 lakh rural poultry in one source). New applications were reported not open as of November 2026.\n- AHIDF: no subsidy; 3% interest subvention and credit guarantee for large infrastructure.\n- Livestock insurance subsidy figures conflict: 50% general, up to 70% SC/ST/BPL, up to 90% North-East, a flat 15% farmer share, or 85% on the DAHD portal. Unresolved.",
+      "section": "Livestock Schemes and Subsidies\n## Central\n- National Livestock Mission (NLM-EDP): 50% capital subsidy up to Rs 50 lakh for sheep, goat, poultry, pig and fodder units (caps Rs 50 lakh goat and sheep, Rs 30 lakh piggery, Rs 25 lakh rural poultry in one source). New applications were reported not open as of November 2026.\n- AHIDF: no subsidy; 3% interest subvention and credit guarantee for large infrastructure.\n- Livestock insurance subsidy figures conflict: 50% general, up to 70% SC/ST/BPL, up to 90% North-East, a flat 15% farmer share, or 85% on the DAHD portal. Unresolved.",
+      "word_count": 96
+    },
+    {
+      "chunk_id": "chunk_95",
+      "source": "07_services_schemes/livestock_schemes_2026.md",
+      "title": "Livestock Schemes and Subsidies",
+      "animal_type": "all",
+      "content": "Livestock Schemes and Subsidies\nKarnataka\n- Pashu Bhagya: back-ended subsidy on bank loans up to Rs 1.20 lakh, 50% for SC/ST and 25% for others, plus Rs 50,000 short-term loans at 0%. Units: dairy (2 animals), sheep (20+), goat (10+), pig (2+), poultry (1,000 broilers or 500 layers).\n- Sheep/goat 20+1 unit costing Rs 1.75 lakh: 25% subsidy with NCDC loan; Rs 7,500 per death. The 2026-27 budget announced 25% subsidy for 10,000 beneficiaries; order awaited.\n- Most scheme pages are aggregators; verify on dahd.gov.in and ahvs.karnataka.gov.in.",
+      "section": "Livestock Schemes and Subsidies\n## Karnataka\n- Pashu Bhagya: back-ended subsidy on bank loans up to Rs 1.20 lakh, 50% for SC/ST and 25% for others, plus Rs 50,000 short-term loans at 0%. Units: dairy (2 animals), sheep (20+), goat (10+), pig (2+), poultry (1,000 broilers or 500 layers).\n- Sheep/goat 20+1 unit costing Rs 1.75 lakh: 25% subsidy with NCDC loan; Rs 7,500 per death. The 2026-27 budget announced 25% subsidy for 10,000 beneficiaries; order awaited.\n- Most scheme pages are aggregators; verify on dahd.gov.in and ahvs.karnataka.gov.in.",
+      "word_count": 87
     }
   ],
   "backend": "chromadb",
-  "chunk_count": 6
+  "chunk_count": 95
 }

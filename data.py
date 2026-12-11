@@ -2,7 +2,9 @@
 from models import db, District, User, FarmerProfile, VetProfile, DistrictHeadProfile, StateHeadProfile, Incident, Message, VaccinationRecord, get_ist
 from werkzeug.security import generate_password_hash
 from datetime import datetime, timedelta
+import os
 import random
+import secrets
 
 # Real Karnataka districts with approximate data from 2024-2025 livestock census
 KARNATAKA_DISTRICTS = [
@@ -272,6 +274,30 @@ VACCINES = {
     "goat": ["PPR Vaccine", "ET Vaccine", "FMD Vaccine"]
 }
 
+def apply_admin_passwords():
+    """
+    Set the seeded admin accounts' passwords from the environment.
+    Runs on every start, so a database seeded with older passwords is locked down too.
+    An account whose variable is unset gets a random password and cannot be logged into.
+    """
+    state_names = ["karnataka_state"]
+    district_names = [f"district_{d['name'].lower().replace(' ', '_')}" for d in KARNATAKA_DISTRICTS[:5]]
+
+    for variable, role, usernames in (
+        ("STATE_ADMIN_PASSWORD", "state_head", state_names),
+        ("DISTRICT_ADMIN_PASSWORD", "district_head", district_names),
+    ):
+        password = os.environ.get(variable, "")
+        if password and len(password) < 12:
+            raise RuntimeError(f"{variable} must be at least 12 characters.")
+        if not password:
+            print(f"[INFO] {variable} is not set: {role} demo accounts are locked.")
+
+        for user in User.query.filter(User.role == role, User.username.in_(usernames)).all():
+            user.set_password(password or secrets.token_urlsafe(32))
+
+    db.session.commit()
+
 def seed_database():
     """Seed the database with initial Karnataka data"""
     # Create districts
@@ -297,7 +323,7 @@ def seed_database():
     # Create demo users for each role
     # State Head
     state_user = User(username="karnataka_state", email="state@ahvs.kar.gov.in", role="state_head", phone="080-12345678", language="en")
-    state_user.set_password("state123")
+    state_user.set_password(secrets.token_urlsafe(32))
     db.session.add(state_user)
     db.session.flush()
 
@@ -310,7 +336,7 @@ def seed_database():
         if i >= 5:  # Only create 5 district heads for demo
             break
         duser = User(username=f"district_{dname.lower().replace(' ', '_')}", email=f"dh{dname.lower().replace(' ', '')}@ahvs.kar.gov.in", role="district_head", phone=f"0827-{100000+i}", language="en")
-        duser.set_password("district123")
+        duser.set_password(secrets.token_urlsafe(32))
         db.session.add(duser)
         db.session.flush()
 

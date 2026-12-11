@@ -34,14 +34,30 @@ cd biosecurity_karnataka
 # 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. (Optional) Enable AI-powered suggestions
+# 3. (Required) Create a private session key in .env (run once)
+python -c "import secrets; open('.env','a').write('\nSECRET_KEY=' + secrets.token_hex(32) + '\n')"
+
+# 4. (Optional) Enable AI-powered suggestions
 export GEMMA_API_KEY="your_gemma_api_key_here"
 
-# 4. Launch — database auto-creates and seeds with Karnataka data
+# 5. Launch — database auto-creates and seeds with Karnataka data
 python app.py
 ```
 
 Then visit **`http://localhost:5000`** 🎉
+
+On a hosted deployment (such as Vercel), set `SECRET_KEY` in the host's environment variables. The app will not start without it.
+
+Public sign-up is limited to farmers and veterinarians. District and state head accounts are not self-service.
+
+Admin accounts have no default password. To use them, set these in `.env` or the host's environment (at least 12 characters each), then restart:
+
+| Variable | Accounts |
+|----------|----------|
+| `STATE_ADMIN_PASSWORD` | `karnataka_state` |
+| `DISTRICT_ADMIN_PASSWORD` | the seeded district heads, such as `district_bengaluru_urban` |
+
+An account whose variable is unset stays locked.
 
 ## 🔑 Try It Now — Demo Accounts
 
@@ -49,8 +65,6 @@ Then visit **`http://localhost:5000`** 🎉
 |------|----------|----------|
 | Farmer | `farmer_bengaluru_urban_1` | `farmer123` |
 | Vet | `vet_bengaluru_urban_1` | `vet123` |
-| District Head | `district_bengaluru_urban` | `district123` |
-| State Head | `karnataka_state` | `state123` |
 
 ## 📖 Usage
 

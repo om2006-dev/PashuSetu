@@ -38,8 +38,6 @@
                                     <option value="">Select Role</option>
                                     <option value="farmer">Farmer</option>
                                     <option value="vet">Veterinarian</option>
-                                    <option value="district_head">District Head</option>
-                                    <option value="state_head">State Head</option>
                                 </select>
                             </div>
                             <div class="col-md-6 mb-3">
@@ -154,34 +152,6 @@
                             </div>
                         </div>
 
-                        <div id="districtHeadFields" class="role-fields" style="display:none;">
-                            <hr>
-                            <h5>District Details</h5>
-                            <div class="row">
-                                <div class="col-md-6 mb-3">
-                                    <label class="form-label">District *</label>
-                                    <select name="district_id" class="form-select">
-                                        {% for d in districts %}
-                                        <option value="{{ d.id }}">{{ d.name }}</option>
-                                        {% endfor %}
-                                    </select>
-                                </div>
-                                <div class="col-md-6 mb-3">
-                                    <label class="form-label">Office Phone</label>
-                                    <input type="text" name="phone_office" class="form-control">
-                                </div>
-                            </div>
-                        </div>
-
-                        <div id="stateHeadFields" class="role-fields" style="display:none;">
-                            <hr>
-                            <h5>State Details</h5>
-                            <div class="mb-3">
-                                <label class="form-label">Office Phone</label>
-                                <input type="text" name="phone_office" class="form-control">
-                            </div>
-                        </div>
-
                         <button type="submit" class="btn btn-success w-100 mt-3">Create Account</button>
                     </form>
                     <p class="text-center mt-3">Already have an account? <a href="{{ url_for('auth.login') }}">Login</a></p>
@@ -197,8 +167,6 @@ function toggleFields() {
     document.querySelectorAll('.role-fields').forEach(el => el.style.display = 'none');
     if (role === 'farmer') document.getElementById('farmerFields').style.display = 'block';
     if (role === 'vet') document.getElementById('vetFields').style.display = 'block';
-    if (role === 'district_head') document.getElementById('districtHeadFields').style.display = 'block';
-    if (role === 'state_head') document.getElementById('stateHeadFields').style.display = 'block';
 }
 
 function getLocation() {

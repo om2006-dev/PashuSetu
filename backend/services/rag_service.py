@@ -11,7 +11,7 @@ class RAGService:
     """
     def __init__(self, knowledge_base_dir="backend/knowledge_base"):
         self.loader = DocumentLoader(knowledge_base_dir)
-        self.chunker = TextChunker(chunk_size=400, chunk_overlap=80)
+        self.chunker = TextChunker()
         self.vector_store = VectorStore("backend/vector_store/vector_db.json")
         self.reranker = RAGReranker(self.vector_store)
         self.pipeline = AgenticRAGPipeline(self.reranker)

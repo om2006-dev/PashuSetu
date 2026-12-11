@@ -1,4 +1,5 @@
 import os
+import re
 import glob
 
 class DocumentLoader:
@@ -7,6 +8,15 @@ class DocumentLoader:
     """
     def __init__(self, knowledge_base_dir="backend/knowledge_base"):
         self.knowledge_base_dir = knowledge_base_dir
+
+    @staticmethod
+    def _split_front_matter(content):
+        """Separate the leading "--- key: value ---" block from the document body."""
+        match = re.match(r"\ufeff?---\s*\n(.*?)\n---\s*\n", content, re.DOTALL)
+        if not match:
+            return {}, content
+        pairs = (line.split(":", 1) for line in match.group(1).splitlines() if ":" in line)
+        return {k.strip(): v.strip() for k, v in pairs}, content[match.end():]
 
     def load_documents(self):
         docs = []
@@ -18,8 +28,11 @@ class DocumentLoader:
         files = glob.glob(pattern, recursive=True)
 
         for file_path in files:
+            # 00_meta holds notes about the knowledge base, not advice for farmers
+            if "00_meta" in os.path.relpath(file_path, self.knowledge_base_dir).split(os.sep):
+                continue
             ext = os.path.splitext(file_path)[1].lower()
-            rel_path = os.path.relpath(file_path, self.knowledge_base_dir)
+            rel_path = os.path.relpath(file_path, self.knowledge_base_dir).replace(os.sep, "/")
             doc_title = os.path.basename(file_path).replace("_", " ").replace("-", " ").title()
 
             content = ""
@@ -51,8 +64,14 @@ class DocumentLoader:
                 except Exception as e:
                     print(f"Error reading DOCX {file_path}: {e}")
 
+            metadata, content = self._split_front_matter(content)
+            heading = re.search(r"^# (.+)$", content, re.MULTILINE)
+            if heading:
+                doc_title = heading.group(1).strip()
+
             if content.strip():
                 docs.append({
+                    "animal_type": metadata.get("animal_type", "all"),
                     "source": rel_path,
                     "title": doc_title,
                     "content": content.strip(),

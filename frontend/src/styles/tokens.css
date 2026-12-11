@@ -1,0 +1,232 @@
+/* The only file with raw colour, type, spacing and radius values (CLAUDE.md section 4). */
+:root {
+  /* Tweakable multipliers */
+  --font-size-root: 16px;
+  --density: 1;
+  --radius-scale: 1;
+
+  /* Surfaces and text */
+  --color-canvas: #f5f7f5;
+  --color-surface: #ffffff;
+  --color-surface-sunk: #eef2ee;
+  --color-border: #e3e8e3;
+  --color-border-strong: #7c857f;
+  --color-ink: #14201a;
+  --color-ink-2: #47554d;
+  --color-ink-inverse: #ffffff;
+
+  /* Action: forest is the primary button, leaf the accent */
+  --color-forest: #15803d;
+  --color-leaf: #16a34a;
+  --color-leaf-tint: color-mix(in srgb, var(--color-leaf) 11%, var(--color-surface));
+  --color-focus: #b45309;
+
+  /* Status */
+  --color-green: #16a34a;
+  --color-green-bg: #e6f6ec;
+  --color-green-ink: #14612f;
+  --color-yellow: #d97706;
+  --color-yellow-bg: #fdf0d5;
+  --color-yellow-ink: #7a4a00;
+  --color-red: #c0261f;
+  --color-red-bg: #fde7e4;
+  --color-red-ink: #99190f;
+  --color-eartag: #f6c945;
+  --color-eartag-ink: #2b2100;
+
+  --color-glass: rgb(255 255 255 / 0.78);
+  --color-glass-border: rgb(255 255 255 / 0.55);
+  --color-glass-solid: #f3f5f1;
+  --color-tooltip: #14201a;
+  --blur-glass: 14px;
+  --blur-backdrop: 32px;
+
+  /* Type */
+  --font-bricolage: 'Bricolage Grotesque', 'Noto Sans Kannada', sans-serif;
+  --font-hanken: 'Hanken Grotesk', 'Noto Sans Kannada', sans-serif;
+  --font-baloo: 'Baloo Tamma 2', 'Noto Sans Kannada', sans-serif;
+  --font-nunito: 'Nunito Sans', 'Noto Sans Kannada', sans-serif;
+  --font-barlow: 'Barlow Condensed', 'Noto Sans Kannada', sans-serif;
+  --font-fira: 'Fira Sans', 'Noto Sans Kannada', sans-serif;
+  --font-newsreader: 'Newsreader', 'Noto Sans Kannada', serif;
+  --font-source: 'Source Sans 3', 'Noto Sans Kannada', sans-serif;
+  --font-atkinson: 'Atkinson Hyperlegible', 'Noto Sans Kannada', sans-serif;
+  --font-jetbrains: 'JetBrains Mono', 'Noto Sans Kannada', monospace;
+  --font-sans: var(--font-hanken);
+  --font-display: var(--font-bricolage);
+  --font-mono: var(--font-jetbrains);
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.375rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.25rem;
+  --text-3xl: 3rem;
+  --text-giant: clamp(3.5rem, 8vw, 6rem);
+  --leading-tight: 1.1;
+  --leading-body: 1.5;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-bold: 700;
+  --weight-semibold: 600;
+  --weight-heavy: 800;
+  --leading-lede: 1.35;
+  --tracking-label: 0.08em;
+  --tracking-display: -0.02em;
+
+  /* Space and shape */
+  --space-1: calc(0.25rem * var(--density));
+  --space-2: calc(0.5rem * var(--density));
+  --space-3: calc(0.75rem * var(--density));
+  --space-4: calc(1rem * var(--density));
+  --space-5: calc(1.25rem * var(--density));
+  --space-6: calc(1.75rem * var(--density));
+  --space-7: calc(2.5rem * var(--density));
+  --space-8: calc(4rem * var(--density));
+  --radius-sm: calc(8px * var(--radius-scale));
+  --radius-md: calc(14px * var(--radius-scale));
+  --radius-lg: calc(22px * var(--radius-scale));
+  --radius-pill: calc(999px * var(--radius-scale));
+  --radius-round: 50%;
+
+  --shadow-card: 0 1px 2px rgb(20 32 26 / 0.05), 0 4px 16px rgb(20 32 26 / 0.04);
+  --shadow-raised: 0 10px 30px rgb(20 32 26 / 0.14);
+  --border-width: 1px;
+  --rule-heavy: 3px;
+  --focus-width: 2px;
+  --tap-min: 44px;
+  --duration-fast: 130ms;
+  --duration-pulse: 1.8s;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* Layout sizes */
+  --size-switcher: 3.75rem;
+  --size-spark-w: 3.75rem;
+  --size-spark-h: 1.5rem;
+  --size-herd-card: 19rem;
+  --size-scene-stacked: 20rem;
+  --size-dock-tile: 9rem;
+  --size-measure: 40rem;
+  --size-table-narrow: 32rem;
+  --size-standing: 5.5rem;
+  --size-field-min: 6rem;
+  --tap-farmer: 3.5rem;
+  --leading-kn: 1.7;
+  --space-bar-gap: 2px;
+  --size-sidebar: 15.5rem;
+  --size-page: 96rem;
+  --size-card-login: 25rem;
+  --size-card-login-min: 20rem;
+  --size-allclear: 24rem;
+  --size-chart: 15rem;
+  --size-gauge: 18rem;
+  --size-scene: 11rem;
+  --size-table-min: 44rem;
+  --size-phone: 27rem;
+  --size-detail: 28rem;
+  --size-banner: 15rem;
+  --size-photo-w: 7.5rem;
+  --size-photo-h: 6.25rem;
+  --size-hero-photo: 18rem;
+  --size-circle: 3.75rem;
+  --size-panel: 21rem;
+  --size-pin: 2rem;
+  --size-pin-stem: 1.75rem;
+  --size-tweaks: 300px;
+  --size-swatch-input-w: 40px;
+  --size-swatch-input-h: 28px;
+  --size-tweaks-control: 36px;
+  --ratio-allclear: 1039 / 805.5;
+}
+
+/* v2 Field: the field-card layout in white frosted glass, over a faded pasture photo */
+:root[data-variant='v2'], :root[data-variant='field'] {
+  --color-canvas: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-sunk: rgb(31 92 56 / 0.06);
+  --color-border: rgb(31 92 56 / 0.14);
+  --color-ink: #17241b;
+  --color-ink-2: #45544a;
+  --color-forest: #1f5c38;
+  --color-leaf: #4f8f34;
+  --color-glass: color-mix(in srgb, var(--color-surface) 70%, transparent);
+  --color-glass-border: rgb(31 92 56 / 0.14);
+  --color-glass-solid: var(--color-surface);
+  --color-glass-sheet: color-mix(in srgb, var(--color-surface) 93%, transparent);
+  --color-tile-cream: rgb(240 196 96 / 0.2);
+  --color-tile-sky: rgb(96 150 230 / 0.13);
+  --color-tile-mint: rgb(74 163 92 / 0.14);
+  /* Soft green wash, so the frosted cards still read as glass without a photo */
+  --wash: radial-gradient(60rem 40rem at 12% 8%, rgb(74 163 92 / 0.16), transparent 70%), radial-gradient(50rem 36rem at 92% 92%, rgb(168 204 69 / 0.16), transparent 70%);
+  --shadow-card: 0 4px 18px rgb(23 36 27 / 0.07);
+  --shadow-raised: 0 10px 30px rgb(23 36 27 / 0.1);
+  --font-sans: var(--font-nunito);
+  --font-display: var(--font-baloo);
+  --radius-sm: calc(12px * var(--radius-scale));
+  --radius-md: calc(20px * var(--radius-scale));
+  --radius-lg: calc(30px * var(--radius-scale));
+}
+
+/* v3 Aerial: dark olive glass over satellite terrain */
+:root[data-variant='v3'] {
+  --color-canvas: #1b2410;
+  --color-surface: #26321a;
+  --color-surface-sunk: #31401f;
+  --color-border: rgb(236 244 214 / 0.2);
+  --color-border-strong: #9aa886;
+  --color-ink: #f4f8e9;
+  --color-ink-2: #cbd7b4;
+  --color-ink-inverse: #16200a;
+  --color-forest: #a8cc45;
+  --color-leaf: #bfe05c;
+  --color-glass: rgb(34 46 20 / 0.68);
+  --color-glass-border: rgb(236 244 214 / 0.22);
+  --color-glass-solid: #26321a;
+  --color-focus: #ffd166;
+  --color-green: #8fd05a;
+  --color-green-bg: rgb(143 208 90 / 0.2);
+  --color-green-ink: #cdf2a8;
+  --color-yellow: #f0a929;
+  --color-yellow-bg: rgb(240 169 41 / 0.22);
+  --color-yellow-ink: #ffd98a;
+  --color-red: #e5484d;
+  --color-red-bg: rgb(229 72 77 / 0.26);
+  --color-red-ink: #ffc2bf;
+  --color-zone: #ffffff;
+  --map-filter: saturate(0.85) brightness(0.9) contrast(1.05);
+  --font-sans: var(--font-fira);
+  --font-display: var(--font-barlow);
+  --radius-sm: calc(12px * var(--radius-scale));
+  --radius-md: calc(20px * var(--radius-scale));
+  --radius-lg: calc(28px * var(--radius-scale));
+}
+
+/* v4 Ledger: archival paper, ink hairlines, no shadows */
+:root[data-variant='v4'] {
+  --color-canvas: #f8f6f0;
+  --color-surface: #f8f6f0;
+  --color-surface-sunk: #efebe0;
+  --color-border: #1c241e;
+  --color-border-strong: #1c241e;
+  --color-ink: #1c241e;
+  --color-ink-2: #4a524b;
+  --color-forest: #1c241e;
+  --color-leaf: #a8431f;
+  --color-ink-inverse: #f8f6f0;
+  --color-green-ink: #28553a;
+  --color-yellow-ink: #8a5300;
+  --color-red: #a31d1d;
+  --color-red-ink: #a31d1d;
+  --color-green-bg: transparent;
+  --color-yellow-bg: transparent;
+  --color-red-bg: transparent;
+  --font-sans: var(--font-source);
+  --font-display: var(--font-newsreader);
+  --radius-sm: calc((var(--radius-scale) - 1) * 8px);
+  --radius-md: calc((var(--radius-scale) - 1) * 14px);
+  --radius-lg: calc((var(--radius-scale) - 1) * 22px);
+  --radius-pill: calc((var(--radius-scale) - 1) * 999px);
+  --shadow-card: none;
+  --shadow-raised: none;
+}

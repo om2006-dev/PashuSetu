@@ -1,0 +1,36 @@
+file,animal_type,doc_type,topic,source,date,region
+01_animals/cattle_buffalo.md,cattle,animal_guide,"cattle and buffalo vaccination, feeding, breeding, housing",NDDB; NADCP; pashumandi; agrijob; DairyKnowledge,2026-11,India
+01_animals/sheep_goat.md,goat,animal_guide,"sheep and goat vaccination, housing, feeding, kidding",ICAR-IVRI; ICAR-CIRG; CSWRI; Vikaspedia,2026-10,India
+01_animals/pig.md,pig,animal_guide,"pig vaccination, breeding, farrowing",celkau; TNAU; DAHD pig brochure; WOAH; Deccan Herald,2026-08,India
+01_animals/poultry.md,poultry,animal_guide,"poultry vaccination, housing, feed, brooding",poultria; petvethealthcare; TNAU; ICAR-NIANP; DAHD,2026-10,India
+02_diseases/fmd.md,cattle|goat|pig,disease_profile,FMD,Karnataka AHD SOP 2025; NADCP,2025,Karnataka
+02_diseases/ppr.md,goat,disease_profile,PPR,Karnataka PPR manual 2025,2025,Karnataka
+02_diseases/african_swine_fever.md,pig,disease_profile,ASF,Karnataka ASF SOP 2025,2025,Karnataka
+02_diseases/avian_influenza.md,poultry,disease_profile,HPAI,Karnataka AI guidelines 2025; DAHD,2025-2026,India
+02_diseases/lumpy_skin_disease.md,cattle,disease_profile,LSD,petvethealthcare; MAKAMS,2026-10,India
+02_diseases/brucellosis.md,cattle,disease_profile,brucellosis,petvethealthcare; Merck Vet Manual; PMC,2026-12,India
+02_diseases/mastitis.md,cattle|goat,disease_profile,mastitis,TNAU; Cargill; ICAR journal,2026,India
+02_diseases/haemorrhagic_septicaemia.md,cattle,disease_profile,HS,MSD Vet Manual; MAKAMS,2026-10,India
+02_diseases/black_quarter.md,cattle,disease_profile,BQ,slide deck (weak source),2015,India
+02_diseases/sheep_goat_pox.md,goat,disease_profile,sheep pox|goat pox,NADRES; MSD Vet Manual,2026-02,India
+02_diseases/enterotoxaemia.md,goat,disease_profile,enterotoxaemia,Merck Vet Manual; UGA,2026,India
+02_diseases/classical_swine_fever.md,pig,disease_profile,CSF,ICAR ADMaC lab,2026,India
+02_diseases/newcastle_ranikhet.md,poultry,disease_profile,Newcastle,Frontiers; vetvaishnavi; TNAU,2026-12,India
+02_diseases/bloat.md,cattle|goat,disease_profile,bloat,vetvaishnavi; animall; vetsetlifecare,2026-10,India
+02_diseases/poisoning_and_toxins.md,cattle|goat|poultry,disease_profile,poisoning|aflatoxin|pesticide,Intas; veterinarypaper; ICRISAT; thepoultrysite,2026,India
+02_diseases/snakebite.md,cattle|goat,disease_profile,snakebite,pashudhanpraharee; BVI; Bivatec,2026,India
+02_diseases/reproductive_disorders.md,cattle|goat|pig,disease_profile,dystocia|retained placenta|repeat breeding|anoestrus|MMA,MSD Vet Manual; PMC; MAKAMS; AHDB,2026-12,India
+02_diseases/metabolic_disorders.md,cattle,disease_profile,milk fever|ketosis|acidosis,vetvaishnavi; cattlefeed; Neotest; veterinarypaper,2026,India
+03_management/neonatal_care.md,cattle|goat|pig|poultry,management,"calf, kid, lamb, piglet and chick care",NDDB; DairyKnowledge; Iowa State; TNAU; vetvaishnavi,2026-10,India
+03_management/deworming.md,cattle|goat|pig,management,deworming schedules,pashudhanpraharee; vetsetlifecare; DAHD; TNAU; MAKAMS,2026-10,India
+03_management/clean_milk_and_residues.md,cattle|goat,management,"hygienic milking, withdrawal periods, antibiotic residues",NDDB; National Dairy Code; TNAU; FSSAI; PIB,2026-12,India
+03_management/fodder_and_silage.md,cattle|goat,management,"fodder crops, silage, azolla",ICAR; DairyKnowledge; TNAU; kisanpe; pashudhanpraharee,2026-10,India
+04_regulatory/karnataka_biosecurity.md,all,regulation,"Karnataka scheduled diseases, reporting, zones, disposal",Karnataka AHVS notification 2025,2025,Karnataka
+04_regulatory/fssai_milk_residue.md,cattle|goat,regulation,FSSAI residue limits,PIB; FSSAI,2026-12,India
+05_breeds/cattle_buffalo_breeds.md,cattle,reference,breeds,NDDB via farmer.in; Go-LX,2026-10,India
+05_breeds/small_ruminant_pig_poultry_breeds.md,goat|pig|poultry,reference,"goat, sheep, pig, poultry breeds",DAHD; CSWRI; pashushikshan; ICAR-DPR,2026-10,India
+06_costs/vet_treatment_costs.md,all,cost_reference,vet fees and treatment cost per case,ICAR IJAnS 2013; Nature Sci Rep 2025; ScienceDirect 2025; Aidavo; IndiaMART,2026-12,India
+06_costs/feed_costs.md,all,cost_reference,feed prices December 2026,Indian Express; The Hindu; Zeebiz; brindafoods; IndexBox; kisanpreneur,2026-12,India
+06_costs/karnataka_market_prices.md,all,cost_reference,"Karnataka mandi, milk, broiler and egg prices",Agmarknet-based mandi sites; KPFBA; NECC; MilkMate,2026-12,Karnataka
+07_services_schemes/karnataka_vet_services.md,all,service_reference,"1962 helpline, diagnostic labs, hospital fees",AHVS Karnataka; KVAFSU; Ampersand,2026-12,Karnataka
+07_services_schemes/livestock_schemes_2026.md,all,scheme,central and Karnataka schemes,DAHD; AHVS Karnataka; schemesinindia; businesssubsidy,2026-12,India
