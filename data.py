@@ -298,6 +298,15 @@ def apply_admin_passwords():
 
     db.session.commit()
 
+def demo_logins_enabled():
+    """Demo accounts keep their published passwords only off Vercel, or when ENABLE_DEMO_LOGIN=1."""
+    return not os.environ.get('VERCEL') or os.environ.get('ENABLE_DEMO_LOGIN') == '1'
+
+
+def _demo_password(published):
+    return published if demo_logins_enabled() else secrets.token_urlsafe(32)
+
+
 def seed_database():
     """Seed the database with initial Karnataka data"""
     # Create districts
@@ -357,7 +366,7 @@ def seed_database():
                 phone=f"987654{dist.id}{j}01",
                 language="en"
             )
-            vuser.set_password("vet123")
+            vuser.set_password(_demo_password("vet123"))
             db.session.add(vuser)
             db.session.flush()
 
@@ -386,7 +395,7 @@ def seed_database():
                 phone=f"987650{dist.id}{k}01",
                 language=random.choice(["en", "kn"])
             )
-            fuser.set_password("farmer123")
+            fuser.set_password(_demo_password("farmer123"))
             db.session.add(fuser)
             db.session.flush()
 

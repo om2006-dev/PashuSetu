@@ -22,14 +22,17 @@ class NotificationService:
 
         data = notification.to_dict()
 
-        # Real-time Socket.IO emission
-        if recipient_id:
-            socketio.emit('notification', data, room=f"user_{recipient_id}")
-        if recipient_role:
-            socketio.emit('notification', data, room=f"role_{recipient_role}")
-            
-        # Broadcast event
-        socketio.emit('notification_broadcast', data)
+        # Real-time Socket.IO emission. Skipped when Socket.IO is not running (Vercel),
+        # and never allowed to fail the request: the notification is already saved.
+        if getattr(socketio, 'server', None) is not None:
+            try:
+                if recipient_id:
+                    socketio.emit('notification', data, room=f"user_{recipient_id}")
+                if recipient_role:
+                    socketio.emit('notification', data, room=f"role_{recipient_role}")
+                socketio.emit('notification_broadcast', data)
+            except Exception:
+                pass
         return notification
 
     @staticmethod

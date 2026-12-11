@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ title }} - PashuSetu{% endblock %}
+{% block content %}
+<div class="auth-wrap">
+    <div class="card">
+        <div class="card-body p-4 p-md-5 text-center">
+            <div class="page-kicker mb-2">Error {{ code }}</div>
+            <h1 class="auth-title mb-3">{{ title }}</h1>
+            <p class="text-muted mb-4">{{ message }}</p>
+            <div class="d-flex flex-wrap justify-content-center gap-2">
+                <a class="btn btn-primary" href="{{ url_for('auth.index') }}">Go to home</a>
+                <a class="btn btn-outline-primary" href="javascript:history.back()">Go back</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

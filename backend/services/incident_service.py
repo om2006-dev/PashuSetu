@@ -113,8 +113,8 @@ class IncidentService:
         edited_fields = edited_fields or {}
         if edited_fields.get("title"):
             incident.title = edited_fields["title"]
-        if edited_fields.get("severity"):
-            incident.severity = edited_fields["severity"]
+        if str(edited_fields.get("severity", "")).lower() in ("low", "medium", "high", "critical"):
+            incident.severity = str(edited_fields["severity"]).lower()
         if edited_fields.get("symptoms"):
             incident.symptoms = edited_fields["symptoms"]
 

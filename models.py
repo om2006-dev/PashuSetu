@@ -246,3 +246,11 @@ class VoiceCallEvent(db.Model):
     interaction_id = db.Column(db.String(160), primary_key=True)
     incident_id = db.Column(db.Integer, db.ForeignKey('incidents.id'), nullable=False)
     created_at = db.Column(db.DateTime, default=get_ist, nullable=False)
+
+
+class RequestLease(db.Model):
+    """Short-lived shared leases for limiting concurrent requests across workers."""
+    __tablename__ = 'request_leases'
+    lease_id = db.Column(db.String(64), primary_key=True)
+    identity = db.Column(db.String(320), nullable=False, index=True)
+    expires_at = db.Column(db.DateTime, nullable=False, index=True)

@@ -294,6 +294,7 @@
 document.addEventListener('DOMContentLoaded', function() {
     // Load district data for map and charts
     const districts = {{ district_data|tojson }};
+    const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 
     // Initialize Map with a small delay to ensure container is rendered
     setTimeout(() => {
@@ -308,7 +309,6 @@ document.addEventListener('DOMContentLoaded', function() {
         // Add district markers
         districts.forEach(d => {
             if (!d.lat || !d.lng) return;
-            const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
             const color = css(d.risk === 'red' ? '--color-risk-red' : d.risk === 'yellow' ? '--color-risk-yellow' : '--color-risk-green');
             const marker = L.circleMarker([d.lat, d.lng], {
                 radius: 12 + (d.active * 1.5), 
@@ -346,12 +346,12 @@ document.addEventListener('DOMContentLoaded', function() {
                     {
                         label: 'Total Cases',
                         data: districts.map(d => d.cases),
-                            backgroundColor: css('--color-risk-red')
+                        backgroundColor: css('--color-risk-red')
                     },
                     {
                         label: 'Active Cases',
                         data: districts.map(d => d.active),
-                            backgroundColor: css('--color-risk-yellow')
+                        backgroundColor: css('--color-risk-yellow')
                     }
                 ]
             },
@@ -367,7 +367,6 @@ document.addEventListener('DOMContentLoaded', function() {
     if (bioCtx) {
         const totalSecure = districts.reduce((sum, d) => sum + d.secure, 0);
         const totalInsecure = districts.reduce((sum, d) => sum + d.insecure, 0);
-        const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
         Chart.defaults.color = css('--color-ink');
         new Chart(bioCtx.getContext('2d'), {
             type: 'pie',

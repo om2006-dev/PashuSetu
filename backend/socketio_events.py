@@ -1,7 +1,7 @@
 from flask_socketio import SocketIO, emit, join_room, leave_room
 from flask import request
 
-socketio = SocketIO(cors_allowed_origins="*", async_mode="threading")
+socketio = SocketIO(async_mode="threading")  # same-origin only: no wildcard CORS
 
 def init_socketio(app):
     socketio.init_app(app)

@@ -333,6 +333,91 @@ Rules:
 
         return "[Source: Offline Fallback System]\n\n" + "\n".join(base_solution)
 
+    SEVERITY_LEVELS = ('low', 'medium', 'high', 'critical')
+
+    # Signs that must never be rated below the given level, whatever the model says.
+    # English plus common Kannada/Hindi words, since reports can be typed or dictated in those.
+    _CRITICAL_WORDS = ('sudden death', 'sudden deaths', 'found dead', 'died', 'dead', 'death', 'mortality',
+                       'collapse', 'bleeding from', 'ಸತ್ತ', 'ಸಾವು', 'ಮರಣ', 'मर गई', 'मर गया', 'मौत')
+    _HIGH_WORDS = ('blister', 'lesion', 'ulcer', 'drooling', 'cannot stand', "can't stand", 'not eating',
+                   'bloody', 'blood', 'abortion', 'swollen', 'difficulty breathing', 'respiratory',
+                   'nasal discharge', 'convulsion', 'paralysis', 'ಗುಳ್ಳೆ', 'ರಕ್ತ', 'ಜೊಲ್ಲು')
+
+    def _rule_based_severity(self, animal_type, symptoms, description, affected_count):
+        text = f"{symptoms or ''} {description or ''}".lower()
+        level, why = 'low', ''   # no trigger found: no floor
+        if any(w in text for w in self._CRITICAL_WORDS):
+            level, why = 'critical', 'Report mentions death or collapse.'
+        elif any(w in text for w in self._HIGH_WORDS):
+            level, why = 'high', 'Report mentions serious clinical signs.'
+        if affected_count >= 5 and self.SEVERITY_LEVELS.index(level) < 2:
+            level, why = 'high', f'{affected_count} animals affected.'
+        return level, why
+
+    def classify_severity(self, animal_type, symptoms, description, affected_count=1,
+                          title='', photo_urgency=''):
+        """
+        Rate a farmer's livestock report as low / medium / high / critical.
+        Returns {"severity", "reason", "source"}; source is "ai" or "rules".
+        The AI rating is raised (never lowered) to a rule-based floor so deaths,
+        serious clinical signs and large outbreaks are not under-rated.
+        """
+        try:
+            affected_count = max(1, int(affected_count))
+        except (TypeError, ValueError):
+            affected_count = 1
+
+        floor, floor_reason = self._rule_based_severity(animal_type, symptoms, description, affected_count)
+        # If the AI is unavailable, use the rule result, but never below medium.
+        if floor == 'low':
+            severity, reason = 'medium', 'AI model unavailable; default level until a vet reviews.'
+        else:
+            severity, reason = floor, floor_reason
+        source = 'rules'
+
+        if self.gemma_key and not self.gemma_key.startswith('nvapi-'):
+            prompt = f'''You triage livestock health reports in Karnataka, India for veterinary officers.
+Rate the urgency of this report as exactly one of: low, medium, high, critical.
+- low: minor, isolated, eating and moving normally, no spread risk.
+- medium: a sick animal needing a vet visit within days, no sign of spread.
+- high: signs of a possibly notifiable or fast-spreading disease (blisters or lesions, drooling, high fever, breathing trouble, abortions, several animals sick), or a severely ill animal.
+- critical: deaths, sudden deaths, animals down or collapsing, bleeding, or a rapidly spreading outbreak. A vet is needed immediately.
+Judge only from what is written. Do not diagnose a disease. When unsure between two levels, choose the higher.
+Return ONLY JSON: {{"severity": "low|medium|high|critical", "reason": "one short plain sentence"}}
+
+Animal: {animal_type}
+Number affected: {affected_count}
+Title: {str(title)[:200]}
+Symptoms: {str(symptoms)[:1000]}
+Description: {str(description)[:2000]}
+Photo urgency note (may be empty): {str(photo_urgency)[:100]}'''
+            for model_name in ('gemini-3.5-flash', 'gemini-2.5-flash'):
+                try:
+                    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={self.gemma_key}"
+                    res = requests.post(
+                        url,
+                        json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.1}},
+                        timeout=15,
+                    )
+                    if res.status_code != 200:
+                        continue
+                    parts = res.json().get('candidates', [{}])[0].get('content', {}).get('parts', [])
+                    raw = ''.join(p.get('text', '') for p in parts if not p.get('thought')).strip()
+                    if raw.startswith('```'):
+                        raw = raw.split('```', 2)[1].removeprefix('json').strip()
+                    parsed = json.loads(raw)
+                    level = str(parsed.get('severity', '')).strip().lower()
+                    if level in self.SEVERITY_LEVELS:
+                        severity, source = level, 'ai'
+                        reason = str(parsed.get('reason', '')).strip()[:300] or 'Assessed by AI.'
+                        break
+                except Exception as ex:
+                    print(f"AIService severity classification error ({model_name}): {type(ex).__name__}")
+
+        if floor != 'low' and self.SEVERITY_LEVELS.index(floor) > self.SEVERITY_LEVELS.index(severity):
+            severity, reason = floor, f"{floor_reason} (raised from AI rating)"
+        return {"severity": severity, "reason": reason, "source": source}
+
     def extract_livestock_incident_from_text(self, transcript):
         """Extract only caller-stated incident details from a Sarvam transcript."""
         if not transcript or not str(transcript).strip() or not self.gemma_key or self.gemma_key.startswith('nvapi-'):

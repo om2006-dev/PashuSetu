@@ -5,6 +5,8 @@ from backend.services.incident_service import IncidentService
 from backend.services.dashboard_service import DashboardService
 from backend.services.voice_service import VoiceService
 from backend.rag.animal_filter import normalize_animal
+from backend.permissions import vet_can_act_on
+from models import db, Incident
 import base64
 import os
 import tempfile
@@ -146,9 +148,18 @@ def vet_verify_endpoint():
     if not incident_id or not action:
         return jsonify({'error': 'Missing incident_id or action'}), 400
 
-    vet_profile = current_user.vet_profile
-    if not vet_profile:
-        return jsonify({'error': 'Vet profile not found'}), 400
+    try:
+        incident_id = int(incident_id)
+    except (TypeError, ValueError):
+        return jsonify({'error': 'Invalid incident_id'}), 400
+    target = db.session.get(Incident, incident_id)
+    if not target:
+        return jsonify({'error': 'Incident not found'}), 404
+    vet_profile, perm_error = vet_can_act_on(target)
+    if perm_error:
+        return jsonify({'error': perm_error}), 403
+    if not isinstance(edited_fields, dict):
+        edited_fields = {}
 
     incident, err = IncidentService.vet_verify_incident(
         incident_id=int(incident_id),
@@ -206,20 +217,29 @@ def vet_incidents_endpoint():
     return jsonify({'success': True, 'incidents': results})
 
 
+def _district_scope(requested_id=None):
+    """District ids the signed-in user may read: a district head their own, the state head any."""
+    if current_user.role == 'district_head' and current_user.district_profile:
+        return current_user.district_profile.district_id
+    if current_user.role == 'state_head':
+        return requested_id if requested_id else 1
+    return None
+
+
 @api_bp.route('/district/dashboard', methods=['GET'])
 @login_required
 def district_dashboard_endpoint():
     """
     GET /district/dashboard
-    Returns outbreak events, risk levels, and GIS map markers for District Head.
+    Outbreak events, risk levels and map markers. District heads see their own district;
+    the state head may pass ?district_id=. Other roles are refused.
     """
-    district_id = request.args.get('district_id')
-    if not district_id and current_user.role == 'district_head':
-        district_id = current_user.district_profile.district_id
-    elif not district_id:
-        district_id = 1
+    requested = request.args.get('district_id', type=int)
+    district_id = _district_scope(requested)
+    if district_id is None:
+        return jsonify({'error': 'Unauthorized'}), 403
 
-    data = DashboardService.get_district_dashboard(int(district_id))
+    data = DashboardService.get_district_dashboard(district_id)
     if not data:
         return jsonify({'error': 'District not found'}), 404
 
@@ -231,8 +251,10 @@ def district_dashboard_endpoint():
 def state_dashboard_endpoint():
     """
     GET /state/dashboard
-    Returns aggregated heatmap points, disease trends, and verification stats for State Head.
+    Aggregated heatmap points, disease trends and verification stats. State head only.
     """
+    if current_user.role != 'state_head':
+        return jsonify({'error': 'Unauthorized'}), 403
     data = DashboardService.get_state_dashboard()
     return jsonify({'success': True, 'data': data})
 
@@ -242,7 +264,8 @@ def state_dashboard_endpoint():
 def voice_stt_endpoint():
     """
     POST /api/voice/stt
-    Transcribes audio using OpenAI Whisper AI API.
+    Transcribes audio with Gnani Vachana STT (auto language detection),
+    falling back to OpenAI Whisper if Gnani is unavailable.
     """
     if 'audio' not in request.files:
         return jsonify({'error': 'No audio file provided', 'success': False}), 400
@@ -254,11 +277,17 @@ def voice_stt_endpoint():
         audio_file.save(tmp.name)
         tmp_path = tmp.name
 
-    res = VoiceService.transcribe_audio_whisper(tmp_path, language=lang)
-    if os.path.exists(tmp_path):
-        os.remove(tmp_path)
+    try:
+        res = VoiceService.transcribe_audio_gnani(tmp_path)
+        if not res.get('success'):
+            fallback = VoiceService.transcribe_audio_whisper(tmp_path, language=lang)
+            if fallback.get('success'):
+                res = fallback
+    finally:
+        if os.path.exists(tmp_path):
+            os.remove(tmp_path)
 
-    return jsonify(res)
+    return jsonify(res), (200 if res.get('success') else 502)
 
 
 @api_bp.route('/voice/tts', methods=['POST'])
@@ -298,28 +327,35 @@ def translate_endpoint():
 @api_bp.route('/district/<int:district_id>/stats')
 @login_required
 def district_stats_api(district_id):
+    """Real per-month incident counts for the last 6 months (no generated data)."""
     from models import District, FarmerProfile, Incident, get_ist
-    from datetime import timedelta
-    import random
 
-    district = District.query.get(district_id)
+    allowed = _district_scope(district_id)
+    if allowed is None or (current_user.role == 'district_head' and allowed != district_id):
+        return jsonify({'error': 'Unauthorized'}), 403
+
+    district = db.session.get(District, district_id)
     if not district:
         return jsonify({'error': 'District not found'}), 404
 
-    # Monthly incident trend (mock data for last 6 months)
-    months = []
-    for i in range(5, -1, -1):
-        month_date = get_ist() - timedelta(days=30*i)
-        months.append(month_date.strftime('%b'))
+    now = get_ist()
+    buckets = []
+    year, month = now.year, now.month
+    for _ in range(6):
+        buckets.append((year, month))
+        month -= 1
+        if month == 0:
+            month, year = 12, year - 1
+    buckets.reverse()
+    counts = {key: 0 for key in buckets}
+    for (created,) in db.session.query(Incident.created_at).filter(Incident.district_id == district_id):
+        if created and (created.year, created.month) in counts:
+            counts[(created.year, created.month)] += 1
 
-    # Mock trend data based on district risk
-    base_cases = 5 if district.risk_level == 'green' else (10 if district.risk_level == 'yellow' else 18)
-    incident_trend = [base_cases + random.randint(-3, 5) for _ in range(6)]
-    incident_trend = [max(0, x) for x in incident_trend]
-
+    month_names = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
     return jsonify({
-        'months': months,
-        'incidents': incident_trend,
+        'months': [month_names[m - 1] for _, m in buckets],
+        'incidents': [counts[key] for key in buckets],
         'vaccination_coverage': district.vaccination_coverage,
         'total_farms': FarmerProfile.query.filter_by(district_id=district_id).count(),
         'active_cases': Incident.query.filter(

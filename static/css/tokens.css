@@ -1,13 +1,13 @@
 /* Design tokens. The only file that may hold raw colours, font names, sizes, spacing and radii. */
 :root {
     /* Colour: surfaces (light, whitish) */
-    --color-bg-deep: #f3eee5;
-    --color-bg-mid: #ece7dc;
-    --color-bg-soft: #e1e8d3;
+    --color-bg-deep: #f4eee5;
+    --color-bg-mid: #ebe4d6;
+    --color-bg-soft: #e8f1d2;
     --color-paper: #ffffff;
-    --color-ink: #20211d;
-    --color-ink-muted: #62635b;
-    --color-ink-dark: #20211d;
+    --color-ink: #141414;
+    --color-ink-muted: #55564e;
+    --color-ink-dark: #141414;
     --color-on-photo: #ffffff;
     --color-on-status: #ffffff;
 
@@ -17,16 +17,16 @@
     --color-glass-fill-solid: #ffffff;
     --color-glass-border: #dcd9ce;
     --color-glass-border-soft: #e8e5dc;
-    --color-glass-hover: #e9eddc;
-    --color-scrim: #f3eee5;
-    --color-hero-scrim: rgba(243, 238, 229, 0.92);
+    --color-glass-hover: #ece7da;
+    --color-scrim: #f4eee5;
+    --color-hero-scrim: rgba(244, 238, 229, 0.92);
     --color-shadow: rgba(35, 37, 27, 0.08);
 
     /* Colour: brand */
-    --color-primary: #d9e5b6;
-    --color-primary-strong: #c6d69a;
-    --color-primary-ink: #283619;
-    --color-link: #4c651f;
+    --color-primary: #94e130;
+    --color-primary-strong: #82cc22;
+    --color-primary-ink: #141414;
+    --color-link: #3f6900;
     --color-accent: #a45b28;
     --color-accent-ink: #ffffff;
 
@@ -110,20 +110,46 @@
     --motion-base: 260ms;
 
     /* Vetra-inspired public and workspace surfaces */
-    --color-forest: #29371f;
-    --color-forest-soft: #3f5030;
-    --color-olive: #667b35;
-    --color-cream: #f3eee5;
+    --color-forest: #141414;
+    --color-forest-soft: #34352f;
+    --color-olive: #3f6900;
+    --color-cream: #f4eee5;
     --color-card: #ffffff;
+    --color-lime: #94e130;
+    --color-lime-soft: #e8f1d2;
+    --color-lime-deep: #3f6900;
+    --color-ink-soft: #34352f;
+    --color-danger-soft: #fbe9e6;
+    --color-warning-soft: #fbf0d9;
+    --color-info-soft: #dff1ef;
+    --radius-btn: 999px;
+    --shadow-lift: 0 1.25rem 3rem var(--color-shadow);
+    --size-hero-copy: 46rem;
+    --size-device: 18rem;
+    --size-frame: 44rem;
+    --size-icon: 2.75rem;
+    --size-icon-lg: 3.5rem;
+    --size-dot: 0.6rem;
+    --size-bar: 0.5rem;
+    --size-scroll: 25rem;
+    --size-scroll-sm: 20rem;
+    --size-phone-w: 20rem;
+    --size-logo: 2.9rem;
+    --size-chip-min: 8.5rem;
+    --size-form-narrow: 30rem;
+    --size-form-wide: 46rem;
+    --space-9: 6rem;
+    --tracking-wide: 0.12em;
+    --text-display: clamp(2.2rem, 6vw, 4.25rem);
     --color-line: #e8e5dc;
-    --color-on-primary: #20211d;
+    --color-on-primary: #141414;
     --size-content: 76rem;
     --size-reading: 44rem;
     --size-reading-copy: 34ch;
     --size-screen: 100vh;
     --size-hero-min: 76vh;
     --size-hero-max: 42rem;
-    --size-map: 24rem;
+    --size-map: 28rem;
     --radius-card: 1.5rem;
     --radius-panel: 2rem;
     --shadow-card: 0 0.75rem 2.5rem var(--color-shadow);

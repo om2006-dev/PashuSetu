@@ -3,57 +3,77 @@
 {% block content %}
 <section class="hero">
     <div class="container">
-        <span class="hero-pin mb-4"><span class="leaf-dot" aria-hidden="true"><i class="fas fa-location-dot"></i></span>Karnataka</span>
-        <div class="page-kicker mb-2">Farm to district, connected</div>
-        <h1 class="mb-3">One report can bring the right people together.</h1>
-        <p class="lead mb-0">PashuSetu helps farmers report animal health concerns, veterinarians review and respond, and district and state teams follow cases across Karnataka.</p>
+        <span class="hero-pin"><span class="leaf-dot" aria-hidden="true"><i class="fas fa-location-dot"></i></span>Karnataka</span>
+        <h1>One report can bring <span class="accent">the right people together.</span></h1>
+        <p class="lead">PashuSetu helps farmers report animal health concerns, veterinarians review and respond, and district and state teams follow cases across Karnataka.</p>
         <div class="hero-cta">
-            <a href="{{ url_for('auth.signup') }}" class="btn btn-primary btn-lg btn-leaf"><span class="leaf-dot" aria-hidden="true"><i class="fas fa-seedling"></i></span>Create an account</a>
-            <a href="{{ url_for('auth.about') }}" class="btn btn-outline-light btn-lg">See how it works</a>
+            <a href="{{ url_for('auth.signup') }}" class="btn btn-accent btn-lg btn-accent-lift">Create an account</a>
+            <a href="{{ url_for('auth.login') }}" class="btn btn-primary btn-lg">Login</a>
+            <a href="{{ url_for('auth.about') }}" class="btn btn-outline-secondary btn-lg">See how it works</a>
+        </div>
+    </div>
+</section>
+
+<section class="device-stage" aria-label="Report form preview">
+    <div class="device">
+        <span class="device-chip device-chip-a"><i class="fas fa-camera" aria-hidden="true"></i>A photo is optional</span>
+        <span class="device-chip device-chip-b"><i class="fas fa-user-doctor" aria-hidden="true"></i>A vet reviews every case</span>
+        <div class="device-screen">
+            <div class="device-bar"><span>Report Animal Health Emergency</span></div>
+            <div class="device-field"><span>Upload Image (Optional)</span><div><i class="fas fa-camera me-2" aria-hidden="true"></i>Choose Files</div></div>
+            <div class="device-field"><span>Issue Title *</span><div>e.g., Sudden mortality in poultry flock</div></div>
+            <div class="device-field"><span>Animal Type *</span><div>Poultry</div></div>
+            <div class="device-field"><span>Symptoms Observed *</span><div>&nbsp;</div></div>
+            <div class="device-note"><i class="fas fa-robot me-2" aria-hidden="true"></i>You do not need to choose how serious this is. Our AI rates the urgency when you submit, and a vet will confirm it.</div>
+            <div class="device-button">Submit Emergency Report</div>
         </div>
     </div>
 </section>
 
 <section class="network-counts" aria-label="PashuSetu network counts">
     <div class="container">
-        <p class="network-counts-label mb-2">Current network snapshot</p>
-        <dl class="network-counts-list mb-0">
-            <div><dt>Farms</dt><dd>{{ stats.total_farms }}</dd></div>
-            <div><dt>Active cases</dt><dd>{{ stats.active_cases }}</dd></div>
-            <div><dt>Resolved cases</dt><dd>{{ stats.resolved_cases }}</dd></div>
+        <p class="network-counts-label mb-3">Current network snapshot</p>
+        <dl class="network-counts-list">
+            <div><dt>Registered Farms</dt><dd>{{ stats.total_farms }}</dd></div>
+            <div><dt>Active Cases</dt><dd>{{ stats.active_cases }}</dd></div>
+            <div><dt>Cases Resolved</dt><dd>{{ stats.resolved_cases }}</dd></div>
             <div><dt>Veterinarians</dt><dd>{{ stats.total_vets }}</dd></div>
-            <div><dt>Districts</dt><dd>{{ stats.districts_covered }}</dd></div>
+            <div><dt>Districts Covered</dt><dd>{{ stats.districts_covered }}</dd></div>
         </dl>
     </div>
 </section>
 
-<section class="py-5 mt-4">
+<section class="py-5 mt-4" id="how">
     <div class="container">
-        <div class="mb-5">
-            <div class="page-kicker">A shared response</div>
-            <h2 class="mb-0">One report, a clear path to action.</h2>
-            <p class="text-muted mt-3 mb-0">Each role adds to the same incident record, from the first report through veterinary review and district monitoring.</p>
+        <div class="section-head">
+            <div class="page-kicker mb-2">A shared response</div>
+            <h2 class="mb-3">One report, a clear path to action.</h2>
+            <p class="text-muted mb-0">Each role adds to the same incident record, from the first report through veterinary review and district monitoring.</p>
         </div>
-        <ol class="workflow-list mb-0">
-            <li><span class="workflow-step">Farmer</span><h3 class="h5">Report the issue</h3><p class="text-muted mb-0">Describe symptoms and severity. Add an animal photo for AI-assisted review, or submit without one.</p></li>
-            <li><span class="workflow-step">Veterinarian</span><h3 class="h5">Review and respond</h3><p class="text-muted mb-0">Review cases, schedule a visit, record notes, and resolve the incident.</p></li>
-            <li><span class="workflow-step">District</span><h3 class="h5">Coordinate locally</h3><p class="text-muted mb-0">Review incidents, vaccination summaries, vet verification, and district alerts.</p></li>
-            <li><span class="workflow-step">State</span><h3 class="h5">Monitor statewide</h3><p class="text-muted mb-0">Follow district risk summaries, case counts, and state-wide messages.</p></li>
+        <ol class="workflow-list">
+            <li><span class="workflow-icon" aria-hidden="true"><i class="fas fa-tractor"></i></span><span class="workflow-step">Farmer</span><h3>Report the issue</h3><p>Describe symptoms and the animal affected. Add an animal photo for AI-assisted review, or submit without one.</p></li>
+            <li><span class="workflow-icon" aria-hidden="true"><i class="fas fa-user-doctor"></i></span><span class="workflow-step">Veterinarian</span><h3>Review and respond</h3><p>Review cases, schedule a visit, record notes, and resolve the incident.</p></li>
+            <li><span class="workflow-icon" aria-hidden="true"><i class="fas fa-map-location-dot"></i></span><span class="workflow-step">District</span><h3>Coordinate locally</h3><p>Review incidents, vaccination summaries, vet verification, and district alerts.</p></li>
+            <li><span class="workflow-icon" aria-hidden="true"><i class="fas fa-landmark"></i></span><span class="workflow-step">State</span><h3>Monitor statewide</h3><p>Follow district risk summaries, case counts, and state-wide messages.</p></li>
         </ol>
     </div>
 </section>
 
 <section class="py-5">
     <div class="container">
-        <div class="alert-banner p-4 p-lg-5 rounded-4 d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3">
-            <div><div class="page-kicker mb-2">Built around real workflows</div><h2 class="h3 mb-2">A photo can help. It is never required to report.</h2><p class="text-muted mb-0">AI image analysis is an aid for the report. A veterinarian remains responsible for review and resolution.</p></div>
-            <a href="{{ url_for('auth.about') }}" class="btn btn-primary flex-shrink-0">Explore PashuSetu</a>
+        <div class="band">
+            <div>
+                <div class="page-kicker mb-2">Built around real workflows</div>
+                <h2 class="mb-3">A photo can help. It is never required to report.</h2>
+                <p>AI image analysis is an aid for the report, not a diagnosis. A veterinarian remains responsible for review and resolution.</p>
+            </div>
+            <a href="{{ url_for('auth.about') }}" class="btn btn-accent btn-lg flex-shrink-0">Explore PashuSetu</a>
         </div>
     </div>
 </section>
 
-<section class="py-5 soft-section mt-5">
-    <div class="container text-center">
+<section class="cta-final">
+    <div class="container">
         <h2 class="mb-3">Start with your role in the response.</h2>
         <p class="lead text-muted mb-4">Create a PashuSetu account to report an issue or access your team dashboard.</p>
         <a href="{{ url_for('auth.signup') }}" class="btn btn-primary btn-lg">Create an account</a>

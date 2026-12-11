@@ -37,8 +37,8 @@ pip install -r requirements.txt
 # 3. (Required) Create a private session key in .env (run once)
 python -c "import secrets; open('.env','a').write('\nSECRET_KEY=' + secrets.token_hex(32) + '\n')"
 
-# 4. (Optional) Enable AI-powered suggestions
-export GEMMA_API_KEY="your_gemma_api_key_here"
+# 4. (Recommended) Enable AI image analysis, reasoning, and transcript extraction
+export GEMINI_API_KEY="your_google_ai_studio_key_here"
 
 # 5. Launch — database auto-creates and seeds with Karnataka data
 python app.py
@@ -48,9 +48,19 @@ Then visit **`http://localhost:5000`** 🎉
 
 On a hosted deployment (such as Vercel), set `SECRET_KEY` in the host's environment variables. The app will not start without it.
 
+Vercel requires `DATABASE_URL` to point to PostgreSQL; the app refuses to use ephemeral SQLite there. Its generated ChromaDB index is written under `/tmp` and rebuilt from the packaged knowledge base when a function instance starts. The shared three-in-flight-request limit uses the PostgreSQL `request_leases` table, which `db.create_all()` creates. Photo request bodies are limited to 4 MiB on Vercel to stay below the platform's default payload limit; local uploads allow 16 MiB.
+
 ### Optional Supabase PostgreSQL database
 
 The app keeps SQLite as its local default. To use Supabase PostgreSQL, add `DATABASE_URL` to `.env` locally and to the deployment environment. For Vercel, copy the **Transaction pooler** connection string from Supabase's **Connect** panel and include `sslmode=require`. Do not commit the populated connection string; `.env.example` contains only a placeholder. The Flask app continues using the existing SQLAlchemy models and routes. On first startup, it creates missing tables and seeds only when the districts table is empty; it does not copy existing SQLite records.
+
+### Supabase email OTP login
+
+Password login remains available. Email OTP login uses Supabase Auth to send and verify the code, then matches the verified email to the existing `users` record so PashuSetu roles and farmer/vet profiles remain in the app database. Configure `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` (or `SUPABASE_ANON_KEY`) locally and in the deployment environment. In Supabase Auth email templates, include `{{ .Token }}` in both the Magic Link/OTP and Confirm Signup templates. For delivery to real users, configure custom SMTP; Supabase's built-in sender is limited to project team addresses and currently 2 emails per hour.
+
+### Durable incident-photo storage
+
+Local development stores photos under `static/uploads`. Vercel uses a private Supabase Storage bucket so photos survive function recycling. Create a private bucket named `pashusetu-incident-photos` (or set another bucket name in `SUPABASE_STORAGE_BUCKET`) and configure `SUPABASE_URL`, `SUPABASE_STORAGE_BUCKET`, and `SUPABASE_SERVICE_ROLE_KEY` in the deployment environment. The service-role key is server-only; never use it in frontend JavaScript or commit it. If photo storage is not configured, farmers can still submit reports without photos.
 
 ### Sarvam phone-call integration
 

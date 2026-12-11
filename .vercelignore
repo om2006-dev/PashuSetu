@@ -1,0 +1,21 @@
+# Keep the serverless bundle small: none of this is needed at runtime.
+evaluation/
+presentation/
+frontend/
+Karnataka_BioSecurity_Network/
+backend/vector_store/chroma_db/
+backend/vector_store/vector_db.json
+instance/
+static/uploads/
+__pycache__/
+*.pyc
+*.bak
+*.zip
+*.pptx
+test_api_key.py
+DESIGN.md
+PRODUCT.md
+.claude/
+.env
+.env.*
+node_modules/

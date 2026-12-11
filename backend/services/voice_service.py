@@ -7,6 +7,37 @@ class VoiceService:
     API calls with automatic fallback to Web Speech engines for English & Kannada.
     """
     @staticmethod
+    def transcribe_audio_gnani(audio_file_path, language_code="indic-auto"):
+        """
+        Transcribes a short clip (up to 30 s; WAV/MP3/OGG/FLAC/AAC/M4A) with
+        Gnani Vachana STT (Prisma v3.0). 'indic-auto' detects the language.
+        """
+        api_key = os.getenv("GNANI_API_KEY")
+        if not api_key:
+            return {"error": "Gnani API key not configured", "success": False}
+
+        try:
+            with open(audio_file_path, "rb") as f:
+                response = requests.post(
+                    "https://api.vachana.ai/stt/v3",
+                    headers={"X-API-Key-ID": api_key},
+                    files={"audio_file": (os.path.basename(audio_file_path), f)},
+                    data={"model": "prisma-v3.0", "language_code": language_code},
+                    timeout=60,
+                )
+            body = response.json() if response.content else {}
+            if response.status_code == 200 and body.get("success", True):
+                return {
+                    "text": body.get("transcript", ""),
+                    "language": body.get("detected_language_code"),
+                    "provider": "gnani",
+                    "success": True,
+                }
+            return {"error": str(body or response.text), "success": False}
+        except Exception as ex:
+            return {"error": str(ex), "success": False}
+
+    @staticmethod
     def transcribe_audio_whisper(audio_file_path, language="kn"):
         """
         Transcribes Kannada / English audio file using OpenAI Whisper AI API.

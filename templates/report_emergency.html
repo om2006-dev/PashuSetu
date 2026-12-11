@@ -6,7 +6,7 @@
         <div class="col-md-8">
             <div class="card shadow-sm">
                 <div class="card-header text-white bg-danger">
-                    <h4 class="fw-bold mb-0">Report Animal Health Emergency</h4>
+                    <h1 class="mb-0"><i class="fas fa-triangle-exclamation me-2" aria-hidden="true"></i>Report Animal Health Emergency</h1>
                 </div>
                 <div class="card-body p-4">
                     <form method="POST" enctype="multipart/form-data" id="emergencyForm">
@@ -19,7 +19,7 @@
                             <input type="file" name="images" id="imageInput" class="form-control" accept="image/*" multiple capture="environment">
                             <small class="text-muted d-block mt-1">
                                 <i class="fas fa-magic text-primary me-1"></i>
-                                <strong>Optional:</strong> A clear animal photo can help AI Vision detect the animal type and symptoms. You can submit a report without a photo.
+                                <strong>Optional:</strong> A clear animal photo can help AI Vision detect the animal type and symptoms. You can submit a report without a photo. Keep all selected photos under {{ (config['MAX_CONTENT_LENGTH'] // 1048576) }} MB total.
                             </small>
 
                             <!-- AI Status Container -->
@@ -56,19 +56,9 @@
                         </div>
 
                         <div class="mb-3">
-                            <label class="form-label fw-bold">Severity *</label>
-                            <div class="btn-group w-100" role="group">
-                                <input type="radio" class="btn-check" name="severity" id="low" value="low">
-                                <label class="btn btn-outline-success" for="low">Low</label>
-
-                                <input type="radio" class="btn-check" name="severity" id="medium" value="medium" checked>
-                                <label class="btn btn-outline-warning" for="medium">Medium</label>
-
-                                <input type="radio" class="btn-check" name="severity" id="high" value="high">
-                                <label class="btn btn-outline-danger" for="high">High</label>
-
-                                <input type="radio" class="btn-check" name="severity" id="critical" value="critical">
-                                <label class="btn btn-outline-dark" for="critical">Critical</label>
+                            <div class="alert alert-info mb-0 py-2">
+                                <i class="fas fa-robot me-2"></i>
+                                <span id="severityNote">You do not need to choose how serious this is. Our AI rates the urgency when you submit, and a vet will confirm it.</span>
                             </div>
                         </div>
 
@@ -112,10 +102,19 @@ document.addEventListener('DOMContentLoaded', function() {
     if (!imageInput) return;
 
     imageInput.addEventListener('change', function(e) {
+        const selectedFiles = Array.from(e.target.files || []);
+        const uploadLimitBytes = {{ config['MAX_CONTENT_LENGTH'] - 131072 }};
+        const statusBox = document.getElementById('aiStatusContainer');
+        const selectedBytes = selectedFiles.reduce((total, selected) => total + selected.size, 0);
+        if (selectedBytes > uploadLimitBytes) {
+            imageInput.value = '';
+            statusBox.style.display = 'block';
+            statusBox.innerHTML = '<div class="alert alert-warning shadow-sm mb-0">Selected photos are too large. Choose smaller photos or continue without them.</div>';
+            return;
+        }
         const file = e.target.files[0];
         if (!file) return;
 
-        const statusBox = document.getElementById('aiStatusContainer');
         statusBox.style.display = 'block';
         statusBox.innerHTML = `
             <div class="alert alert-info d-flex align-items-center shadow-sm mb-0">
@@ -164,10 +163,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 const descEl = document.getElementById('descriptionInput');
                 if (descEl) descEl.value = descVal;
 
-                // 5. Severity radio button
-                const sevVal = (a.severity || g.urgency || "medium").toLowerCase();
-                const rad = document.getElementById(sevVal);
-                if (rad) rad.checked = true;
+                // Severity is rated by the server-side AI on submit; nothing to fill here.
 
                 // Visual highlight feedback on autofilled inputs
                 ['issueTitle', 'animalType', 'symptomsInput', 'descriptionInput'].forEach(id => {
@@ -224,7 +220,75 @@ window.onLanguageChanged = function(lang) {
     });
 };
 
-function startMicDictation(targetId) {
+// Records mic audio as 16 kHz mono WAV (Gnani accepts WAV, not WebM) and sends
+// it to /api/voice/stt. Stops on a second click or after 30 s (Gnani's limit).
+let kbnRec = null;
+
+function encodeWav(chunks, sampleRate) {
+    let len = 0;
+    chunks.forEach(c => len += c.length);
+    const buf = new ArrayBuffer(44 + len * 2);
+    const v = new DataView(buf);
+    const str = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); };
+    str(0, 'RIFF'); v.setUint32(4, 36 + len * 2, true); str(8, 'WAVE'); str(12, 'fmt ');
+    v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+    v.setUint32(24, sampleRate, true); v.setUint32(28, sampleRate * 2, true);
+    v.setUint16(32, 2, true); v.setUint16(34, 16, true); str(36, 'data'); v.setUint32(40, len * 2, true);
+    let o = 44;
+    chunks.forEach(c => { for (let i = 0; i < c.length; i++, o += 2) {
+        const s = Math.max(-1, Math.min(1, c[i])); v.setInt16(o, s < 0 ? s * 0x8000 : s * 0x7FFF, true);
+    }});
+    return new Blob([buf], { type: 'audio/wav' });
+}
+
+async function startMicDictation(targetId) {
+    const el = document.getElementById(targetId);
+    if (!el) return;
+
+    if (kbnRec) { kbnRec.stop(); return; }  // second click ends recording
+
+    if (!navigator.mediaDevices || !window.AudioContext) { browserMicDictation(targetId); return; }
+
+    const currentLang = localStorage.getItem('kbnLanguage') || 'en';
+    const oldPlaceholder = el.placeholder;
+    let stream;
+    try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+    catch (e) { alert(currentLang === 'kn' ? "ಮೈಕ್ರೊಫೋನ್ ಅನುಮತಿ ಬೇಕು." : "Microphone permission is needed."); return; }
+
+    const ctx = new AudioContext({ sampleRate: 16000 });
+    const src = ctx.createMediaStreamSource(stream);
+    const proc = ctx.createScriptProcessor(4096, 1, 1);
+    const chunks = [];
+    proc.onaudioprocess = e => chunks.push(new Float32Array(e.inputBuffer.getChannelData(0)));
+    src.connect(proc); proc.connect(ctx.destination);
+
+    el.placeholder = currentLang === 'kn' ? "ಆಲಿಸಲಾಗುತ್ತಿದೆ... ಮುಗಿಸಲು ಮತ್ತೆ ಒತ್ತಿ" : "Listening... press again to finish";
+    const timer = setTimeout(() => kbnRec && kbnRec.stop(), 30000);
+
+    kbnRec = { stop: async () => {
+        kbnRec = null; clearTimeout(timer);
+        proc.disconnect(); src.disconnect(); stream.getTracks().forEach(t => t.stop());
+        const rate = ctx.sampleRate; ctx.close();
+        el.placeholder = currentLang === 'kn' ? "ಪರಿವರ್ತಿಸಲಾಗುತ್ತಿದೆ..." : "Transcribing...";
+        try {
+            const fd = new FormData();
+            fd.append('audio', encodeWav(chunks, rate), 'speech.wav');
+            fd.append('language', currentLang);
+            const r = await fetch('/api/voice/stt', { method: 'POST', body: fd, credentials: 'same-origin' });
+            const data = await r.json();
+            if (data.success && data.text) {
+                el.value = (el.value ? el.value + " " : "") + data.text;
+            } else {
+                alert(currentLang === 'kn' ? "ಧ್ವನಿ ಗುರುತಿಸಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಟೈಪ್ ಮಾಡಿ." : "Could not transcribe. Please type instead.");
+            }
+        } catch (e) {
+            alert(currentLang === 'kn' ? "ಸಂಪರ್ಕ ದೋಷ." : "Network error.");
+        }
+        el.placeholder = oldPlaceholder;
+    }};
+}
+
+function browserMicDictation(targetId) {
     const el = document.getElementById(targetId);
     if (!el) return;
 

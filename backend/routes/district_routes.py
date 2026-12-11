@@ -1,3 +1,4 @@
+from backend.permissions import clean_alert_form
 from flask import Blueprint, render_template, request, redirect, url_for, flash, jsonify
 from flask_login import login_required, current_user
 from models import db, District, FarmerProfile, VetProfile, Incident, VaccinationRecord, Message
@@ -78,10 +79,11 @@ def district_send_alert():
         return jsonify({'error': 'Unauthorized'}), 403
 
     profile = current_user.district_profile
-    title = request.form.get('title')
-    content = request.form.get('content')
-    recipient_role = request.form.get('recipient_role', 'all')
-    message_type = request.form.get('message_type', 'alert')
+    cleaned, error = clean_alert_form(request.form)
+    if error:
+        flash(error, 'danger')
+        return redirect(url_for('district.district_dashboard'))
+    title, content, recipient_role, message_type = cleaned
 
     message = Message(
         sender_id=current_user.id,

@@ -115,6 +115,7 @@ def knowledge_base_context(animal, symptoms):
     rag_service = current_app.config.get('RAG_SERVICE')
     if not rag_service or not symptoms:
         return ''
+    rag_service.ensure_ready()
     store = rag_service.vector_store
     try:
         hits = store.search(symptoms, top_k=12, animal=animal)

@@ -1,6 +1,7 @@
 from datetime import datetime
 from flask import Blueprint, render_template, request, redirect, url_for, flash, jsonify
 from flask_login import login_required, current_user
+from backend.permissions import vet_can_act_on, messages_visible_to
 from models import db, FarmerProfile, VetProfile, Incident, VetSchedule, Message, get_ist
 
 vet_bp = Blueprint('vet', __name__)
@@ -31,7 +32,7 @@ def vet_dashboard():
 
     # Get notifications and emergency messages for vet
     messages = Message.query.filter(
-        (Message.recipient_role == 'vet') | (Message.recipient_id == current_user.id)
+        messages_visible_to(current_user, 'vet', profile.district_id)
     ).order_by(Message.created_at.desc()).limit(10).all()
 
     return render_template('vet_dashboard.html',
@@ -49,7 +50,10 @@ def assign_incident(incident_id):
         return jsonify({'error': 'Unauthorized'}), 403
 
     incident = Incident.query.get_or_404(incident_id)
-    incident.vet_id = current_user.vet_profile.id
+    profile, error = vet_can_act_on(incident)
+    if error:
+        return jsonify({'error': error}), 403
+    incident.vet_id = profile.id
     incident.status = 'assigned'
     db.session.commit()
 
@@ -62,22 +66,32 @@ def create_schedule():
     if current_user.role != 'vet':
         return jsonify({'error': 'Unauthorized'}), 403
 
-    incident_id = request.form.get('incident_id')
-    scheduled_date = datetime.strptime(request.form.get('scheduled_date'), '%Y-%m-%dT%H:%M')
-    notes = request.form.get('notes')
+    try:
+        incident_id = int(request.form.get('incident_id', ''))
+        scheduled_date = datetime.strptime(request.form.get('scheduled_date', ''), '%Y-%m-%dT%H:%M')
+    except (TypeError, ValueError):
+        flash('Choose a valid incident and visit date and time.', 'danger')
+        return redirect(url_for('vet.vet_dashboard'))
+    notes = (request.form.get('notes') or '')[:2000]
+
+    incident = db.session.get(Incident, incident_id)
+    if not incident:
+        flash('Incident not found.', 'danger')
+        return redirect(url_for('vet.vet_dashboard'))
+    profile, error = vet_can_act_on(incident)
+    if error:
+        return jsonify({'error': error}), 403
 
     schedule = VetSchedule(
-        vet_id=current_user.vet_profile.id,
-        incident_id=incident_id,
+        vet_id=profile.id,
+        incident_id=incident.id,
         scheduled_date=scheduled_date,
         notes=notes
     )
     db.session.add(schedule)
 
     # Update incident status
-    incident = Incident.query.get(incident_id)
-    if incident:
-        incident.status = 'in_progress'
+    incident.status = 'in_progress'
 
     db.session.commit()
     flash('Visit scheduled successfully', 'success')
@@ -90,10 +104,14 @@ def resolve_incident(incident_id):
         return jsonify({'error': 'Unauthorized'}), 403
 
     incident = Incident.query.get_or_404(incident_id)
+    profile, error = vet_can_act_on(incident)
+    if error:
+        return jsonify({'error': error}), 403
     incident.status = 'resolved'
     incident.resolved_at = get_ist()
     incident.vet_verified = True
-    incident.vet_notes = request.form.get('vet_notes')
+    incident.vet_id = incident.vet_id or profile.id
+    incident.vet_notes = (request.form.get('vet_notes') or '')[:5000]
 
     # Notify Farmer of Verification / Resolution
     farmer_profile = FarmerProfile.query.get(incident.farmer_id)
@@ -123,12 +141,24 @@ def vet_send_message():
     if current_user.role != 'vet':
         return jsonify({'error': 'Unauthorized'}), 403
 
-    farmer_id = request.form.get('farmer_id')
-    content = request.form.get('content')
+    content = (request.form.get('content') or '').strip()[:2000]
+    try:
+        farmer_user_id = int(request.form.get('farmer_id', ''))
+    except (TypeError, ValueError):
+        flash('Choose a farmer to message.', 'danger')
+        return redirect(url_for('vet.vet_dashboard'))
+    if not content:
+        flash('Write a message first.', 'danger')
+        return redirect(url_for('vet.vet_dashboard'))
+
+    profile = current_user.vet_profile
+    farmer = FarmerProfile.query.filter_by(user_id=farmer_user_id).first()
+    if not profile or not profile.is_verified or not farmer or farmer.district_id != profile.district_id:
+        return jsonify({'error': 'You can only message farmers in your own district.'}), 403
 
     message = Message(
         sender_id=current_user.id,
-        recipient_id=farmer_id,
+        recipient_id=farmer_user_id,
         content=content,
         title='Message from Veterinarian'
     )

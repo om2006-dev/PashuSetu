@@ -1,12 +1,16 @@
 import os
 import json
+import math
+import requests
 from datetime import datetime
-from flask import Blueprint, render_template, request, redirect, url_for, flash, send_from_directory, current_app, jsonify
+from flask import Blueprint, render_template, request, redirect, url_for, flash, send_from_directory, current_app, jsonify, Response, abort
 from flask_login import login_required, current_user
 from werkzeug.utils import secure_filename
 from models import db, User, FarmerProfile, VetProfile, Incident, VaccinationRecord, Message, get_ist
 from data import BIOSAFETY_TIPS, DISEASES
 from backend.services.ai_service import AIService
+from backend.permissions import user_can_view_photo, messages_visible_to
+from backend.services.supabase_storage import SupabaseStorageService, StorageNotConfigured
 from backend.rag.animal_filter import normalize_animal
 
 farmer_bp = Blueprint('farmer', __name__)
@@ -31,7 +35,7 @@ def farmer_dashboard():
     incidents = Incident.query.filter_by(farmer_id=profile.id).order_by(Incident.created_at.desc()).all()
     vaccinations = VaccinationRecord.query.filter_by(farmer_id=profile.id).all()
     messages = Message.query.filter(
-        (Message.recipient_role == 'farmer') | (Message.recipient_id == current_user.id)
+        messages_visible_to(current_user, 'farmer', profile.district_id)
     ).order_by(Message.created_at.desc()).limit(10).all()
 
     return render_template('farmer_dashboard.html', 
@@ -55,8 +59,15 @@ def report_emergency():
         description = request.form.get('description')
         symptoms = request.form.get('symptoms')
         animal_type = request.form.get('animal_type')
-        affected_count = int(request.form.get('affected_count', 1))
-        severity = request.form.get('severity', 'medium')
+        try:
+            affected_count = int(request.form.get('affected_count', 1))
+        except (TypeError, ValueError):
+            flash('Enter a valid number of affected animals.', 'danger')
+            return redirect(url_for('farmer.report_emergency'))
+        if not 1 <= affected_count <= 100000:
+            flash('The number of affected animals must be between 1 and 100,000.', 'danger')
+            return redirect(url_for('farmer.report_emergency'))
+        photo_urgency = ''
 
         # A photo is optional. If one is supplied, verify every accepted image
         # before saving anything so rejected images never become case evidence.
@@ -93,6 +104,7 @@ def report_emergency():
                     )
                     status_code = 422
                 else:
+                    photo_urgency = photo_urgency or str(prediction.get('urgency') or '')
                     continue
 
                 if 'application/json' in request.headers.get('Accept', ''):
@@ -105,12 +117,44 @@ def report_emergency():
                 flash(error_message, 'warning')
                 return redirect(url_for('farmer.report_emergency'))
 
-        # Handle image uploads
+        # The AI model rates severity; the farmer is not asked to.
+        triage = AIService().classify_severity(
+            animal_type, symptoms, description, affected_count,
+            title=title, photo_urgency=photo_urgency,
+        )
+        severity = triage['severity']
+
+        # Store incident photos durably on Vercel; local development keeps its
+        # existing filesystem behavior. Database rows store only the object key.
         images = []
-        for file in files:
-            filename = secure_filename(f"incident_{datetime.now().strftime('%Y%m%d_%H%M%S')}_{file.filename}")
-            file.save(os.path.join(current_app.config['UPLOAD_FOLDER'], filename))
-            images.append(filename)
+        storage = SupabaseStorageService()
+        storage_required = bool(os.environ.get('VERCEL'))
+        uploaded_keys = []
+        try:
+            if storage_required and not storage.configured:
+                raise StorageNotConfigured('Production photo storage is not configured')
+            for file in files:
+                safe_name = secure_filename(file.filename) or 'animal-photo'
+                filename = f"incident_{datetime.now().strftime('%Y%m%d_%H%M%S_%f')}_{safe_name}"
+                if storage.configured:
+                    storage.upload(filename, file.read(), file.mimetype or 'application/octet-stream')
+                    uploaded_keys.append(filename)
+                else:
+                    file.seek(0)
+                    file.save(os.path.join(current_app.config['UPLOAD_FOLDER'], filename))
+                images.append(filename)
+        except (StorageNotConfigured, requests.RequestException, RuntimeError) as exc:
+            for key in uploaded_keys:
+                try:
+                    storage.delete(key)
+                except Exception:
+                    current_app.logger.exception('Could not clean up a partial photo upload')
+            current_app.logger.warning('Incident photo storage unavailable: %s', type(exc).__name__)
+            message = 'Photo storage is unavailable. Please try again, or remove the photo and submit without one.'
+            if 'application/json' in request.headers.get('Accept', ''):
+                return jsonify({'success': False, 'error_code': 'photo_storage_unavailable', 'error': message}), 503
+            flash(message, 'warning')
+            return redirect(url_for('farmer.report_emergency'))
 
         incident = Incident(
             farmer_id=profile.id,
@@ -184,7 +228,7 @@ def report_emergency():
                                 f"• Location: {profile.village or 'N/A'}, {profile.taluka or 'N/A'}\n"
                                 f"• Animal Type: {animal_type.title()}\n"
                                 f"• Symptoms: {symptoms}\n"
-                                f"• Severity: {severity.upper()}\n"
+                                f"• Severity (AI-assessed): {severity.upper()} - {triage['reason']}\n"
                                 f"• Affected Count: {affected_count}\n\n"
                                 f"Please review, examine, and verify this report.",
                         message_type='emergency' if severity in ['high', 'critical'] else 'alert'
@@ -207,7 +251,7 @@ def report_emergency():
 
         db.session.commit()
 
-        flash('Emergency reported successfully! Agentic RAG Analysis complete.', 'success')
+        flash(f"Emergency reported successfully! AI rated this case {severity.upper()}: {triage['reason']}", 'success')
         return redirect(url_for('farmer.view_incident', incident_id=incident.id))
 
     return render_template('report_emergency.html', diseases=DISEASES)
@@ -234,7 +278,7 @@ def view_incident(incident_id):
             return redirect(url_for('vet.vet_dashboard'))
         
         # Auto-assign unassigned pending incident to this reviewing vet
-        if not incident.vet_id:
+        if not incident.vet_id and current_user.vet_profile.is_verified:
             incident.vet_id = current_user.vet_profile.id
             if incident.status == 'pending':
                 incident.status = 'assigned'
@@ -248,5 +292,22 @@ def view_incident(incident_id):
     return render_template('view_incident.html', incident=incident)
 
 @farmer_bp.route('/uploads/<filename>')
+@login_required
 def uploaded_file(filename):
+    # Photos are private: only people who may see the incident they belong to.
+    owner = Incident.query.filter(Incident.images.contains(filename, autoescape=True)).all()
+    if not any(f'"{filename}"' in (inc.images or '') and user_can_view_photo(inc) for inc in owner):
+        abort(404)
+    storage = SupabaseStorageService()
+    if storage.configured:
+        try:
+            content, content_type = storage.download(filename)
+        except requests.RequestException:
+            current_app.logger.exception('Incident photo download failed')
+            abort(503)
+        except RuntimeError:
+            abort(404)
+        return Response(content, mimetype=content_type, headers={'Cache-Control': 'private, max-age=300', 'X-Content-Type-Options': 'nosniff'})
+    if os.environ.get('VERCEL'):
+        abort(503)
     return send_from_directory(current_app.config['UPLOAD_FOLDER'], filename)
