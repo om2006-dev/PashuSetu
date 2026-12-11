@@ -28,12 +28,18 @@ class SupabaseStorageService:
             f'{quote(self.bucket, safe="")}/{quote(key, safe="")}'
         )
 
+    def _auth_headers(self):
+        """Legacy JWT service_role keys go in both headers; new sb_secret_ keys only in apikey."""
+        headers = {'apikey': self.service_key}
+        if self.service_key.count('.') == 2:
+            headers['Authorization'] = f'Bearer {self.service_key}'
+        return headers
+
     def upload(self, key, content, content_type):
         response = requests.post(
             self._object_url(key),
             headers={
-                'apikey': self.service_key,
-                'Authorization': f'Bearer {self.service_key}',
+                **self._auth_headers(),
                 'Content-Type': content_type or 'application/octet-stream',
                 'x-upsert': 'false',
             },
@@ -47,8 +53,7 @@ class SupabaseStorageService:
         response = requests.get(
             self._object_url(key),
             headers={
-                'apikey': self.service_key,
-                'Authorization': f'Bearer {self.service_key}',
+                **self._auth_headers(),
             },
             timeout=20,
         )
@@ -62,8 +67,7 @@ class SupabaseStorageService:
         response = requests.delete(
             f'{self.project_url}/storage/v1/object/{quote(self.bucket, safe="")}',
             headers={
-                'apikey': self.service_key,
-                'Authorization': f'Bearer {self.service_key}',
+                **self._auth_headers(),
                 'Content-Type': 'application/json',
             },
             json={'prefixes': [key]},
